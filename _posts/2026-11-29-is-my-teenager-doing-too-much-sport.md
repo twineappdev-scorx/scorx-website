@@ -1,6 +1,6 @@
 ---
 title: "Is My Teenager Doing Too Much Sport? How to Check"
-description: "Is my teenager doing too much sport? There's no magic number, but four weeks of sessions, rest days and sleep will show you the pattern. Here is how to check it."
+description: "Is my teenager doing too much sport? There's no magic number, but four weeks of sessions, rest days and sleep will show you the pattern. Here is how."
 category: "Guide"
 author: "Tim Stoddard"
 read_time: 6
