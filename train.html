@@ -10,21 +10,21 @@ permalink: /train.html
 
     <!-- ADS-OFF: Meta Pixel and cookie banner disabled until ads go live (D23). Uncomment to re-enable. <script src="/js/consent.js" defer></script> -->
 
-    <meta name="description" content="Junior training app for any sport: AFL drills, running drills, the beep test and fitness tests. Log your results and see your progress. Most tools are free.">
+    <meta name="description" content="Junior training app for any sport: AFL drills, running drills, the beep test and fitness tests. Log your results, see your progress and connect Apple Health for training load and rest. Most tools are free.">
     <meta name="author" content="ScorX">
     <meta name="theme-color" content="#0F2A44">
 
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Junior Training App: AFL Drills and Fitness Tests | ScorX">
-    <meta property="og:description" content="Junior training app for any sport: AFL drills, running drills, the beep test and fitness tests. Log your results and see your progress. Most tools are free.">
+    <meta property="og:description" content="Junior training app for any sport: AFL drills, running drills, the beep test and fitness tests. Log your results, see your progress and connect Apple Health for training load and rest. Most tools are free.">
     <meta property="og:image" content="https://www.scorx.com.au/images/measureview.webp">
     <meta property="og:url" content="https://www.scorx.com.au/train.html">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Junior Training App: AFL Drills and Fitness Tests | ScorX">
-    <meta name="twitter:description" content="Junior training app for any sport: AFL drills, running drills, the beep test and fitness tests. Log your results and see your progress. Most tools are free.">
+    <meta name="twitter:description" content="Junior training app for any sport: AFL drills, running drills, the beep test and fitness tests. Log your results, see your progress and connect Apple Health for training load and rest. Most tools are free.">
     <meta name="twitter:image" content="https://www.scorx.com.au/images/measureview.webp">
 
     <!-- Apple -->
@@ -50,7 +50,7 @@ permalink: /train.html
   "applicationCategory": "SportsApplication",
   "operatingSystem": "iOS 18.0 or later",
   "url": "https://www.scorx.com.au/train.html",
-  "description": "Junior training app for any sport: AFL drills, running drills, the beep test and fitness tests. Log your results and see your progress. Most tools are free.",
+  "description": "Junior training app for any sport: AFL drills, running drills, the beep test and fitness tests. Log your results, see your progress and connect Apple Health for training load and rest. Most tools are free.",
   "offers": [
     {
       "@type": "Offer",
@@ -78,7 +78,8 @@ permalink: /train.html
     "Play Library and Play Animator",
     "Training Sessions and Run Session with beep pacing",
     "Injury prevention programs",
-    "AI training recommendations and athleticism insight (Premium)"
+    "AI training recommendations and athleticism insight (Premium)",
+    "Apple Health connection for training load and rest, optional, athletes aged 15 and over (Premium)"
   ],
   "publisher": {
     "@type": "Organization",
@@ -129,6 +130,30 @@ permalink: /train.html
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "ScorX gives you drills, plans and tests, but it doesn't replace a coach. Train with a coach or adult nearby, warm up first, and stop if something hurts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does ScorX work with Apple Health?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. With ScorX Premium you can connect Apple Health (optional) to see your training load and rest. ScorX reads your workouts, your heart rate during those workouts and your sleep. If you allow it, games you score and training you log in ScorX are saved to Apple Health as workouts. The training load and rest guidance is a general guideline, not medical advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my Apple Health data shared with coaches or sent anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No one else can see it. Apple Health data is stored on your iPhone only, and is never shared with coaches, parents, clubs or teams, and never sold. Only if you agree in a separate prompt, a short weekly summary (sessions, rest days and average sleep, never individual workouts or heart rate) is sent to Anthropic to help produce AI training recommendations. You can disconnect at any time, which deletes the health data ScorX stored. See the Privacy Policy for details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who can connect Apple Health in ScorX?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apple Health is part of ScorX Premium (the 30-day free trial counts) and is for athlete profiles aged 15 and over. One profile on each iPhone can be connected, and it should be the profile of the person whose Apple Health data is on that iPhone."
       }
     }
   ]
@@ -312,6 +337,34 @@ permalink: /train.html
         </div>
     </section>
 
+    <!-- APPLE HEALTH -->
+    <section class="x-section" id="apple-health">
+        <div class="x-container">
+            <div class="tr-split">
+                <div class="tr-copy">
+                    <p class="x-eyebrow">Apple Health</p>
+                    <h2 class="x-display x-display--md">See your training load <em>and rest</em></h2>
+                    <p class="x-lede">Connect Apple Health (it&#x27;s optional) and ScorX shows how much you&#x27;ve trained and how much you&#x27;ve rested each week, next to your games and sessions.</p>
+                    <ul class="tr-list">
+                        <li><span class="x-tier x-tier--premium">Premium</span> <span>Weekly training load and rest, built from your Apple Health workouts and sleep</span></li>
+                        <li><span class="x-tier x-tier--premium">Premium</span> <span>ScorX reads your workouts, your heart rate during those workouts and your sleep</span></li>
+                        <li><span class="x-tier x-tier--premium">Premium</span> <span>If you allow it, games you score and training you log are saved to Apple Health as workouts</span></li>
+                        <li><span class="x-tier x-tier--premium">Premium</span> <span>For athletes aged 15 and over, one profile on each iPhone. The 30-day free trial includes it</span></li>
+                    </ul>
+                    <p class="tr-note"><strong>Your data stays yours.</strong> Apple Health data is stored on your iPhone only and is never shared with coaches, parents, clubs or teams, or sold. A short weekly summary (sessions, rest days and average sleep) can feed your AI training recommendations, but only if you agree in a separate prompt. Disconnect any time to delete what ScorX stored. Details are in the <a href="/privacy.html#apple-health">Privacy Policy</a>.</p>
+                    <p class="tr-note">Training load and rest is a general guideline, not medical advice.</p>
+                </div>
+                <div class="tr-media">
+                    <figure class="x-shot x-shot--phone">
+                        <!-- ASSET NEEDED: A-15 Apple Health weekly load and rest screen on a Premium account with a connected profile. iPhone, images/train/apple-health-load.webp, webp 800x1731 -->
+                        <div class="x-shot__slot">Screenshot coming soon</div>
+                        <figcaption class="x-shot__cap">Coming soon: weekly training load and rest.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- AI INSIGHTS -->
     <section class="x-section x-section--tint" id="ai-insights">
         <div class="x-container">
@@ -324,6 +377,7 @@ permalink: /train.html
                         <li><span class="x-tier x-tier--premium">Premium</span> <span>AI training recommendations built from your games</span></li>
                         <li><span class="x-tier x-tier--premium">Premium</span> <span>AI athleticism insight from your Measure results</span></li>
                         <li><span class="x-tier x-tier--premium">Premium</span> <span>Fresh recommendations every 30 days or after 5 games</span></li>
+                        <li><span class="x-tier x-tier--premium">Premium</span> <span>Optional: include a weekly <a href="#apple-health">Apple Health</a> summary, only if you agree</span></li>
                     </ul>
                     <p class="tr-note">Try it free for 30 days. No card needed.</p>
                 </div>
@@ -383,6 +437,18 @@ permalink: /train.html
             <details class="x-faq">
                 <summary>Is it safe for junior athletes to train with the app?</summary>
                 <div class="x-faq__a"><p>ScorX gives you drills, plans and tests, but it doesn&#x27;t replace a coach. Train with a coach or adult nearby, warm up first, and stop if something hurts.</p></div>
+            </details>
+            <details class="x-faq">
+                <summary>Does ScorX work with Apple Health?</summary>
+                <div class="x-faq__a"><p>Yes. With ScorX Premium you can connect Apple Health (optional) to see your training load and rest. ScorX reads your workouts, your heart rate during those workouts and your sleep. If you allow it, games you score and training you log in ScorX are saved to Apple Health as workouts. The training load and rest guidance is a general guideline, not medical advice.</p></div>
+            </details>
+            <details class="x-faq">
+                <summary>Is my Apple Health data shared with coaches or sent anywhere?</summary>
+                <div class="x-faq__a"><p>No one else can see it. Apple Health data is stored on your iPhone only, and is never shared with coaches, parents, clubs or teams, and never sold. Only if you agree in a separate prompt, a short weekly summary (sessions, rest days and average sleep, never individual workouts or heart rate) is sent to Anthropic to help produce AI training recommendations. You can disconnect at any time, which deletes the health data ScorX stored. See the Privacy Policy for details.</p></div>
+            </details>
+            <details class="x-faq">
+                <summary>Who can connect Apple Health in ScorX?</summary>
+                <div class="x-faq__a"><p>Apple Health is part of ScorX Premium (the 30-day free trial counts) and is for athlete profiles aged 15 and over. One profile on each iPhone can be connected, and it should be the profile of the person whose Apple Health data is on that iPhone.</p></div>
             </details>
         </div>
     </section>

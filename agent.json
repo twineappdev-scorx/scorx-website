@@ -1,6 +1,6 @@
 {
   "schema": "scorx-agent/1.0",
-  "updated": "2026-11-19",
+  "updated": "2026-11-29",
   "product": {
     "name": "ScorX",
     "tagline": "Youth sports performance tracking and player development analytics",
@@ -66,7 +66,7 @@
     "summary": "Training tools for the athlete: measure, plan, drill, retest.",
     "detail_url": "https://www.scorx.com.au/train.html",
     "free": ["14 baseline athleticism metrics with trend charts", "Age and sex-specific benchmarking", "Goal mode", "1 custom metric", "Big goal", "Development Plan", "Beep Test, 800m and 2km time trials", "Drill Library and Drill Animator (AFL drills, plus running drills for every sport)", "Play Library and Play Animator", "Training Sessions and Run Session with beep pacing", "Drill assignment and team results", "Favourite drills", "Injury prevention and general programs"],
-    "premium": ["AI training recommendations and athleticism insight", "Full run drill library (sprint and interval drills)", "Custom run drills", "Unlimited custom metrics"]
+    "premium": ["AI training recommendations and athleticism insight", "Full run drill library (sprint and interval drills)", "Custom run drills", "Unlimited custom metrics", "Apple Health connection for weekly training load and rest (optional, athletes aged 15 and over, data stays on the iPhone, optional weekly summary to AI only with separate consent)"]
   },
   "graphics": {
     "summary": "Built-in sports graphic generator. Shareable graphics are generated from games scored in the app — no manual data entry and no design template. Rendered on-device, so they work offline.",
