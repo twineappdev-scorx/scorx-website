@@ -123,7 +123,7 @@ Unlimited teams, players, games and custom metrics; Family Sharing (5 members); 
 
 | Topic | Rule |
 |---|---|
-| Release | Ships in the next App Store build, with the Home feed. **Don't mention Apple Health in marketing copy** (features, support FAQ, `llms.txt`, blog) until that build is live. Only `privacy.html` and `terms.html` mention it, because the policy must be live before submission. |
+| Release | Ships in the next App Store build, with the Home feed. **Released 2026-11-29.** Apple Health is now covered in `train.html#apple-health` (section, FAQ, schema), `llms.txt` and `agent.json`, plus `privacy.html` and `terms.html`. Also covered in `features.html` and the `support.html` FAQ. Still to cover: blog. Keep the "Never say" rules below. |
 | Who | Premium (trial counts), athlete aged 15+, one profile per iPhone, optional. |
 | Data | Reads workouts, heart rate during workouts and sleep. Writes games and logged training as workouts (not team sessions). Stored on the device only, not in CloudKit sync, but **included in device backups**. Kept 53 weeks, deleted on disconnect, profile switch or deletion, or age change. |
 | AI | Weekly summary (up to 8 weeks: sessions, rest days, average sleep) goes to Anthropic (USA) only after a separate consent. Saved AI recommendations stay after disconnect. |

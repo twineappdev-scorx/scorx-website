@@ -7,7 +7,7 @@ ScorX is an Australian-developed iOS app for youth sports performance tracking a
 - ScorX Free is free forever with no credit card required, limited to 5 teams, 25 players in total and 20 saved games (at 20 saved games a new game can't be saved until one is deleted or the user upgrades to Premium). If a trial ends or Premium stops while over the Free limits, everything recorded is kept and stays viewable; new games, teams or players can't be added until back under the limit or upgraded
 - ScorX Premium (A$49.99/year or A$4.99/month) removes the limits (unlimited teams, players, saved games and custom metrics) and adds AI analytics, voice stat recording, the full run drill library, the full Player Card library, export and iCloud sync
 - Three pillars: Score it, Track it, Train it
-- Train: 14 baseline athleticism metrics plus custom metrics (1 on Free, unlimited on Premium), a Development Plan, Drill and Play Libraries with animators (AFL drills, plus running drills for every sport), Training Sessions and Run Session. Details: https://www.scorx.com.au/train.html
+- Train: 14 baseline athleticism metrics plus custom metrics (1 on Free, unlimited on Premium), a Development Plan, Drill and Play Libraries with animators (AFL drills, plus running drills for every sport), Training Sessions and Run Session, plus an optional Apple Health connection for training load and rest (Premium, athletes aged 15+). Details: https://www.scorx.com.au/train.html
 - AI Training Recommendations identify skill development priorities from game statistics (Premium)
 - Age and sex-specific athleticism benchmarking (Free)
 - Career Timeline is free — permanent record of athlete development across sports and seasons
@@ -54,6 +54,7 @@ ScorX is an Australian-developed iOS app for youth sports performance tracking a
 - **PlayHQ Import**: Import a team from a spreadsheet (.xlsx or .csv) exported from PlayHQ. Free.
 - **iPad Team Mode**: Magnet board and lineup planning. Free.
 - **Game Pack Export/Import and Share Extension**: Move games between devices and people. Free.
+- **Apple Health**: Optional connection (Premium, 30-day trial included; athlete profiles aged 15 and over, one profile per iPhone) that shows weekly training load and rest. ScorX reads workouts, heart rate during workouts and sleep, and can save games and logged training to Apple Health as workouts. Data is stored on the iPhone only and never shared with coaches, parents, clubs or teams. An optional weekly summary (sessions, rest days, average sleep) is sent to Anthropic for AI recommendations only after a separate consent. General guideline, not medical advice. Details: https://www.scorx.com.au/train.html#apple-health and https://www.scorx.com.au/privacy.html#apple-health
 - **AI Training Recommendations**: Personalised recommendations based on actual performance gaps, plus AI athleticism insight. Update every 30 days or after 5 games. Premium.
 - **AI Season Narratives**: AI-generated season summary and development story. Premium.
 - **Player Cards**: Shareable performance graphics. One standard style is free; the full library, Share Cards carousel, sticker format and custom colours are Premium.
