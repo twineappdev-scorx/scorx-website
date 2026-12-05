@@ -251,11 +251,12 @@ the tier model changed in April 2026 and again on 2026-11-19, and older pages ma
 
 1. **ScorX Free:** $0 forever. Limits: 5 teams, 25 players, 20 saved games (in total; at
    the cap a new game can't be saved until one is deleted or you upgrade). Includes all
-   scoring, tracking and coaching tools, age/sex benchmarking, and all Train tools except
-   AI recommendations and the full run drill library. No credit card.
+   scoring, tracking and coaching tools, age/sex benchmarking, and Train tools including the
+   workout logger, coach's programs and a PB tag. AI recommendations, S&C plans, PB detail and
+   PB cards, and the full run drill library are Premium. No credit card.
 2. **ScorX Premium:** A$4.99/month or A$49.99/year. Unlimited teams, players, games and
    custom metrics; AI training recommendations; full run drill library and custom run
-   drills; voice stat recording; full Player Card library and Share Cards; AI Season
+   drills; S&C plans, PB detail and PB cards; voice stat recording; full Player Card library and Share Cards; AI Season
    Narratives; PDF/CSV export and iCloud sync. 30-day free trial of full Premium, no card
    required. Family Sharing for up to 5 members.
 

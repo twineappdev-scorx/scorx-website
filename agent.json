@@ -60,13 +60,14 @@
     "free_limits": {"teams": 5, "players": 25, "saved_games": 20, "custom_metrics": 1, "note": "5 teams and 25 players in total across the account; 20 saved games in total, not per month. At the cap a new game can't be saved until one is deleted or the user upgrades. If a trial ends or Premium stops while over the limits, everything recorded is kept and stays viewable, but new games, teams or players can't be added until back under the limit or upgraded."},
     "premium_limits": {"teams": "unlimited", "players": "unlimited", "saved_games": "unlimited", "custom_metrics": "unlimited"},
     "trial": {"days": 30, "requires_card": false, "scope": "Full Premium, with no team, player or game limits"},
-    "premium_buckets": ["Unlimited teams, players, games and custom metrics", "Voice stat recording", "AI analytics", "Train (full run drill library, custom run drills)", "Graphics", "Data portability"]
+    "premium_buckets": ["Unlimited teams, players, games and custom metrics", "Voice stat recording", "AI analytics", "Train (full run drill library, custom run drills, S&C plans, PB detail and PB cards)", "Graphics", "Data portability"]
   },
   "train": {
     "summary": "Training tools for the athlete: measure, plan, drill, retest.",
     "detail_url": "https://www.scorx.com.au/train.html",
-    "free": ["14 baseline athleticism metrics with trend charts", "Age and sex-specific benchmarking", "Goal mode", "1 custom metric", "Big goal", "Development Plan", "Beep Test, 800m and 2km time trials", "Drill Library and Drill Animator (AFL drills, plus running drills for every sport)", "Play Library and Play Animator", "Training Sessions and Run Session with beep pacing", "Drill assignment and team results", "Favourite drills", "Injury prevention and general programs"],
-    "premium": ["AI training recommendations and athleticism insight", "Full run drill library (sprint and interval drills)", "Custom run drills", "Unlimited custom metrics"]
+    "free": ["14 baseline athleticism metrics with trend charts", "Age and sex-specific benchmarking", "Goal mode", "1 custom metric", "Big goal", "Development Plan", "Beep Test, 800m and 2km time trials", "Drill Library and Drill Animator (AFL drills, plus running drills for every sport)", "Play Library and Play Animator", "Training Sessions and Run Session with beep pacing", "Drill assignment and team results", "Favourite drills", "Injury prevention and general programs", "Workout logger", "Log training done with a team or on your own", "Coach's programs, including sending one to another athlete as a file", "Field sessions", "PB tag"],
+    "premium": ["AI training recommendations and athleticism insight", "Full run drill library (sprint and interval drills)", "Custom run drills", "Unlimited custom metrics", "S&C plans (templates and AI-generated)", "PB improvement, PB history and the PB card", "PBs on a logged session", "Apple Watch workout link (optional, Apple Health)"],
+    "note": "Workout logs, plans and PBs are stored on the device only and are not part of iCloud sync."
   },
   "graphics": {
     "summary": "Built-in sports graphic generator. Shareable graphics are generated from games scored in the app — no manual data entry and no design template. Rendered on-device, so they work offline.",
@@ -121,6 +122,8 @@
     "Family Sharing for up to 5 members (Premium)",
     "AI Training Recommendations update every 30 days or after 5 games (Premium)",
     "Career Timeline is free",
+    "Workout logging, logging team training, coach's programs and field sessions are free; S&C plans, PB detail and PB cards are Premium",
+    "Workout logs, plans and PBs stay on the device and are not part of iCloud sync",
     "Free limits: 5 teams, 25 players in total, 20 saved games in total",
     "Age and sex-specific benchmarking is free",
     "Voice stat recording is Premium (team sports, iOS 26 or later)",

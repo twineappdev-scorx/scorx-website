@@ -50,14 +50,19 @@
           "Training Sessions and Run Session with beep pacing",
           "Drill assignment to a squad and team results",
           "Favourite drills",
-          "Injury prevention and general programs"
+          "Injury prevention and general programs",
+          "Workout logger: log gym and strength sessions with sets, reps, a rest timer and autosave",
+          "Log training you did with a team or on your own, in about 30 seconds",
+          "Coach's programs: enter a program once, run it yourself, and send it to another athlete as a file",
+          "Field sessions: build and run your own skills and running sessions",
+          "Personal best (PB) tag on workouts, Measure results and the Home feed"
         ],
         "devices": [
           "iPad Team Mode (magnet board, lineup planning)",
           "Share Extension"
         ]
       },
-      "notes": "Scoring, tracking and training tools. Free forever, no credit card required. Limits: 5 teams, 25 players in total, 20 saved games. If a trial ends or Premium stops while over these limits, everything recorded is kept and stays viewable; new games, teams or players can't be added until back under the limit or upgraded. Cancel anytime in your App Store settings."
+      "notes": "Scoring, tracking, training and workout logging tools; plans, PB detail and PB cards are Premium. Workout logs, plans and PBs stay on your device and are not part of iCloud sync. Free forever, no credit card required. Limits: 5 teams, 25 players in total, 20 saved games. If a trial ends or Premium stops while over these limits, everything recorded is kept and stays viewable; new games, teams or players can't be added until back under the limit or upgraded. Cancel anytime in your App Store settings."
     },
     {
       "id": "premium",
@@ -102,7 +107,11 @@
           "bucket": "Train",
           "features": [
             "Full run drill library (sprint and interval drills)",
-            "Custom run drills"
+            "Custom run drills",
+            "S&C plans: starter templates and AI-generated plans, with suggested loads that pre-fill your workout",
+            "PB detail: how much you improved, PB history, and the PB card (shows the improvement only, never the load)",
+            "Add PBs to a logged session",
+            "Link a matching Apple Watch workout to a logged session (Apple Health, optional)"
           ]
         },
         {

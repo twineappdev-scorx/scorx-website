@@ -90,6 +90,26 @@ Tier: **F** = ScorX Free, **P** = ScorX Premium.
 | Injury prevention and general programs | F | |
 | AI training recommendations and AI athleticism insight | P | Regenerates every 30 days or after 5 games |
 
+### Workouts and PBs (source: athlete-workout-PRD v1.7, 5 Dec 2026; confirm against the shipped build before release)
+| Feature | Tier | Notes |
+|---|---|---|
+| Workout logger (sets, reps, rest timer, autosave, blocks/supersets) | F | Offline. Stored on the device only |
+| Start (Gym or Field) and Log (training done with a team or on your own) | F | Team sessions are logged, never started |
+| Coach's programs: enter once, run from Gym, label "Set by" | F | Not scheduled. Entered by hand; ScorX has no TeamBuildr import |
+| Send a coach's program as a `.scorxprogram` file | F | Prescription only: never loads, results, ids or dates of birth. No account or server |
+| Field sessions (build and run your own skills/running sessions) | F | Saving a session to reuse is Premium (`canUseTrainingSessions()`), as for Training Sessions. **Check: `pricing.json` lists Training Sessions as Free** |
+| PB tag on workouts and Measure results | F | Tag, exercise and date only |
+| S&C plans: starter templates, AI-generated plans, game-aware nudge, scheduling a coach's program | P | AI plans share the monthly AI insight allowance |
+| PB improvement, PB history, PB card, PB entry on a log | P | The card shows the improvement only, never the load |
+| Watch link ("Who was this with?") | P | Apple Health profile only, aged 15+ |
+
+Rules for copy:
+- Workout logs, plans, coach's programs and PBs stay on the device. They are **not** part of iCloud sync (a Premium feature). Never imply they are backed up or synced.
+- Age rules for weighted exercises (13+, supervision under 16) are **not published on the website** (owner decision 2026-12-05). Say "exercises", and that options depend on the athlete's age if asked.
+- Don't claim an accredited S&C coach has reviewed the templates until the review is done.
+- S&C done with a team is not written to Apple Health; personal workouts and field logs are. Apple Health copy goes live only on the release day of the Health build.
+- Don't quote TeamBuildr's ratings or reviews. Compare features and fit only.
+
 ### Premium extras
 Unlimited teams, players, games and custom metrics; Family Sharing (5 members); 30-day full trial, no card.
 
