@@ -3705,3 +3705,20 @@ footer::before {
 .brand-wordmark__x { height: 1.15em; width: auto; margin-left: 0.06em; display: block; }
 .logo.brand-wordmark { font-family: var(--font-text); font-weight: 800; font-size: 1.6rem; color: #fff; letter-spacing: 0.01em; gap: 0; }
 .logo.brand-wordmark::after { display: none; }
+
+/* ===== Guide pages: evergreen informational pages (the sports stats-to-track guides and the AFL disposals page) ===== */
+.guide-page h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.15; margin-bottom: 1rem; color: var(--scorx-deep-navy); }
+.guide-page h2 { font-size: clamp(1.45rem, 3.5vw, 1.9rem); line-height: 1.2; margin: 2.5rem 0 0.75rem; }
+.guide-page h3 { font-size: clamp(1.15rem, 2.5vw, 1.35rem); }
+nav.guide-crumbs { display: block; max-width: none; margin: 0 0 1rem; padding: 0; font-size: 0.9rem; }
+.guide-page .comparison-table td:first-child { min-width: 0; }
+@media (max-width: 640px) {
+  .guide-page .comparison-table thead { display: none; }
+  .guide-page .comparison-table,
+  .guide-page .comparison-table tbody,
+  .guide-page .comparison-table tr,
+  .guide-page .comparison-table td { display: block; width: 100%; }
+  .guide-page .comparison-table tr { border-bottom: 1px solid rgba(0, 0, 0, 0.08); padding: 0.5rem 0; }
+  .guide-page .comparison-table td { border-bottom: none; padding: 0.25rem 1rem; }
+  .guide-page .comparison-table td:first-child { font-weight: 700; padding-top: 0.75rem; }
+}
