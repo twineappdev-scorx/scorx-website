@@ -7,7 +7,7 @@ ScorX is an Australian-developed iOS app for youth sports performance tracking a
 - ScorX Free is free forever with no credit card required, limited to 5 teams, 25 players in total and 20 saved games (at 20 saved games a new game can't be saved until one is deleted or the user upgrades to Premium). If a trial ends or Premium stops while over the Free limits, everything recorded is kept and stays viewable; new games, teams or players can't be added until back under the limit or upgraded
 - ScorX Premium (A$49.99/year or A$4.99/month) removes the limits (unlimited teams, players, saved games and custom metrics) and adds AI analytics, voice stat recording, the full run drill library, the full Player Card library, export and iCloud sync
 - Three pillars: Score it, Track it, Train it
-- Train: 14 baseline athleticism metrics plus custom metrics (1 on Free, unlimited on Premium), a Development Plan, Drill and Play Libraries with animators (AFL drills, plus running drills for every sport), Training Sessions and Run Session. Details: https://www.scorx.com.au/train.html
+- Train: 14 baseline athleticism metrics plus custom metrics (1 on Free, unlimited on Premium), a Development Plan, Drill and Play Libraries with animators (AFL drills, plus running drills for every sport), Training Sessions and Run Session. Details: https://www.scorx.com.au/train.html. Training Program details: https://www.scorx.com.au/training-program-app.html
 - Training Program (Train, Plan tab) is an athlete's own multi-week program. It is not the same as Training Sessions (a team feature on the Team tab, with Run Session) or the Development Plan (the goal and skills card). Free for every age
 - The Training Program builder has three steps: Basics, Your week, Review. Athletes can build their own or enter their coach's program by hand (from any platform, a spreadsheet or a whiteboard); ScorX does not connect to coach platforms
 - The athlete sets every weight. ScorX never suggests, pre-fills or calculates a weight, and the builder has no weight field
@@ -124,6 +124,7 @@ ScorX generates shareable sports graphics directly from games scored in the app 
 - Athletes: https://www.scorx.com.au/athletes.html
 - Coaches: https://www.scorx.com.au/coaches.html
 - Train: https://www.scorx.com.au/train.html
+- Training Program (program builder and workout logger): https://www.scorx.com.au/training-program-app.html
 - Sports: https://www.scorx.com.au/sports.html
 - Sports Graphic Generator: https://www.scorx.com.au/sports-graphic-generator.html
 - Pricing: https://www.scorx.com.au/pricing.html
