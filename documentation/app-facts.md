@@ -1,6 +1,6 @@
 # ScorX app facts for website copy
 
-**Last verified:** 2026-11-19, by owner interview against the current App Store build.
+**Last verified:** 2026-11-19, by owner interview against the current App Store build. The "Athlete workouts and Training Program" section was added 2026-12-10 from the product PRD (v1.9, sections 1 and 2), the program builder design mockup and the owner's confirmation that the feature is live and the tier split is final. It was not checked against the app itself.
 **Use with:** `pricing.json` (prices, limits, tier lists). If this file and `pricing.json` disagree, stop and ask the owner. Don't pick one.
 
 This file is the only feature reference for site copy. Agents can't see the app repo, so anything not listed here is unverified: leave existing copy alone and raise it in your hand-off note.
@@ -13,7 +13,7 @@ This file is the only feature reference for site copy. Agents can't see the app 
 |---|---|---|
 | D1 | Free tier limits | **Real: 5 teams, 25 players, 20 saved games.** The site must change to match. |
 | D1b | What happens at the 20-game cap | **New games are blocked.** To save another, delete a game or upgrade to Premium. The 20 is a total, not per month. |
-| D2 | Train tiers | Within Train, **only AI training recommendations and the full run drill library (sprint/interval drills and custom run drills) are Premium.** Everything else in Train is Free: Development Plan, BHAG, goal mode, **age/sex benchmarking (moved from Premium to Free)**, drill and play libraries including save/import, Training Sessions and Run Session, drill assignment and team results, favourites, injury prevention programs. |
+| D2 | Train tiers | **Superseded in part by D25 (2026-12-10).** Within Train, **only AI training recommendations and the full run drill library (sprint/interval drills and custom run drills) are Premium.** Everything else in Train is Free: Development Plan, BHAG, goal mode, **age/sex benchmarking (moved from Premium to Free)**, drill and play libraries including save/import, Training Sessions and Run Session, drill assignment and team results, favourites, injury prevention programs. |
 | D3a | Athleticism metrics | **14 baseline metrics**, plus custom metrics: Free 1, Premium unlimited. Replace every "10 metrics". |
 | D3b | Trial scope | **Full Premium for 30 days, no card**, with no team/player/game limits during the trial. (The scope doc said the trial excluded export and limits. That was wrong.) |
 | D3c | Free card wording | Keep **"One standard Player Card style"**. The full card library, Share Cards carousel, sticker cards and card configurator are Premium. |
@@ -89,6 +89,55 @@ Tier: **F** = ScorX Free, **P** = ScorX Premium.
 | Favourite drills | F | |
 | Injury prevention and general programs | F | |
 | AI training recommendations and AI athleticism insight | P | Regenerates every 30 days or after 5 games |
+
+### Athlete workouts and Training Program (added 2026-12-10)
+
+Owner decisions, 2026-12-10:
+
+| ID | Question | Answer |
+|---|---|---|
+| D25 | Is the athlete workouts feature released? | **Live in the App Store build.** |
+| D26 | Tier split | **Final, as the table below.** It adds Premium items to Train, so "only AI recommendations and the full run drill library are Premium" (D2) is no longer true. Write "all Train tools except AI recommendations, the full run drill library, ScorX templates and AI plans, and PB detail and cards". |
+| D27 | Public wording for the age rule (legal review of the wording is pending) | **State the fact only:** "ScorX-written programs are for adults (18+). Under-18s build their own program, with a parent or coach." No safety, medical or "suitable for kids" claims. Don't describe the acknowledgement checkbox or the supervision line. |
+| D28 | Names | The Plan-tab card is **Training Program**. The builder has three steps: **Basics, Your week, Review**. The old names "S&C plan", "Plan card" and "Build a program" (as the card's title) are retired. |
+| D29 | New page | A dedicated Training Programs page is wanted, after `seo-strategy` keyword research (as D17 and D21). |
+
+Name guide: **Training Program** is an athlete's own multi-week program. **Training Sessions** (with Run Session) are the team feature on the Team tab. **Development Plan** is the goal and skills card. Don't use one for another.
+
+**How it works (for copy)**
+- **Where:** Train → Plan → **Training Program** card, for every tier and age. It opens one screen with each way to get a program: build your own, add your coach's, and, for 18+ profiles, a ScorX program (template) or an AI plan.
+- **Builder, three steps:** **Basics** (name, number of weeks and training days, who wrote it: Me or My coach, who it was set by, notes), **Your week** (a card for each training day: pick exercises, add sets, set the reps for each set, group exercises into supersets, reorder, replace or remove), **Review** (check the week-by-week totals, then save). A program can be split into phases that build up and ease off (optional; up to 12 weeks).
+- **Exercises:** a library grouped into eight categories (Speed, Strength, Power and jump, Change of direction, Conditioning, Core and stability, Mobility, Injury prevention), each with sub-types such as Squat or Hinge, and short written coaching cues. Custom exercises can be added.
+- **The athlete sets every number.** ScorX supplies the structure and the library. It never suggests, pre-fills or calculates a weight, and the builder has no weight field. A coach's "@ 70%" or "RPE 7" goes in a note as text. In the logger, last time's weight is shown and one tap ("Same as last time") copies it.
+- **Run and schedule:** run a program from Start → Gym, or schedule it so each session appears on its day on Today. One scheduled program at a time.
+- **Coach's program:** copy a program from TeamBuildr, a spreadsheet or the whiteboard into the builder (set Who wrote it to My coach). ScorX doesn't connect to TeamBuildr or any coach platform. The athlete enters it.
+- **Share a program:** as a `.scorxprogram` file by AirDrop, Messages or Mail. It carries the plan only, never weights, results or personal details. It isn't in-app sharing.
+- **Logger:** one scrolling list, supersets and circuits shown as a labelled block, exercises in a fixed order, sets pre-filled with the program's reps and confirmed with a tick, optional rest timer, "last time" on each exercise, autosave after every set, resume an unfinished workout, session effort 1–10.
+- **Start and Log:** Start a Gym or Field session on your own. Log training already done (a team session or a personal one) in under 30 seconds.
+- **Field sessions:** athletes build and run their own skills and running sessions from the existing libraries.
+- **Personal bests (PBs):** found automatically from sets the athlete actually did (heaviest weight for 1, 3, 5, 8 or 10 reps; most bodyweight reps; longest hold; fastest timed and best jump or distance results from Measure). No estimated 1RM. A PB card shows the improvement only ("+7.5 kg"), never the absolute load, time or reps.
+- **Where the data lives:** on the device only. No account and no sign-in. No cloud sync of workouts, so don't connect them to the iCloud sync or export claims. Works offline.
+
+| Feature | Tier | Notes |
+|---|---|---|
+| Workout logger, Start, Log, team context, Field sessions (build and run) | F | |
+| Training Program builder: build your own, add your coach's, run, schedule, share as a file | F | All ages. Weighted exercises 13+ only; bodyweight work for all |
+| PB tag (exercise and date) | F | |
+| PB improvement, finish-screen celebration, PB history, PB card | P | |
+| PB entry on a logged session | P | |
+| ScorX programs (templates) | P | 18+ only. Hidden, not locked, for under-18s |
+| AI plans | P | 18+ only. Share the monthly AI insight allowance |
+| Saving a field session to reuse | P | |
+
+**Don't claim**
+- Any weight, load or percentage suggestion by ScorX, or that programs adapt to the athlete.
+- A TeamBuildr (or other platform) integration or import.
+- Medical, injury-prevention or "safe for kids" claims.
+- Leaderboards or comparing loads (there are none).
+- Workouts syncing across devices or exporting to PDF/CSV.
+- The Apple Watch link and Apple Health write-back, which stay embargoed until that build is live (see Apple Health, below).
+- Any starter "skeleton" or ready-made program for under-18s. It was proposed in the design and is undecided with legal.
+- Competitor ratings or complaints from the PRD (D13).
 
 ### Premium extras
 Unlimited teams, players, games and custom metrics; Family Sharing (5 members); 30-day full trial, no card.
