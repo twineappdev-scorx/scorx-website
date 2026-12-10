@@ -92,10 +92,9 @@ Three or four games of numbers make for a far calmer conversation with a coach t
 
 ## More on game time
 
-- [AFL Junior Rules explained for parents](https://www.scorx.com.au/blog/afl-junior-rules-explained-parents/)
-- [Junior footy bench time: what to do](https://www.scorx.com.au/blog/junior-footy-bench-time-what-to-do/)
-- [Junior footy rotations and player development](https://www.scorx.com.au/blog/junior-footy-rotations-development/)
-- [How clubs track junior game time](https://www.scorx.com.au/blog/how-clubs-track-junior-game-time/)
+- [What junior AFL positions develop in kids under 12, and why rotating matters](https://www.scorx.com.au/blog/junior-afl-positions-player-development/)
+- [The parent's guide to junior AFL: U8–U13s](https://www.scorx.com.au/blog/afl-junior-development-guide-by-age/)
+- [Tracking rotations and playing time on iPad](https://www.scorx.com.au/afl-rotations-app.html)
 
 Many clubs run game day through a coach-and-club platform such as Rookie Me Play, while ScorX is the family-side record of one player's season. If you're wondering how the two fit together, we've written up [ScorX vs Rookie Me](https://www.scorx.com.au/scorx-vs-rookie-me.html).
 

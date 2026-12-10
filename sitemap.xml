@@ -92,7 +92,7 @@ layout: null
         {%- if page.url contains 'privacy' or page.url contains 'terms' %}
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
-        {%- elsif page.url == '/train.html' %}
+        {%- elsif page.url == '/train.html' or page.url == '/training-program-app.html' %}
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
         {%- elsif page.url contains 'features' or page.url contains 'pricing' or page.url contains 'download' %}

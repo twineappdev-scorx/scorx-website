@@ -1,7 +1,7 @@
 {
-  "schema": "scorx-pricing/1.1",
-  "updated": "2026-11-19",
-  "verified_by": "Owner interview 2026-11-19 (see documentation/app-facts.md)",
+  "schema": "scorx-pricing/1.2",
+  "updated": "2026-12-10",
+  "verified_by": "Owner interview 2026-11-19 and owner confirmation 2026-12-10 (see documentation/app-facts.md)",
   "currency": "AUD",
   "tiers": [
     {
@@ -44,6 +44,10 @@
           "1 custom metric",
           "Big goal (BHAG)",
           "Development Plan: skill slots with 2 drills each, outcome goal, S&C goal",
+          "Training Program: build your own multi-week program or add your coach's (three steps: Basics, Your week, Review), run it and schedule it. You set every weight",
+          "Workout logger: supersets, fixed exercise order, rest timer, last-time reference, autosave",
+          "Start and Log: run your own Gym or Field session, or log training already done with a team or on your own",
+          "Personal best (PB) tag on each new PB",
           "Run drills: Beep Test, 800m time trial, 2km time trial",
           "Drill Library and Drill Animator (AFL drills, plus running drills for every sport), including save and import",
           "Play Library and Play Animator, including save and import",
@@ -102,7 +106,10 @@
           "bucket": "Train",
           "features": [
             "Full run drill library (sprint and interval drills)",
-            "Custom run drills"
+            "Custom run drills",
+            "ScorX programs (templates) and AI plans, for athletes 18 and over",
+            "PB improvement, finish-screen celebration and history, PB cards, and PB entry on a logged session",
+            "Saving a field session to reuse"
           ]
         },
         {

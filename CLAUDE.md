@@ -245,16 +245,19 @@ There is no local bundler or package.json. When making changes:
 
 ### Pricing Tiers
 **`pricing.json` is the single source of truth.** Read it before writing any pricing copy;
-the tier model changed in April 2026 and again on 2026-11-19, and older pages may still be stale.
+the tier model changed in April 2026, on 2026-11-19 and on 2026-12-10, and older pages may still be stale.
 **`documentation/app-facts.md` is the feature and tier reference** (verified with the owner
 2026-11-19). Don't use the app's internal name "Basic" in site copy; the tier is "ScorX Free".
 
 1. **ScorX Free:** $0 forever. Limits: 5 teams, 25 players, 20 saved games (in total; at
    the cap a new game can't be saved until one is deleted or you upgrade). Includes all
-   scoring, tracking and coaching tools, age/sex benchmarking, and all Train tools except
-   AI recommendations and the full run drill library. No credit card.
+   scoring, tracking and coaching tools, age/sex benchmarking, the workout logger, the
+   Training Program builder (build your own or add your coach's, run and schedule it), PB
+   tags, and all Train tools except AI recommendations, the full run drill library, ScorX
+   templates and AI plans, and PB detail and cards. No credit card.
 2. **ScorX Premium:** A$4.99/month or A$49.99/year. Unlimited teams, players, games and
-   custom metrics; AI training recommendations; full run drill library and custom run
+   custom metrics; AI training recommendations; ScorX templates and AI plans (18+ only);
+   PB improvement, celebration and PB cards; full run drill library and custom run
    drills; voice stat recording; full Player Card library and Share Cards; AI Season
    Narratives; PDF/CSV export and iCloud sync. 30-day free trial of full Premium, no card
    required. Family Sharing for up to 5 members.
@@ -271,6 +274,11 @@ When updating content, maintain these established claims:
 - "30-day free trial, no credit card required"
 - "16 sports supported"
 - "14 athleticism metrics" (plus custom metrics: 1 on Free, unlimited on Premium)
+
+Training Program: the Plan-tab card is "Training Program" and the builder's steps are
+Basics, Your week, Review. Never say "S&C plan" or "Plan card". ScorX never suggests a
+weight. Say "ScorX-written programs are for adults (18+)" and make no safety or medical
+claims. Full detail: `documentation/app-facts.md`.
 
 Never claim: unlimited/no caps on Free, "10 metrics", benchmarking as Premium, or "no tracking"
 (PostHog analytics is live in the app; say "No ads. We never sell your data. Data collection is opt-in and only used to improve the app.").

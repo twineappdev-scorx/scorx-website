@@ -39,3 +39,12 @@ body.train-page .closer__trust li { font-size: 14px; font-weight: 600; color: rg
   .tr-split { grid-template-columns: 1fr 1fr; gap: 56px; }
   .tr-split--alt .tr-copy { order: 2; }
 }
+
+/* Training Program page (/training-program-app.html): tier table. Small block, no existing table component fits. */
+.tp-table-wrap { overflow-x: auto; }
+.tp-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.tp-table__cap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.tp-table th, .tp-table td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line-strong, #D2DCE2); vertical-align: middle; }
+.tp-table th { color: var(--ink); font-weight: 700; }
+.tp-table td { color: var(--ink); line-height: 1.45; }
+.tp-table td:last-child, .tp-table th:last-child { width: 1%; white-space: nowrap; }

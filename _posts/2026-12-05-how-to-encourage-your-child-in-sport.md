@@ -5,8 +5,9 @@ category: "Guide"
 author: "Tim Stoddard"
 read_time: 6
 keywords: "how to encourage your child in sport, supporting your child in sport, praising kids in sport, sports parent tips, how to support young athlete"
-og_image: /images/club_car_park_walk.jpg
-excerpt_image: /images/club_car_park_walk.webp
+# ASSET NEEDED: upload images/club_car_park_walk.jpg (1200x630) and images/club_car_park_walk.webp, then uncomment these two lines.
+# og_image: /images/club_car_park_walk.jpg
+# excerpt_image: /images/club_car_park_walk.webp
 ---
 
 Most of us find it easy to praise other people's kids and strangely hard to praise our own, especially in front of other parents. Our kids notice. Being gracious to another family is good sportsmanship, but if your own child hears nothing from you in that moment, what they take away isn't "Dad's a good sport." It's "Dad was proud of someone else."
