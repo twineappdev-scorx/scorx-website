@@ -6,7 +6,7 @@ category: "Coaching"
 author: "Tim Stoddard"
 read_time: 6
 keywords: "youth sports statistics, junior athlete performance metrics, sports stats for kids, player development analytics"
-last_modified_at: 2026-07-19
+last_modified_at: 2026-12-10
 ---
 
 Every parent tracking their child's game has been there: you've got a spreadsheet full of numbers, or a notebook of tallies, and you're not sure what any of it actually means for next Saturday's training session.
@@ -45,17 +45,23 @@ Quality metrics are harder to collect by hand mid-game, which is why most youth 
 - Ground ball wins
 - Pressure acts (tackles, spoils, chases)
 
+New to AFL stats? Start with [what counts as a disposal, and how many is good for a junior](https://www.scorx.com.au/sports/afl/disposals/).
+
 ### Basketball
 - True shooting percentage (accounts for three-pointers and free throws)
 - Assist-to-turnover ratio
 - Defensive rebounds vs. offensive rebounds
 - Contested shots vs. open shots
 
+For a full breakdown by age group, see [what stats matter in youth basketball](https://www.scorx.com.au/sports/basketball/stats-to-track/).
+
 ### Netball
 - Centre pass receive rate (for centre and wing attack)
 - Turnover causes vs. turnovers conceded
 - Goal conversion rate (for goal shooter and goal attack)
 - Intercepts and deflections
+
+For every position from GS to GK, see the [netball stats to track guide](https://www.scorx.com.au/sports/netball/stats-to-track/).
 
 ### Soccer
 - Pass completion rate in the final third

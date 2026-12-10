@@ -85,6 +85,8 @@ ScorX generates shareable sports graphics directly from games scored in the app 
 - No limit on the number of graphics generated, on either plan. Every card carries a small, discreet ScorX mark in the corner — identical on ScorX Free and ScorX Premium; Premium does not remove it.
 - The format library grows with app updates; new card types appear automatically at no extra cost.
 - Details: https://www.scorx.com.au/sports-graphic-generator.html
+- Final score graphics (free web card maker): https://www.scorx.com.au/final-score-graphic.html
+- Player stat graphics (in the app): https://www.scorx.com.au/player-stat-graphic.html
 
 ## Technical Details
 - Platform: iOS 18.0 or later (iPhone and iPad)
@@ -128,6 +130,9 @@ ScorX generates shareable sports graphics directly from games scored in the app 
 - Sports: https://www.scorx.com.au/sports.html
 - Sports Graphic Generator: https://www.scorx.com.au/sports-graphic-generator.html
 - Pricing: https://www.scorx.com.au/pricing.html
+- Guide: netball stats to track, by position: https://www.scorx.com.au/sports/netball/stats-to-track/
+- Guide: what stats matter in youth basketball, by age: https://www.scorx.com.au/sports/basketball/stats-to-track/
+- Guide: what is a disposal in AFL: https://www.scorx.com.au/sports/afl/disposals/
 - Blog: https://www.scorx.com.au/blog/
 - Download: https://www.scorx.com.au/download.html
 - Support: https://www.scorx.com.au/support.html
