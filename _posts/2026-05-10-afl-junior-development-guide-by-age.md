@@ -1,6 +1,7 @@
 ---
 title: "The Parent's Guide to Junior AFL: U8-U13s"
-description: "AFL junior rules by age group explained — field sizes, team sizes, contact rules, and what your child should actually be focusing on at U8 through U13."
+seo_title: "Junior AFL Rules by Age Group: U8 to U13 Parent's Guide"
+description: "Junior AFL rules by age group, U8 to U13: field and team sizes, tackling, when scores count, and what your child should focus on at each age. Table inside."
 category: "AFL Guide"
 author: "Tim Stoddard"
 read_time: 8
