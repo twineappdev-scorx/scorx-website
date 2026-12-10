@@ -9,11 +9,11 @@ keywords: "testing days youth sport, sports academy testing day, youth athlete a
 last_modified_at: 2026-11-22
 faq:
   - q: "Do I need to prepare my child for a testing day?"
-    a: "Not in any special way. Turning up rested, fed and having done normal training in the weeks before is enough. Cramming sprint drills the week of a test won't change much. Our <a href=\"https://www.scorx.com.au/blog/prepare-for-afl-academy-testing-day/\">testing day preparation guide</a> covers the practical side."
+    a: "Not in any special way. Turning up rested, fed and having done normal training in the weeks before is enough. Cramming sprint drills the week of a test won't change much."
   - q: "What's a good sprint or jump result for a junior athlete?"
     a: "It depends on age, growth stage and sport, so there's no single number worth chasing. A kid's own result compared with their own result six months earlier tells you far more."
   - q: "Are testing days only for elite pathway programs?"
-    a: "Mostly. Community clubs generally don't run formal testing days. They're mainly used by academies, state programs and higher-level trials, where kids who've never trained together are being compared. See <a href=\"https://www.scorx.com.au/blog/junior-footy-academies-explained/\">junior footy academies explained</a>."
+    a: "Mostly. Community clubs generally don't run formal testing days. They're mainly used by academies, state programs and higher-level trials, where kids who've never trained together are being compared."
   - q: "Should my child feel anxious about a testing day?"
     a: "It helps to frame it as one input among many, not a pass or fail moment. Testing measures a moment, not a ceiling."
   - q: "Can a bad testing day undo a good season?"
@@ -44,11 +44,11 @@ A few reasons, and none of them are about replacing what a coach sees with their
 
 Programs vary, but most testing days draw on the same handful of tests. None of them is a measure of how good a footballer a kid is. Each one is a snapshot of a single physical quality.
 
-- **Beep test.** A shuttle run to music that gets faster, used to gauge endurance. Read more in [beep test scores for junior footy](https://www.scorx.com.au/blog/beep-test-junior-footy-scores/).
-- **20m sprint.** Straight-line speed over a short distance, timed. See the [20m sprint test for young athletes](https://www.scorx.com.au/blog/20m-sprint-test-young-athletes/).
-- **Vertical jump and agility.** Leg power and change of direction through cones. See [vertical jump and agility tests in junior AFL](https://www.scorx.com.au/blog/vertical-jump-agility-tests-junior-afl/).
+- **Beep test.** A shuttle run to music that gets faster, used to gauge endurance.
+- **20m sprint.** Straight-line speed over a short distance, timed. More on speed in [why speed changes everything for young athletes](https://www.scorx.com.au/blog/how-to-build-speed-young-athletes/).
+- **Vertical jump and agility.** Leg power and change of direction through cones.
 
-How to prepare is simpler than most parents fear: sleep, a decent breakfast, a normal week of training, and a kid who knows what each test looks like beforehand. Our guide to [preparing for an AFL academy testing day](https://www.scorx.com.au/blog/prepare-for-afl-academy-testing-day/) walks through it, and [junior footy academies explained](https://www.scorx.com.au/blog/junior-footy-academies-explained/) covers what the programs are and who they're for.
+How to prepare is simpler than most parents fear: sleep, a decent breakfast, a normal week of training, and a kid who knows what each test looks like beforehand.
 
 Keep the framing in mind. Testing measures a moment, not a ceiling. Kids grow and mature at very different rates, so a result today says little about where they'll be in two years.
 

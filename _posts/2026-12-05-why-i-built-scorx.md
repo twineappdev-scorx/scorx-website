@@ -5,8 +5,9 @@ category: "Feature"
 author: "Tim Stoddard"
 read_time: 6
 keywords: "ScorX app, junior sport development app, youth athlete training app, track kids sport progress, why I built ScorX"
-og_image: /images/backyard_cones_notebook.jpg
-excerpt_image: /images/backyard_cones_notebook.webp
+# ASSET NEEDED: upload images/backyard_cones_notebook.jpg (1200x630) and images/backyard_cones_notebook.webp, then uncomment these two lines.
+# og_image: /images/backyard_cones_notebook.jpg
+# excerpt_image: /images/backyard_cones_notebook.webp
 ---
 
 I built ScorX because I'm an engineer, and when I see a problem I build a process around it. The problem was simple. My kids had plenty of energy and plenty of effort, but no structure to point it at and no way to see whether any of it was working. ScorX gives a young athlete both: a structure for their training and a record of their games, so they can see themselves improve. Grow your game.
