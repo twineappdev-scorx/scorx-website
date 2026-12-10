@@ -117,6 +117,7 @@ Name guide: **Training Program** is an athlete's own multi-week program. **Train
 - **Start and Log:** Start a Gym or Field session on your own. Log training already done (a team session or a personal one) in under 30 seconds.
 - **Field sessions:** athletes build and run their own skills and running sessions from the existing libraries.
 - **Personal bests (PBs):** found automatically from sets the athlete actually did (heaviest weight for 1, 3, 5, 8 or 10 reps; most bodyweight reps; longest hold; fastest timed and best jump or distance results from Measure). No estimated 1RM. A PB card shows the improvement only ("+7.5 kg"), never the absolute load, time or reps.
+- **When the trial ends or Premium stops** (PRD 2.10): saved PB cards and PB detail already seen stay visible; new PBs show the PB tag only; an active ScorX program or AI plan pauses at its current week and resumes on upgrade; a program the athlete or their coach wrote is free, so it keeps running.
 - **Where the data lives:** on the device only. No account and no sign-in. No cloud sync of workouts, so don't connect them to the iCloud sync or export claims. Works offline.
 
 | Feature | Tier | Notes |

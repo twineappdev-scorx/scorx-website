@@ -89,6 +89,19 @@ File names are relative to the repo root. "Page and section" names the slot the 
 | A-14 | iPhone | AI training recommendations | A recommendation card for Alex M. after 5 games, with the refresh note if shown. Account: Premium. | `images/train/ai-recommendations.webp` | webp 800x1731 | `train.html` AI insights (Premium); `coaches.html` weekly recommendations | **P1** |
 | A-15 | iPhone | Training Session editor (fuller) | Optional replacement for `sessioneditor.png`: 4 to 5 blocks (warm-up, skill drill, Rotation, run drill, cool-down) with a total time. | `images/train/session-editor.webp` | webp 800x1731 | `train.html` Training sessions | **P2** |
 
+### 3a-2. Training Program (iPhone), `images/train/` (added 2026-12-10)
+
+Use a Free account unless the row says Premium. Demo data: Alex M., a program called "Off-season strength" (fictional), 4 weeks, 3 training days. Weights in the shots are the athlete's own entries (ScorX never suggests one), so type plausible numbers by hand. No keyboard showing.
+
+| ID | Device | Screen | App state to set up | File | Format | Page and section | Priority |
+|---|---|---|---|---|---|---|---|
+| A-36 | iPhone | Training Program screen (hub) | Train, Plan, Training Program. Show every way to get a program: build your own, add your coach's and, on an 18+ test profile, a ScorX program and an AI plan. If you capture an under-18 profile instead, the ScorX program and AI plan options must not appear. | `images/train/training-program-hub.webp` | webp 800x1731 | `train.html` Training Program | **P0** |
+| A-37 | iPhone | Builder, Basics step | Step 1 of 3: program name, number of weeks, training days, Who wrote it (Me or My coach), Set by, notes. | `images/train/program-builder-basics.webp` | webp 800x1731 | `train.html` Training Program | **P1** |
+| A-38 | iPhone | Builder, Your week: day editor | One training day with 4 to 5 exercise cards. One card shows a set table with + Add set and different reps per set (for example 5, 3, 1). Two cards linked as a **superset** with the coloured rail visible. | `images/train/program-day-editor.webp` | webp 800x1731 | `train.html` Training Program; `athletes.html` Build Your Own Training Program | **P0** |
+| A-39 | iPhone | Builder, Review step | Step 3 of 3: week-by-week totals and the Save button. | `images/train/program-review.webp` | webp 800x1731 | `train.html` Training Program | **P1** |
+| A-40 | iPhone | Workout logger with a superset block | Mid-workout: one scrolling list, a labelled superset block, sets pre-filled with the program's reps and some ticked, "last time" on each exercise, the rest timer showing if it fits. | `images/train/workout-logger-superset.webp` | webp 800x1731 | `train.html` Training Program | **P0** |
+| A-41 | iPhone | PB on the finish screen | Workout finish screen after a new PB, showing the improvement only (for example "+7.5 kg"), never the absolute load. Account: Premium. | `images/train/workout-pb-finish.webp` | webp 800x1731 | `train.html` Training Program (Premium PB detail) | **P1** |
+
 ### 3b. Coaches and iPad
 
 | ID | Device | Screen | App state to set up | File | Format | Page and section | Priority |
@@ -144,6 +157,8 @@ Record in Dark mode with the status bar set as in section 1. Show touches (Simul
 | `train.html` | Run drills | A-12 | `traintabview.webp` |
 | `train.html` | Training sessions | A-11, A-13, A-15, A-26 | `sessioneditor.png` |
 | `train.html` | AI insights (Premium) | A-14 | text only |
+| `train.html` | Training Program | A-36, A-37, A-38, A-39, A-40, A-41 | text only (slots hidden) |
+| `athletes.html` | Build Your Own Training Program | A-38 | text only |
 | `index.html` | Season story, Train block | A-01 (shot 1), A-08 (shot 2), A-04 (shot 3) | `measureview.webp`, `drillcreator.png`, text only |
 | `athletes.html` | Development Plan walkthrough | A-03, A-04, A-05, A-01 | `measureview.webp` for step 1; text only |
 | `coaches.html` | Match invitations, rotations, Perception vs Reality | A-33, A-34, A-35 | text only (slots hidden) |
