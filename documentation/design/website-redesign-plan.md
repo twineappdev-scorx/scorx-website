@@ -1,6 +1,6 @@
 # Website redesign plan: design spec v1.1
 
-Status: draft, reworked for spec v1.1 (revised 13 Dec 2026). Decisions 1 and 2 settled; waiting on 3, 4 and 5 · 17 December 2026
+Status: Implemented 17 Dec 2026 except WP6 screenshots
 Source of truth: `documentation/design/scorx-design-spec-v1.1.md` (with the matching `ScorXTheme.swift` alongside it; both copied from the app repo on 17 Dec 2026)
 Implementers: Sonnet sub-agents, one per work package. Each package lists the files it owns. A package never edits a file it doesn't own.
 

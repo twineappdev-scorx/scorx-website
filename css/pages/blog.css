@@ -238,21 +238,15 @@
    Graphic generator pages (final-score-graphic, player-stat-graphic,
    sports-graphic-generator). Local pieces use the x-local- prefix.
    --------------------------------------------------------------- */
-.x-local-prose > p, .x-local-prose > ul, .x-local-prose > .x-section-head { max-width: 68ch; }
-.x-local-prose > .x-section-head { margin-bottom: 20px; }
 .x-section .x-container > .x-btn-row { margin-top: 24px; }
 .x-section .x-container > .x-sub { margin-top: 16px; }
 .x-section .x-container > .x-grid + .x-text { margin-top: 32px; }
 .x-section .x-container > .x-text { color: var(--text-2); }
 .x-local-emph { font-size: 20px; font-weight: 600; line-height: 1.4; color: var(--text); margin: 24px 0 0; max-width: 68ch; }
-.x-local-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; }
-.x-local-list li { position: relative; padding-left: 20px; font-size: 17px; line-height: 1.5; color: var(--text-2); }
-.x-local-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 2px; background: var(--text-3); }
-.x-local-list li strong { color: var(--text); font-weight: 600; }
-.x-local-detail + .x-local-detail { margin-top: 64px; padding-top: 64px; border-top: var(--row-line) solid var(--divider); }
-.x-local-detail > .x-device { margin: 0 auto; }
-.x-local-detail h2 { margin: 0; }
-.x-local-detail p { margin: 0; color: var(--text-2); }
+.x-local-split + .x-local-split { margin-top: 64px; padding-top: 64px; border-top: var(--row-line) solid var(--divider); }
+.x-local-split > .x-device { margin: 0 auto; }
+.x-local-split h2 { margin: 0; }
+.x-local-split p { margin: 0; color: var(--text-2); }
 .x-local-price { font-size: 24px; line-height: 1.2; font-weight: 600; color: var(--text) !important; font-variant-numeric: tabular-nums; margin: 4px 0 12px !important; }
 .x-local-price__per { font-size: 15px; font-weight: 500; color: var(--text-2); }
 .x-grid .x-step { display: block; margin-bottom: 4px; }

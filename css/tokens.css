@@ -2,7 +2,7 @@
    Values match ScorXTheme.swift Palette exactly. --accent-pressed and --surface-raised come from the
    Swift file (spec section 10's CSS block omits them).
 
-   Load order on every page: tokens.css, then style.css, then components.css.
+   Load order on every page: tokens.css, style.css, components.css, then css/pages/<group>.css.
    Dark is the default (:root). The page follows the visitor's system setting; there is no toggle.
    .theme-dark / .theme-light force one palette and are for .x-modes showcases only. */
 
@@ -117,98 +117,4 @@
   color-scheme: light;
   background: var(--bg);
   color: var(--text);
-}
-
-/* =====================================================================
-   LEGACY ALIAS LAYER: remove in WP7.
-   Maps every old variable name (style.css, components.css, train.css, card*.css, inline styles)
-   onto the v1.1 tokens above, so every page changes colour the moment this ships.
-   No new code should use these names.
-   Deviations from the plan, for contrast:
-   - --navy and --scorx-deep-navy map to --text (not --bg): they are used as ink (headings, button
-     labels) far more often than as a background. The few real navy backgrounds are fixed in style.css.
-   - --scorx-turquoise and --scorx-bright-turquoise map to --accent-text: they are mostly text colours,
-     and light-mode --accent fails AA as text.
-   - --scorx-off-white maps to --text: it is used as text on legacy dark sections.
-   ===================================================================== */
-:root, .theme-dark, .theme-light {
-  /* style.css brand palette */
-  --scorx-turquoise: var(--accent-text);
-  --scorx-bright-turquoise: var(--accent-text);
-  --scorx-dark-turquoise: var(--accent-text);
-  --scorx-deep-navy: var(--text);
-  --scorx-off-white: var(--text);
-  --scorx-charcoal: var(--text);
-  --scorx-medium-gray: var(--text-2);
-  --scorx-light-gray: var(--text-3);
-  --scorx-success-green: var(--accent-text);
-  --scorx-warning-orange: var(--text-2);
-  --scorx-error-red: var(--danger);
-  --scorx-navy-light: var(--surface);
-  --scorx-navy-lighter: var(--surface-raised);
-  --scorx-navy-dark: var(--bg-sunken);
-  --scorx-turquoise-muted: transparent;
-  --scorx-turquoise-glow: transparent;
-
-  /* gradients become flat colours or nothing */
-  --scorx-gradient-primary: var(--accent);
-  --scorx-gradient-dark: var(--bg);
-  --scorx-gradient-radial: none;
-  --scorx-gradient-mesh: none;
-  --grad-turq: var(--accent);
-  --grad-board: var(--surface);
-  --noise-texture: none;
-
-  /* shadows become none */
-  --shadow-sm: none;
-  --shadow-md: none;
-  --shadow-lg: none;
-  --shadow-xl: none;
-  --shadow-glow: none;
-  --shadow-glow-intense: none;
-  --shadow-card: none;
-  --shadow-card-hover: none;
-  --shadow-raised: none;
-
-  /* motion */
-  --transition-fast: 0.25s ease-out;
-  --transition-base: 0.25s ease-out;
-  --transition-slow: 0.25s ease-out;
-  --transition-bounce: 0.25s ease-out;
-
-  /* components.css / train.css / card*.css "Train + Measure" names */
-  --canvas: var(--bg);
-  --surface-tint: var(--surface);
-  --inset: var(--surface-raised);
-  --line: var(--divider);
-  --line-strong: var(--border);
-  --navy: var(--text);
-  --navy-deep: var(--bg-sunken);
-  --turq: var(--accent);
-  --turq-ink: var(--accent-text);
-  --turq-bright: var(--accent);
-  --ink: var(--text);
-  --mid: var(--text-2);
-  --faint: var(--text-3);
-  --success: var(--accent-text);
-  --warn: var(--text-2);
-  --r-card: var(--radius-field);
-  --r-inner: var(--radius-tile);
-  --r-pill: var(--radius-pill);
-
-  /* Inter everywhere. These two names clashed between tokens.css and style.css. */
-  --font-display: var(--font);
-  --font-text: var(--font);
-}
-
-/* Legacy inline-style compat: inline backgrounds that were "off-white" or "navy" would otherwise
-   resolve to --text (light on dark). Remove in WP7 with the alias layer. */
-[style*="background: var(--scorx-off-white)"],
-[style*="background:var(--scorx-off-white)"] {
-  background: var(--surface) !important;
-}
-[style*="background: #fff"],
-[style*="background:#fff"],
-[style*="gradient"][style*="--scorx-deep-navy"] {
-  background: var(--surface) !important;
 }

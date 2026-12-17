@@ -17,7 +17,7 @@
   margin: 0 auto;
   padding: 0 var(--margin);
 }
-.x-container--narrow { max-width: 760px; }
+.x-container--narrow > * { max-width: 760px; }  /* same left edge as the wide container; the text measure is capped */
 @media (min-width: 768px) {
   .x-container { padding: 0 32px; }
 }
@@ -513,7 +513,7 @@ select.x-field__input {
 .x-strip__meta { font-size: 13px; font-weight: 600; color: var(--text-2); }
 @media (min-width: 720px) { .x-strip__inner { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } }
 
-/* Free / Premium chip: flat. Free = 1px border; Premium = 1.5px accent outline. */
+/* Free / Premium chip: flat. Free = 1px border; Premium = 1.5px text outline (teal is for taps and your data). */
 .x-tier {
   display: inline-flex;
   align-items: center;
@@ -527,7 +527,7 @@ select.x-field__input {
   white-space: nowrap;
   color: var(--text-2);
 }
-.x-tier--premium { border: 1.5px solid var(--accent); padding: 1.5px 9.5px; color: var(--accent-text); }
+.x-tier--premium { border: 1.5px solid var(--text); padding: 1.5px 9.5px; color: var(--text); }
 
 /* Pillars: flat divided grid */
 .x-pillars { display: grid; grid-template-columns: 1fr; margin: 0; padding: 0; border-top: var(--row-line) solid var(--divider); }
@@ -578,3 +578,77 @@ select.x-field__input {
 .closer__badge img { height: 56px; width: auto; display: block; }
 .closer__trust { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; list-style: none; padding: 0; margin: 0; color: var(--text-2); font-size: 15px; }
 .closer__trust li::before { content: '\2713\00a0'; color: var(--text-2); }
+
+/* =====================================================================
+   Promoted from page CSS (WP7): list, prose, table, detail, closer.
+   ===================================================================== */
+
+/* Square-marker list. Inline children (strong, tier chips, links) are fine. */
+.x-list { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; max-width: 68ch; }
+.x-list li { display: block; position: relative; min-width: 0; padding-left: 20px; font-size: 17px; line-height: 1.5; color: var(--text-2); overflow-wrap: anywhere; }
+.x-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 2px; background: var(--text-3); }
+.x-list strong { color: var(--text); font-weight: 600; }
+.x-list li > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Running copy with a 68ch measure */
+.x-prose, .x-prose > * { max-width: 68ch; }
+.x-prose p { font-size: 17px; line-height: 1.6; color: var(--text); margin: 0 0 16px; }
+.x-prose > .x-section-head { margin-bottom: 20px; }
+.x-prose__key { font-weight: 600; }
+
+/* Hairline table. Add .x-table--stack (with data-label on each td) to stack rows on small screens;
+   .x-table--wide stacks below 960px instead of 720px. Tables without it scroll inside .x-table-wrap. */
+.x-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; margin: 0 0 24px; }
+.x-table-wrap:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.x-table { width: 100%; border-collapse: collapse; font-size: 15px; background: none; }
+.x-table:not(.x-table--stack) { min-width: 520px; }
+.x-table th, .x-table td { padding: 14px 20px 14px 0; text-align: left; vertical-align: top; line-height: 1.5; border: 0; border-bottom: var(--row-line) solid var(--divider); background: none; color: var(--text-2); font-weight: 400; }
+.x-table thead th { font-size: 13px; font-weight: 600; color: var(--text); vertical-align: bottom; border-bottom: 1px solid var(--border); }
+.x-table tbody th[scope="row"], .x-table td:first-child { color: var(--text); font-weight: 500; }
+.x-table td strong { color: var(--text); font-weight: 500; }
+.x-table--pricing tbody th[scope="row"] { width: 44%; }
+.x-table--wide { font-size: 14px; }
+.x-table--wide th:first-child { width: 14%; }
+@media (max-width: 719px) {
+  .x-table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .x-table--stack, .x-table--stack tbody, .x-table--stack tr, .x-table--stack th, .x-table--stack td { display: block; width: auto; }
+  .x-table--stack tr { padding: 16px 0; border-bottom: var(--row-line) solid var(--divider); }
+  .x-table--stack th, .x-table--stack td { padding: 4px 0; border: 0; }
+  .x-table--pricing tbody th[scope="row"] { width: auto; }
+  .x-table--stack td[data-label]::before { content: attr(data-label); display: block; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+}
+@media (max-width: 959px) {
+  .x-table--wide.x-table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .x-table--wide.x-table--stack, .x-table--wide.x-table--stack tbody, .x-table--wide.x-table--stack tr, .x-table--wide.x-table--stack th, .x-table--wide.x-table--stack td { display: block; width: auto; }
+  .x-table--wide.x-table--stack tr { padding: 16px 0; border-bottom: var(--row-line) solid var(--divider); }
+  .x-table--wide.x-table--stack th, .x-table--wide.x-table--stack td { padding: 4px 0; border: 0; }
+  .x-table--wide.x-table--stack th:first-child { width: auto; }
+  .x-table--wide.x-table--stack td[data-label]::before { content: attr(data-label); display: block; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+}
+
+/* Feature detail: copy beside media, flat. Children: .x-detail__copy, .x-detail__media. */
+.x-detail { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 56px; align-items: start; }
+.x-detail:first-of-type, .x-section-head + .x-detail { margin-top: 0; }
+.x-detail + .x-detail { padding-top: 56px; border-top: var(--row-line) solid var(--divider); }
+.x-detail__copy { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.x-detail__copy > * { margin: 0; }
+.x-detail__copy h2 { margin-top: 4px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 700; letter-spacing: -0.015em; }
+.x-detail__copy h3 { margin-top: 4px; font-size: 20px; line-height: 1.3; font-weight: 600; }
+.x-detail__copy p { color: var(--text-2); }
+.x-detail__copy .x-tier { justify-self: start; }
+.x-detail__media { display: grid; gap: 12px; justify-items: center; min-width: 0; }
+.x-detail__media .x-device { max-width: 260px; }
+.x-detail:not(:has(.x-detail__media)) .x-detail__copy { max-width: 68ch; }
+@media (min-width: 900px) {
+  .x-detail { gap: 64px; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+  .x-detail:not(:has(.x-detail__media)) { grid-template-columns: minmax(0, 1fr); }
+  .x-detail--reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+  .x-detail--reverse .x-detail__copy { order: 2; }
+}
+
+/* Closing call to action: left-aligned stack ending a page */
+.x-closer { display: grid; gap: 16px; justify-items: start; }
+.x-closer > * { margin: 0; }
+.x-closer .x-display { max-width: 22ch; }
+.x-closer .x-ticks { margin-top: 8px; }
+.x-closer .x-btn-row { margin-top: 4px; }

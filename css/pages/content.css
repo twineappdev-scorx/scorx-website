@@ -14,10 +14,6 @@
   .x-local-intro .x-btn-row { flex-direction: row; align-items: center; }
 }
 
-/* Running copy blocks inside a narrow container */
-.x-local-prose { max-width: 68ch; }
-.x-local-prose p { font-size: 17px; line-height: 1.6; color: var(--text); margin-bottom: 16px; }
-.x-local-prose .x-local-key { font-weight: 600; }
 .x-local-closing { max-width: 68ch; margin-top: 32px; font-size: 17px; line-height: 1.6; color: var(--text-2); }
 
 /* A single bordered note (one level only) */
@@ -55,11 +51,6 @@
 .x-local-coach p { color: var(--text-2); font-size: 17px; line-height: 1.6; }
 .x-local-coach .x-btn { margin-top: 8px; }
 
-/* Bullet list used for game-day style lists */
-.x-local-list { max-width: 68ch; margin: 0 0 16px; padding-left: 1.25rem; display: grid; gap: 10px; }
-.x-local-list li { font-size: 17px; line-height: 1.55; color: var(--text-2); }
-.x-local-list li strong { color: var(--text); font-weight: 600; }
-
 /* FAQ wrapper: readable measure */
 .x-local-faq { max-width: 760px; }
 .x-local-faq .x-faq__a { max-width: 68ch; }
@@ -78,11 +69,6 @@
 .x-local-crumbs a { color: var(--accent-text); }
 .x-local-answer { border: 1px solid var(--border); border-radius: var(--radius-tile); padding: 16px 20px; margin: 0 0 24px; max-width: 68ch; }
 .x-local-answer p { margin: 0; color: var(--text); }
-.x-local-table-wrap { width: 100%; overflow-x: auto; margin: 0 0 24px; }
-.x-local-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 520px; }
-.x-local-table th, .x-local-table td { text-align: left; padding: 12px 16px 12px 0; border-bottom: var(--row-line) solid var(--divider); vertical-align: top; color: var(--text-2); }
-.x-local-table th { color: var(--text); font-weight: 600; border-bottom: 1px solid var(--border); }
-.x-local-table td:first-child { color: var(--text); font-weight: 600; }
 
 /* ---------------------------------------------------------------
    Reading pages: privacy, terms (body 17-18px, 65-75ch)
@@ -144,5 +130,3 @@
 .x-local-legal .x-faq-list { margin-bottom: 24px; }
 .x-local-legal .x-faq__a p { font-size: 16px; color: var(--text-2); }
 .x-local-legal .x-local-answer { margin-top: 24px; }
-.x-local-prose > * { max-width: 68ch; }
-.x-local-prose .x-section-head { max-width: 68ch; }

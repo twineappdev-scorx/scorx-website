@@ -30,14 +30,14 @@ button { cursor: pointer; }
 /* Brand wordmark: SCOR + the favicon X mark (images/brand/). Matches /images/Card.png. */
 .brand-wordmark { display: inline-flex; align-items: center; font-family: var(--font); font-weight: 800; letter-spacing: 0.01em; line-height: 1; }
 .brand-wordmark__x { height: 1.15em; width: auto; margin-left: 0.06em; display: block; }
-/* Compact primary button */
+/* Compact secondary button (the pause control beside it is the filled one) */
 .app-bar__get {
   display: inline-flex; align-items: center; min-height: 36px; padding: 6px 16px; position: relative;
-  font-size: 15px; font-weight: 600; color: var(--on-accent); text-decoration: none;
-  background: var(--accent); border-radius: var(--radius-pill);
+  font-size: 15px; font-weight: 600; color: var(--text); text-decoration: none;
+  background: transparent; border: 1.5px solid var(--text); border-radius: var(--radius-pill);
 }
 .app-bar__get::before { content: ""; position: absolute; inset: -4px 0; }
-.app-bar__get:active { background: var(--accent-pressed); transform: scale(.97); }
+.app-bar__get:active { transform: scale(.97); }
 
 .app-main { max-width: 480px; margin: 0 auto; padding: 8px 20px calc(40px + env(safe-area-inset-bottom)); }
 .app-noscript { padding: 40px 0; color: var(--text-2); }
