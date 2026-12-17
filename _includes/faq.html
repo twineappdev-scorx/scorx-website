@@ -1,8 +1,8 @@
 {%- comment -%}
 Renders page.faq ({q, a} pairs; a may contain simple HTML links) as visible FAQ markup plus FAQPage JSON-LD.
-Usage: {% include faq.html %}  (default .faq-item markup)
-       {% include faq.html variant="x" %}  (homepage .x-faq markup from components.css)
-       {% include faq.html variant="light" %}  (.faq-item faq-item-light, for light sections)
+Usage: {% include faq.html %}  (.x-faq-list wrapper with .x-faq rows, spec v1.1 hairline rows)
+       {% include faq.html variant="x" %}  (bare .x-faq rows; the page supplies its own .x-faq-list wrapper)
+       {% include faq.html variant="light" %}  (same markup as the default; kept so existing callers still work)
 The JSON-LD answer text is the same copy with HTML stripped, so it always matches the visible text.
 {%- endcomment -%}
 {%- if page.faq and page.faq.size > 0 -%}
@@ -14,12 +14,14 @@ The JSON-LD answer text is the same copy with HTML stripped, so it always matche
             </details>
 {%- endfor %}
 {%- else -%}
+            <div class="x-faq-list">
 {%- for item in page.faq %}
-            <details class="faq-item{% if include.variant == "light" %} faq-item-light{% endif %}">
+            <details class="x-faq">
                 <summary>{{ item.q }}</summary>
-                <div class="faq-answer"><p>{{ item.a | strip | strip_newlines }}</p></div>
+                <div class="x-faq__a"><p>{{ item.a | strip | strip_newlines }}</p></div>
             </details>
 {%- endfor %}
+            </div>
 {%- endif %}
 <script type="application/ld+json">
 {

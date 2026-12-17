@@ -50,38 +50,41 @@ description: "Practical guides on tracking your stats and getting better at AFL,
 }
 </script>
 
+<link rel="stylesheet" href="/css/pages/blog.css">
+
 <main class="blog-main">
-    <section class="blog-hero">
-        <div class="container">
-            <h1 class="blog-hero-title">ScorX Blog</h1>
-            <p class="blog-hero-subtitle">Tips, guides and insights on tracking your performance and growing your game, for athletes, parents and coaches.</p>
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
+                <h1 class="blog-hero-title">ScorX Blog</h1>
+                <p class="x-lede blog-hero-subtitle">Tips, guides and insights on tracking your performance and growing your game, for athletes, parents and coaches.</p>
+            </div>
         </div>
     </section>
 
-    <section class="blog-listing">
-        <div class="container">
+    <section class="x-section x-section--end blog-listing">
+        <div class="x-container">
             {% if site.posts.size > 0 %}
-            <div class="blog-grid">
+            <div class="blog-list">
                 {% for post in site.posts %}
-                <article class="blog-card">
+                <article class="blog-item">
                     {% if post.excerpt_image %}
-                    <a href="{{ post.url }}" class="blog-card-image-link">
-                        <img src="{{ post.excerpt_image }}" alt="{{ post.excerpt_image_alt | default: post.title }}" class="blog-card-image" loading="lazy" decoding="async">
+                    <a href="{{ post.url }}" class="blog-item__image">
+                        <img src="{{ post.excerpt_image }}" alt="{{ post.excerpt_image_alt | default: post.title }}" loading="lazy" decoding="async">
                     </a>
                     {% endif %}
-                    <div class="blog-card-body">
+                    <div class="blog-item__body">
                         {% if post.category %}
-                        <div class="blog-card-category">{{ post.category }}</div>
+                        <p class="blog-item__category">{{ post.category }}</p>
                         {% endif %}
-                        <h2 class="blog-card-title">
+                        <h2 class="blog-item__title">
                             <a href="{{ post.url }}">{{ post.title }}</a>
                         </h2>
-                        <p class="blog-card-excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
-                        <div class="blog-card-meta">
-                            <span class="blog-card-date">{{ post.date | date: "%-d %B %Y" }}</span>
-                            {% if post.read_time %}<span class="blog-card-read-time">{{ post.read_time }} min read</span>{% endif %}
-                        </div>
-                        <a href="{{ post.url }}" class="blog-card-read-more">Read more &rarr;</a>
+                        <p class="blog-item__excerpt">{{ post.description | default: post.excerpt | strip_html | strip_newlines | strip }}</p>
+                        <p class="blog-item__meta">
+                            <span>{{ post.date | date: "%-d %B %Y" }}</span>
+                            {% if post.read_time %}<span>{{ post.read_time }} min read</span>{% endif %}
+                        </p>
                     </div>
                 </article>
                 {% endfor %}
@@ -94,10 +97,11 @@ description: "Practical guides on tracking your stats and getting better at AFL,
         </div>
     </section>
 
-    <section class="newsletter-section">
-        <div class="container">
+    <div class="x-band"></div>
+
+    <section class="x-section x-section--end newsletter-section">
+        <div class="x-container">
             <div class="newsletter-box">
-                <div class="newsletter-icon">📬</div>
                 <h2 class="newsletter-title">Get new posts in your inbox</h2>
                 <p class="newsletter-subtitle">Tips on tracking your performance and growing your game, for athletes, parents and coaches. Delivered when we publish.</p>
                 <form
@@ -106,8 +110,8 @@ description: "Practical guides on tracking your stats and getting better at AFL,
                     class="newsletter-form embeddable-buttondown-form"
                 >
                     <label for="bd-email-index" class="sr-only">Enter your email</label>
-                    <input type="email" name="email" id="bd-email-index" placeholder="Your email address" required class="newsletter-input">
-                    <input type="submit" value="Subscribe" class="btn btn-primary newsletter-btn">
+                    <input type="email" name="email" id="bd-email-index" placeholder="Your email address" required class="newsletter-input x-field__input">
+                    <input type="submit" value="Subscribe" class="x-btn x-btn--primary newsletter-btn">
                 </form>
                 <p class="newsletter-disclaimer">
                     No spam. Unsubscribe any time. &nbsp;·&nbsp;

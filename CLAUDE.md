@@ -87,7 +87,10 @@ scorx/
 ├── privacy.html            # Privacy policy (GDPR/CCPA compliant)
 ├── terms.html              # Terms of service
 ├── css/
-│   └── style.css           # Single stylesheet (~1600 lines)
+│   ├── tokens.css          # Spec v1.1 tokens (colours, spacing, Inter)
+│   ├── style.css           # Base styles, header, footer (~1,000 lines)
+│   ├── components.css      # Shared x- components
+│   └── pages/              # core, conversion, content, blog page groups
 ├── images/                 # App screenshots, badges, icons
 ├── robots.txt              # SEO directives
 ├── llms.txt                # AI/LLM structured data
@@ -96,44 +99,31 @@ scorx/
 
 ### Design System
 
-**Brand Colors (CSS Variables in `style.css`):**
-- Primary: `--scorx-turquoise` (#00D4C4)
-- Accent: `--scorx-bright-turquoise` (#1FEDD8)
-- Dark: `--scorx-deep-navy` (#0F2A44)
-- Neutrals: `--scorx-off-white`, `--scorx-charcoal`
+The site follows **ScorX design spec v1.1** (`documentation/design/scorx-design-spec-v1.1.md`, with the matching `ScorXTheme.swift`). Redesign plan and work packages: `documentation/design/website-redesign-plan.md`. The approved home page look: `documentation/design/home-mockup.html`.
 
-**Layout System:**
-- Max container width: `1280px`
-- Card spacing: `24px`
-- Border radius: `16px` (cards), `12px` (buttons)
-- Responsive breakpoints in CSS (no framework)
+**Tokens** live in `css/tokens.css` and nowhere else: surfaces (`--bg`, `--bg-sunken`, `--surface`, `--surface-raised`, `--border`, `--divider`), text (`--text`, `--text-2`, `--text-3`), accent (`--accent`, `--accent-pressed`, `--accent-text`, `--on-accent`), achievement amber (`--achieve`, `--achieve-text`, `--on-achieve`), `--danger`, radii, spacing, `--section-line` (2px), `--row-line` (0.5px), `--band` (10px), `--font` and `--ease`. Dark is the default on `:root`; light tokens are set inside `@media (prefers-color-scheme: light)`. Never hard-code a colour or use an old variable name (`--scorx-*`, `--navy`, `--turq`, `--ink` and the rest were removed).
 
-**Typography:**
-- Font stack: Inter, -apple-system, SF Pro Display/Text, Segoe UI
-- Headings: Clamp-based fluid sizing
-- Line height: 1.7 for body text
+**v1.1 rules in short:**
+- Teal means taps, your data and your choice: buttons, links, active nav, selected chips, the hero number, chart lines. It is never a kicker, eyebrow, tick icon or decorative heading colour. In light mode teal text uses `--accent-text`.
+- Amber (`--achieve`) means an achievement only (the "New PB" badge, a PB card): at most one amber element per page.
+- One accent-filled button per section; at most one `.x-hero-num` per page.
+- Flat sections ending on a 2px `--divider` line; a 10px `.x-band` between groups (never both; nothing after the last section). Flat divided grids, no cards in cards.
+- The page follows the visitor's system light/dark setting and there is no toggle. `.theme-dark` / `.theme-light` force a palette and are used only inside the single `.x-modes` showcase on a page.
+- Inter only (self-hosted, `fonts/`); sentence case; no uppercase letter-spaced eyebrows.
+- No shadows, gradients, glows, blur, noise, hover lifts or looping animations. No `text-overflow: ellipsis` or line clamps. Tap targets 44px minimum.
+
+**Layout:** container max `1120px` (`.x-container`), 16px page margin (32px from 768px).
 
 ### CSS Architecture
 
-The `style.css` file uses a **modular component structure**:
+Stylesheet order on every page: `css/tokens.css`, `css/style.css`, `css/components.css`, then one page file from `css/pages/` (`core.css`, `conversion.css`, `content.css`, `blog.css`). Tool pages also load `css/train.css` or `css/card*.css`.
 
-1. **CSS Variables** (lines 1-53): Brand colors, spacing, shadows, transitions
-2. **Global Reset** (lines 55-76): Box-sizing, scroll behavior
-3. **Typography** (lines 78-120): Headings, paragraphs, links
-4. **Layout Components**: Container, sections, grids
-5. **UI Components**: Buttons, cards, badges, forms
-6. **Page-Specific Styles**: Hero, features, pricing, sports
-7. **Utilities**: Spacing, colors, responsive helpers
-8. **Media Queries**: Bottom of file (~line 1400+)
+- `tokens.css` (~120 lines): spec v1.1 tokens, Inter `@font-face`, `.theme-dark` / `.theme-light`.
+- `style.css` (~1,000 lines): reset, typography, header and navigation, footer, base buttons and the few legacy blocks still in use (blog post article styles, newsletter, brand wordmark).
+- `components.css`: the shared `x-` components. The full list with copy-paste markup in dark and light is `documentation/design/components-demo.html` (sections, bands, grids, buttons, links, chips, stats, hero number, progress, PB badge, swatches, `.x-device`, `.x-modes`, FAQ, empty state, ticks, `.x-list`, `.x-prose`, `.x-table`, `.x-detail`, `.x-closer`).
+- `css/pages/<group>.css`: page-group styles. Anything local to a page group is prefixed `x-local-`; when two groups need the same thing, promote it to `components.css` as an `x-` component.
 
-**Key Components:**
-- `.hero-section` - Above-the-fold hero
-- `.trust-bar` - Trust signals (4-column grid)
-- `.feature-card` - Individual feature boxes
-- `.sport-card`, `.sport-card-mini` - Sports showcase
-- `.pricing-card` - Pricing tier comparison
-- `.step-card` - How-it-works steps
-- `.faq-item` - Collapsible FAQ entries
+New components: BEM-like names (`.x-name`, `.x-name__part`, `.x-name--variant`), tokens only, mobile-first. Check pages with `node documentation/design/check.mjs` (see the SETUP note at the top of that file).
 
 ### HTML Patterns
 
@@ -214,13 +204,13 @@ There is no local bundler or package.json. When making changes:
 ### Brand Consistency Rules
 
 **MUST preserve:**
-- ScorX brand colors (turquoise #00D4C4, navy #0F2A44)
+- The v1.1 palette from `css/tokens.css` (accent `#2EE6D0` dark / `#0FA593` light, background `#0B1220` dark / `#F7F8FA` light). The old turquoise #00D4C4 and navy #0F2A44 are retired, and so are Fraunces, Archivo, Bebas Neue and Plus Jakarta Sans on the site
 - **Logo assets come from the favicon, never hand-drawn or typed:**
   - App icon / tile anywhere: `images/favicon192.png` (or `favicon32.png` for tab icons)
   - Wordmark: "SCOR" in bold caps + the favicon's X mark (`images/brand/scorx-mark-on-dark.png` on dark backgrounds, `scorx-mark-on-light.png` on light). Use the `.brand-wordmark` class. Never write "ScorX" with a typed X as a logo
   - Full logo image: `images/Card.png` (site header)
   - `images/scorx.png` is an old icon. Don't use it
-- Clean, modern iOS-inspired design aesthetic
+- Clean, flat, iOS-inspired design that matches the app (spec v1.1)
 - Mobile-first responsive approach
 - Accessibility (WCAG AA compliance)
 
@@ -309,7 +299,7 @@ Never claim: unlimited/no caps on Free, "10 metrics", benchmarking as Premium, o
 ### Updating Styles
 
 **CSS editing approach:**
-1. Locate the component in `css/style.css` (check CSS architecture map above)
+1. Locate the component in `css/components.css` (shared) or the page group file in `css/pages/` (check the CSS architecture section above)
 2. Use existing CSS variables wherever possible
 3. Test responsive behavior at 3 breakpoints: mobile (375px), tablet (768px), desktop (1280px+)
 4. Maintain consistency with existing components
@@ -354,7 +344,9 @@ Before committing changes:
 ## Quick Reference
 
 ### File Locations
-- **CSS Variables:** `css/style.css` lines 1-53
+- **CSS Variables (design tokens):** `css/tokens.css`
+- **Shared components:** `css/components.css`, demo at `documentation/design/components-demo.html`
+- **Design spec and plan:** `documentation/design/scorx-design-spec-v1.1.md`, `documentation/design/website-redesign-plan.md`
 - **Navigation HTML:** Top of every `.html` file
 - **Footer HTML:** Bottom of every `.html` file
 - **Schema.org Data:** `<script type="application/ld+json">` in `<head>`

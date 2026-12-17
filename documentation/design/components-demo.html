@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+<title>ScorX components demo · spec v1.1</title>
+<link rel="stylesheet" href="../../css/tokens.css">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/components.css">
+<style>
+/* Demo page only. Follows the system colour scheme: switch your OS setting (or use devtools) to see the other mode. */
+.demo-live { padding-bottom: 8px; }
+.demo-code { margin-top: 12px; }
+.demo-code pre { overflow-x: auto; background: var(--bg-sunken); color: var(--text); padding: 16px; border-radius: var(--radius-tile); font-size: 13px; line-height: 1.5; }
+.demo-code code { font-family: ui-monospace, Menlo, Consolas, monospace; }
+</style>
+</head>
+<body>
+<main>
+<section class="x-section">
+  <div class="x-container">
+    <p class="x-eyebrow">Design spec v1.1</p>
+    <h1>Components</h1>
+    <p class="x-lede">Copy the markup. Load css/tokens.css, css/style.css and css/components.css in that order. The page follows your system light or dark setting. This page shows the system mode; the both-modes showcase below always shows both.</p>
+    <p class="x-sub">Rules: flat, no shadows or gradients, teal only for taps and your data, amber only for an achievement, one primary button per section, every section ends on a 2px line (use .x-section--end before a band and on the last section).</p>
+    <p class="x-sub" style="margin-top:12px">Section pattern: <code>&lt;section class="x-section"&gt;&lt;div class="x-container"&gt;…&lt;/div&gt;&lt;/section&gt;</code>, then <code>&lt;div class="x-band"&gt;&lt;/div&gt;</code> between groups (the section before a band uses <code>x-section--end</code>).</p>
+  </div>
+</section>
+
+<section class="x-section" id="c0">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Buttons</h2><p class="x-lede">One accent-filled (primary) button per section. Destructive sits above the primary, never beside it. Compact is 36px high with a 44px tap area.</p></div>
+    <div class="demo-live"><div class="x-btn-row">
+  <a href="#" class="x-btn x-btn--primary">Download on the App Store</a>
+  <a href="#" class="x-btn x-btn--secondary">See the full workflow</a>
+  <a href="#" class="x-btn x-btn--destructive">Remove exercise</a>
+  <a href="#" class="x-btn x-btn--primary x-btn--compact">Log session</a>
+  <a href="#" class="x-btn x-btn--secondary x-btn--compact">Edit</a>
+  <button class="x-btn" disabled>Add a team first</button>
+</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-btn-row&quot;&gt;
+  &lt;a href=&quot;#&quot; class=&quot;x-btn x-btn--primary&quot;&gt;Download on the App Store&lt;/a&gt;
+  &lt;a href=&quot;#&quot; class=&quot;x-btn x-btn--secondary&quot;&gt;See the full workflow&lt;/a&gt;
+  &lt;a href=&quot;#&quot; class=&quot;x-btn x-btn--destructive&quot;&gt;Remove exercise&lt;/a&gt;
+  &lt;a href=&quot;#&quot; class=&quot;x-btn x-btn--primary x-btn--compact&quot;&gt;Log session&lt;/a&gt;
+  &lt;a href=&quot;#&quot; class=&quot;x-btn x-btn--secondary x-btn--compact&quot;&gt;Edit&lt;/a&gt;
+  &lt;button class=&quot;x-btn&quot; disabled&gt;Add a team first&lt;/button&gt;
+&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c1">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Tertiary link</h2><p class="x-lede">Accent-text with a chevron and a 44px hit area. Use .x-link--plain for no chevron.</p></div>
+    <div class="demo-live"><a href="#" class="x-link">See how training works</a></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;a href=&quot;#&quot; class=&quot;x-link&quot;&gt;See how training works&lt;/a&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c2">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Fields</h2><p class="x-lede">56px, 1px border, 12px radius. Focus = accent border. Error adds .x-field--error and a helper line that explains the fix.</p></div>
+    <div class="demo-live"><div class="x-stack" style="max-width:420px">
+  <div class="x-field"><label class="x-field__label" for="d-name">Team name</label><input class="x-field__input" id="d-name" placeholder="Bayside Bulldogs"><p class="x-field__help">Shown on your cards.</p></div>
+  <div class="x-field x-field--error"><label class="x-field__label" for="d-email">Email</label><input class="x-field__input" id="d-email" value="coach@"><p class="x-field__help">Add the part after the @.</p></div>
+  <div class="x-field"><label class="x-field__label" for="d-sport">Sport</label><select class="x-field__input" id="d-sport"><option>AFL</option><option>Netball</option></select></div>
+  <div class="x-field"><label class="x-field__label" for="d-notes">Notes</label><textarea class="x-field__input" id="d-notes" placeholder="Private notes"></textarea></div>
+</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-stack&quot; style=&quot;max-width:420px&quot;&gt;
+  &lt;div class=&quot;x-field&quot;&gt;&lt;label class=&quot;x-field__label&quot; for=&quot;d-name&quot;&gt;Team name&lt;/label&gt;&lt;input class=&quot;x-field__input&quot; id=&quot;d-name&quot; placeholder=&quot;Bayside Bulldogs&quot;&gt;&lt;p class=&quot;x-field__help&quot;&gt;Shown on your cards.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;x-field x-field--error&quot;&gt;&lt;label class=&quot;x-field__label&quot; for=&quot;d-email&quot;&gt;Email&lt;/label&gt;&lt;input class=&quot;x-field__input&quot; id=&quot;d-email&quot; value=&quot;coach@&quot;&gt;&lt;p class=&quot;x-field__help&quot;&gt;Add the part after the @.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;x-field&quot;&gt;&lt;label class=&quot;x-field__label&quot; for=&quot;d-sport&quot;&gt;Sport&lt;/label&gt;&lt;select class=&quot;x-field__input&quot; id=&quot;d-sport&quot;&gt;&lt;option&gt;AFL&lt;/option&gt;&lt;option&gt;Netball&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+  &lt;div class=&quot;x-field&quot;&gt;&lt;label class=&quot;x-field__label&quot; for=&quot;d-notes&quot;&gt;Notes&lt;/label&gt;&lt;textarea class=&quot;x-field__input&quot; id=&quot;d-notes&quot; placeholder=&quot;Private notes&quot;&gt;&lt;/textarea&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c3">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Chips</h2><p class="x-lede">Unselected = 1px border. Selected = 1.5px accent outline + accent-text, no fill. Select with .is-selected or aria-pressed="true". Full words only.</p></div>
+    <div class="demo-live"><div class="x-chips" aria-label="Sports">
+  <a class="x-chip is-selected" href="#" aria-current="true">AFL</a>
+  <a class="x-chip" href="#">Netball</a>
+  <a class="x-chip" href="#">Basketball</a>
+  <button class="x-chip" type="button" aria-pressed="false">Rugby</button>
+  <a class="x-chip x-chip--action" href="#">+ 12 more</a>
+</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-chips&quot; aria-label=&quot;Sports&quot;&gt;
+  &lt;a class=&quot;x-chip is-selected&quot; href=&quot;#&quot; aria-current=&quot;true&quot;&gt;AFL&lt;/a&gt;
+  &lt;a class=&quot;x-chip&quot; href=&quot;#&quot;&gt;Netball&lt;/a&gt;
+  &lt;a class=&quot;x-chip&quot; href=&quot;#&quot;&gt;Basketball&lt;/a&gt;
+  &lt;button class=&quot;x-chip&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;Rugby&lt;/button&gt;
+  &lt;a class=&quot;x-chip x-chip--action&quot; href=&quot;#&quot;&gt;+ 12 more&lt;/a&gt;
+&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c4">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Stat block</h2><p class="x-lede">Two to four per row. At most one emphasised value per section: .x-stat--accent (headline result) or .x-stat--achieve (an achievement count).</p></div>
+    <div class="demo-live"><div class="x-stat-row x-stat-row--4">
+  <div class="x-stat"><span class="x-stat__label">Sports</span><span class="x-stat__value">16</span></div>
+  <div class="x-stat"><span class="x-stat__label">Setup</span><span class="x-stat__value">&lt;2<small>min</small></span></div>
+  <div class="x-stat"><span class="x-stat__label">Fitness tests</span><span class="x-stat__value">14</span></div>
+  <div class="x-stat x-stat--accent"><span class="x-stat__label">Premium trial</span><span class="x-stat__value">30<small>days</small></span></div>
+</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-stat-row x-stat-row--4&quot;&gt;
+  &lt;div class=&quot;x-stat&quot;&gt;&lt;span class=&quot;x-stat__label&quot;&gt;Sports&lt;/span&gt;&lt;span class=&quot;x-stat__value&quot;&gt;16&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;x-stat&quot;&gt;&lt;span class=&quot;x-stat__label&quot;&gt;Setup&lt;/span&gt;&lt;span class=&quot;x-stat__value&quot;&gt;&amp;lt;2&lt;small&gt;min&lt;/small&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;x-stat&quot;&gt;&lt;span class=&quot;x-stat__label&quot;&gt;Fitness tests&lt;/span&gt;&lt;span class=&quot;x-stat__value&quot;&gt;14&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;x-stat x-stat--accent&quot;&gt;&lt;span class=&quot;x-stat__label&quot;&gt;Premium trial&lt;/span&gt;&lt;span class=&quot;x-stat__value&quot;&gt;30&lt;small&gt;days&lt;/small&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c5">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Hero number</h2><p class="x-lede">One per page. Rises 8px over .6s once; off under reduced motion.</p></div>
+    <div class="demo-live"><div class="x-hero-num"><span class="x-hero-num__value">$0</span><span class="x-hero-num__caption">to start · no credit card</span></div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-hero-num&quot;&gt;&lt;span class=&quot;x-hero-num__value&quot;&gt;$0&lt;/span&gt;&lt;span class=&quot;x-hero-num__caption&quot;&gt;to start · no credit card&lt;/span&gt;&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c6">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Progress</h2><p class="x-lede">10px capsule, grows in once (.8s). Set --value and aria-valuenow.</p></div>
+    <div class="demo-live"><div class="x-progress" role="progressbar" aria-label="Sprint goal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="62" style="--value:62%"><span></span></div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-progress&quot; role=&quot;progressbar&quot; aria-label=&quot;Sprint goal&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-valuenow=&quot;62&quot; style=&quot;--value:62%&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c7">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Achievement badge</h2><p class="x-lede">Amber, trophy icon, navy text. One per page, achievements only (a new PB), never a highlight, price or warning.</p></div>
+    <div class="demo-live"><div class="x-pb-row"><span class="x-badge-pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg> New PB</span>Every new best gets a PB tag, free.</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-pb-row&quot;&gt;&lt;span class=&quot;x-badge-pb&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3&quot;/&gt;&lt;/svg&gt; New PB&lt;/span&gt;Every new best gets a PB tag, free.&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c8">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Session swatches</h2><p class="x-lede">Always label them. Add .x-swatch--planned for planned sessions (dashed). Wrap a set in .x-legend.</p></div>
+    <div class="demo-live"><div class="x-legend" aria-label="Session types">
+  <span><i class="x-swatch x-swatch--game"></i>Game</span>
+  <span><i class="x-swatch x-swatch--training"></i>Training</span>
+  <span><i class="x-swatch x-swatch--workout"></i>Workout</span>
+  <span><i class="x-swatch x-swatch--mixed"></i>Mixed</span>
+  <span><i class="x-swatch x-swatch--recovery"></i>Recovery</span>
+  <span><i class="x-swatch x-swatch--empty"></i>Nothing logged</span>
+</div>
+<div class="x-legend" aria-label="Planned sessions" style="margin-top:12px">
+  <span><i class="x-swatch x-swatch--game x-swatch--planned"></i>Planned game</span>
+  <span><i class="x-swatch x-swatch--training x-swatch--planned"></i>Planned training</span>
+  <span><i class="x-swatch x-swatch--workout x-swatch--planned"></i>Planned workout</span>
+  <span><i class="x-swatch x-swatch--recovery x-swatch--planned"></i>Planned recovery</span>
+  <span><i class="x-swatch x-swatch--empty x-swatch--planned"></i>Empty future day</span>
+</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-legend&quot; aria-label=&quot;Session types&quot;&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--game&quot;&gt;&lt;/i&gt;Game&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--training&quot;&gt;&lt;/i&gt;Training&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--workout&quot;&gt;&lt;/i&gt;Workout&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--mixed&quot;&gt;&lt;/i&gt;Mixed&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--recovery&quot;&gt;&lt;/i&gt;Recovery&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--empty&quot;&gt;&lt;/i&gt;Nothing logged&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;x-legend&quot; aria-label=&quot;Planned sessions&quot; style=&quot;margin-top:12px&quot;&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--game x-swatch--planned&quot;&gt;&lt;/i&gt;Planned game&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--training x-swatch--planned&quot;&gt;&lt;/i&gt;Planned training&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--workout x-swatch--planned&quot;&gt;&lt;/i&gt;Planned workout&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--recovery x-swatch--planned&quot;&gt;&lt;/i&gt;Planned recovery&lt;/span&gt;
+  &lt;span&gt;&lt;i class=&quot;x-swatch x-swatch--empty x-swatch--planned&quot;&gt;&lt;/i&gt;Empty future day&lt;/span&gt;
+&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c9">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Flat divided grid</h2><p class="x-lede">Replaces card grids. No fill, radius or shadow. Variants .x-grid--2, --3, --4. Hairlines come from the grid, so just add children.</p></div>
+    <div class="demo-live"><div class="x-grid x-grid--3">
+  <div><span class="x-step">Step 1</span><h3>Add yourself</h3><p>Name, number, sport. Setup takes less than 2 minutes.</p></div>
+  <div><span class="x-step">Step 2</span><h3>Tap stats live</h3><p>Big buttons for the stats that matter in your sport.</p></div>
+  <div><span class="x-step">Step 3</span><h3>Share at the siren</h3><p>ScorX turns your game into a card automatically.</p></div>
+</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-grid x-grid--3&quot;&gt;
+  &lt;div&gt;&lt;span class=&quot;x-step&quot;&gt;Step 1&lt;/span&gt;&lt;h3&gt;Add yourself&lt;/h3&gt;&lt;p&gt;Name, number, sport. Setup takes less than 2 minutes.&lt;/p&gt;&lt;/div&gt;
+  &lt;div&gt;&lt;span class=&quot;x-step&quot;&gt;Step 2&lt;/span&gt;&lt;h3&gt;Tap stats live&lt;/h3&gt;&lt;p&gt;Big buttons for the stats that matter in your sport.&lt;/p&gt;&lt;/div&gt;
+  &lt;div&gt;&lt;span class=&quot;x-step&quot;&gt;Step 3&lt;/span&gt;&lt;h3&gt;Share at the siren&lt;/h3&gt;&lt;p&gt;ScorX turns your game into a card automatically.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c10">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Device frame</h2><p class="x-lede">The only place a frame look is allowed. Always set width and height on the img.</p></div>
+    <div class="demo-live"><div class="x-device"><img src="../../images/setup.webp" width="800" height="1731" alt="Team setup screen" loading="lazy"></div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-device&quot;&gt;&lt;img src=&quot;../../images/setup.webp&quot; width=&quot;800&quot; height=&quot;1731&quot; alt=&quot;Team setup screen&quot; loading=&quot;lazy&quot;&gt;&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c11">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Both-modes showcase</h2><p class="x-lede">Full width, so it sits outside .x-container. Dark half, light half, 2px line above; follow it with an .x-band. At most one per page. .theme-dark / .theme-light are only for this.</p></div>
+    <div class="demo-live"><div class="x-modes">
+  <div class="x-modes__half theme-dark">
+    <div class="x-device"><img src="../../images/newhomelandingdark.webp" width="800" height="1731" alt="ScorX home in dark mode" loading="lazy"></div>
+    <h3>Dark</h3><p>Easy on the eyes at night training and under lights.</p>
+  </div>
+  <div class="x-modes__half theme-light">
+    <div class="x-device"><img src="../../images/newhomelandinglight.webp" width="800" height="1731" alt="ScorX home in light mode" loading="lazy"></div>
+    <h3>Light</h3><p>High contrast for scoring in bright sun on the sideline.</p>
+  </div>
+</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-modes&quot;&gt;
+  &lt;div class=&quot;x-modes__half theme-dark&quot;&gt;
+    &lt;div class=&quot;x-device&quot;&gt;&lt;img src=&quot;../../images/newhomelandingdark.webp&quot; width=&quot;800&quot; height=&quot;1731&quot; alt=&quot;ScorX home in dark mode&quot; loading=&quot;lazy&quot;&gt;&lt;/div&gt;
+    &lt;h3&gt;Dark&lt;/h3&gt;&lt;p&gt;Easy on the eyes at night training and under lights.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;x-modes__half theme-light&quot;&gt;
+    &lt;div class=&quot;x-device&quot;&gt;&lt;img src=&quot;../../images/newhomelandinglight.webp&quot; width=&quot;800&quot; height=&quot;1731&quot; alt=&quot;ScorX home in light mode&quot; loading=&quot;lazy&quot;&gt;&lt;/div&gt;
+    &lt;h3&gt;Light&lt;/h3&gt;&lt;p&gt;High contrast for scoring in bright sun on the sideline.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c12">
+  <div class="x-container">
+    <div class="x-section-head"><h2>FAQ rows</h2><p class="x-lede">Hairline rows, chevron, 56px rows.</p></div>
+    <div class="demo-live"><div class="x-faq-list" style="max-width:820px">
+  <details class="x-faq" open><summary>Is ScorX free?</summary><div class="x-faq__a"><p>Yes. ScorX Free is $0 forever for up to 5 teams, 25 players and 20 saved games, with no credit card.</p></div></details>
+  <details class="x-faq"><summary>Does it work without reception?</summary><div class="x-faq__a"><p>Yes. ScorX works completely offline and syncs later.</p></div></details>
+</div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-faq-list&quot; style=&quot;max-width:820px&quot;&gt;
+  &lt;details class=&quot;x-faq&quot; open&gt;&lt;summary&gt;Is ScorX free?&lt;/summary&gt;&lt;div class=&quot;x-faq__a&quot;&gt;&lt;p&gt;Yes. ScorX Free is $0 forever for up to 5 teams, 25 players and 20 saved games, with no credit card.&lt;/p&gt;&lt;/div&gt;&lt;/details&gt;
+  &lt;details class=&quot;x-faq&quot;&gt;&lt;summary&gt;Does it work without reception?&lt;/summary&gt;&lt;div class=&quot;x-faq__a&quot;&gt;&lt;p&gt;Yes. ScorX works completely offline and syncs later.&lt;/p&gt;&lt;/div&gt;&lt;/details&gt;
+&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c13">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Empty state</h2><p class="x-lede">The empty fact, a hint, then a compact primary button.</p></div>
+    <div class="demo-live"><div class="x-empty"><p class="x-empty__title">Nothing logged today</p><p class="x-empty__hint">Thursday 17 December</p><a href="#" class="x-btn x-btn--primary x-btn--compact">Log session</a></div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-empty&quot;&gt;&lt;p class=&quot;x-empty__title&quot;&gt;Nothing logged today&lt;/p&gt;&lt;p class=&quot;x-empty__hint&quot;&gt;Thursday 17 December&lt;/p&gt;&lt;a href=&quot;#&quot; class=&quot;x-btn x-btn--primary x-btn--compact&quot;&gt;Log session&lt;/a&gt;&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c14">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Free / Premium chips</h2><p class="x-lede">Flat tier labels (legacy .x-tier kept).</p></div>
+    <div class="demo-live"><span class="x-tier x-tier--free">Free</span> <span class="x-tier x-tier--premium">Premium</span></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;span class=&quot;x-tier x-tier--free&quot;&gt;Free&lt;/span&gt; &lt;span class=&quot;x-tier x-tier--premium&quot;&gt;Premium&lt;/span&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c15">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Ticks list</h2><p class="x-lede">Trust lines. Text-2 ticks, never teal.</p></div>
+    <div class="demo-live"><ul class="x-ticks"><li>Free to download and score</li><li>Works offline everywhere</li><li>No ads. We never sell your data.</li></ul></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;ul class=&quot;x-ticks&quot;&gt;&lt;li&gt;Free to download and score&lt;/li&gt;&lt;li&gt;Works offline everywhere&lt;/li&gt;&lt;li&gt;No ads. We never sell your data.&lt;/li&gt;&lt;/ul&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c16">
+  <div class="x-container">
+    <div class="x-section-head"><h2>List</h2><p class="x-lede">Square-marker list for feature and trust lines (.x-list).</p></div>
+    <div class="demo-live"><ul class="x-list"><li><strong>Bold lead</strong> and a plain line</li><li>Square marker, text-2, never teal</li></ul></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;ul class=&quot;x-list&quot;&gt;&lt;li&gt;&lt;strong&gt;Bold lead&lt;/strong&gt; and a plain line&lt;/li&gt;&lt;li&gt;Square marker, text-2, never teal&lt;/li&gt;&lt;/ul&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c17">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Prose</h2><p class="x-lede">68ch running copy (.x-prose).</p></div>
+    <div class="demo-live"><div class="x-prose"><p>Running copy at 17px with a 68ch measure.</p><p>Use <span class="x-prose__key">x-prose__key</span> for a bold key phrase.</p></div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-prose&quot;&gt;&lt;p&gt;Running copy at 17px with a 68ch measure.&lt;/p&gt;&lt;p&gt;Use &lt;span class=&quot;x-prose__key&quot;&gt;x-prose__key&lt;/span&gt; for a bold key phrase.&lt;/p&gt;&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c18">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Table</h2><p class="x-lede">Hairline rows. .x-table--stack with data-label stacks on mobile; otherwise it scrolls inside .x-table-wrap. .x-table--wide and --pricing are size variants.</p></div>
+    <div class="demo-live"><div class="x-table-wrap"><table class="x-table x-table--stack"><thead><tr><th>Plan</th><th>Teams</th></tr></thead><tbody><tr><td>ScorX Free</td><td data-label="Teams">5</td></tr><tr><td>ScorX Premium</td><td data-label="Teams">Unlimited</td></tr></tbody></table></div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-table-wrap&quot;&gt;&lt;table class=&quot;x-table x-table--stack&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Plan&lt;/th&gt;&lt;th&gt;Teams&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;ScorX Free&lt;/td&gt;&lt;td data-label=&quot;Teams&quot;&gt;5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ScorX Premium&lt;/td&gt;&lt;td data-label=&quot;Teams&quot;&gt;Unlimited&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section" id="c19">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Detail</h2><p class="x-lede">Feature detail, copy beside a device (.x-detail).</p></div>
+    <div class="demo-live"><div class="x-detail"><div class="x-detail__copy"><h3>Live game scoring</h3><p>Copy on one side, media on the other. Add x-detail--reverse to swap.</p></div><div class="x-detail__media"><div class="x-device"><img src="../../images/setup.webp" width="800" height="1731" alt="Team setup screen" loading="lazy"></div></div></div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-detail&quot;&gt;&lt;div class=&quot;x-detail__copy&quot;&gt;&lt;h3&gt;Live game scoring&lt;/h3&gt;&lt;p&gt;Copy on one side, media on the other. Add x-detail--reverse to swap.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;x-detail__media&quot;&gt;&lt;div class=&quot;x-device&quot;&gt;&lt;img src=&quot;../../images/setup.webp&quot; width=&quot;800&quot; height=&quot;1731&quot; alt=&quot;Team setup screen&quot; loading=&quot;lazy&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+<section class="x-section x-section--end" id="c20">
+  <div class="x-container">
+    <div class="x-section-head"><h2>Closer</h2><p class="x-lede">Closing call to action at the foot of a page (.x-closer).</p></div>
+    <div class="demo-live"><div class="x-closer"><h2 class="x-display">Start growing your game</h2><p class="x-lede">One sentence, one button.</p><div class="x-btn-row"><a class="x-btn x-btn--primary" href="#">Download free</a></div></div></div>
+    <details class="demo-code"><summary class="x-link x-link--plain">Show markup</summary><pre><code>&lt;div class=&quot;x-closer&quot;&gt;&lt;h2 class=&quot;x-display&quot;&gt;Start growing your game&lt;/h2&gt;&lt;p class=&quot;x-lede&quot;&gt;One sentence, one button.&lt;/p&gt;&lt;div class=&quot;x-btn-row&quot;&gt;&lt;a class=&quot;x-btn x-btn--primary&quot; href=&quot;#&quot;&gt;Download free&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></details>
+  </div>
+</section>
+</main>
+</body>
+</html>

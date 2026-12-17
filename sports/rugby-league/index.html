@@ -4,12 +4,17 @@
     <meta charset="UTF-8">
     <link rel="canonical" href="https://www.scorx.com.au/sports/rugby-league/">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
 
     <!-- ADS-OFF: Meta Pixel and cookie banner disabled until ads go live (D23). Uncomment to re-enable. <script src="../../js/consent.js" defer></script> -->
 
     <meta name="description" content="Junior rugby league stats for your game. Track your tackles, metres gained, dummy half play and play-the-balls, game by game, and see your effort add up.">
     <title>Junior Rugby League Stats | Your Tackles, Metres &amp; Dummy Half | ScorX</title>
+    <link rel="stylesheet" href="../../css/tokens.css">
     <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/pages/content.css">
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon32.png">
@@ -77,179 +82,163 @@
     </script>
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="../../" class="logo"><img src="../../images/Card.png" width="900" height="300" alt="ScorX" class="logo-img"></a>
-            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-            <ul class="nav-links">
-                <li><a href="../../athletes.html">Athletes</a></li>
-                <li><a href="../../coaches.html">Coaches</a></li>
-                <li><a href="../../train.html">Train</a></li>
-                <li><a href="../../sports.html" class="active">Sports</a></li>
-                <li><a href="../../pricing.html">Pricing</a></li>
-                <li><a href="../../blog/">Blog</a></li>
-                <li><a href="../../card/">Make a card</a></li>
-                <li><a href="../../download.html" class="nav-cta">Download Free</a></li>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main">
+            <a href="/" class="logo"><img src="/images/Card.png" width="900" height="300" alt="ScorX" class="logo-img"></a>
+            <ul class="nav-links" id="site-nav-links">
+                <li><a href="/athletes.html">Athletes</a></li>
+                <li><a href="/coaches.html">Coaches</a></li>
+                <li><a href="/train.html">Train</a></li>
+                <li><a href="/sports.html" class="active" aria-current="page">Sports</a></li>
+                <li><a href="/pricing.html">Pricing</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/card/">Make a card</a></li>
             </ul>
+            <a href="/download.html" class="nav-cta">Download free</a>
+            <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav-links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
         </nav>
     </header>
 
-    <!-- 1. HERO -->
-    <section class="hero">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
-        <div class="hero-content">
-            <p class="fade-in-up" style="color: var(--scorx-bright-turquoise); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">For junior league players, with parents and coaches in your corner</p>
-            <h1 class="fade-in-up">Junior rugby league stats: your tackles made, your metres gained, every carry counted.</h1>
-            <p class="tagline fade-in-up">ScorX tracks junior league the way the game's actually played — fast, physical, repetition after repetition — so the effort you put in finally shows up somewhere. Score it yourself after the game, or have a parent or coach tap it in from the sideline.</p>
-            <p class="fade-in-up" style="margin-top: 0.75rem; color: var(--scorx-off-white); opacity: 0.85; font-size: 1rem;">ScorX is a free iOS app that keeps time, score, and activity records — tackles, carries and tries — for youth rugby league. Celebrate success with shareable graphics and develop performance with training modules.</p>
-
-            <div class="cta-buttons fade-in-up">
-                <a href="https://apps.apple.com/au/app/scorx/id6753859833" class="btn btn-primary" target="_blank" rel="noopener" style="font-size: 1.15rem; padding: 16px 36px;"><span>Track this week's game — free</span></a>
+    <main>    <!-- 1. HERO -->
+        <section class="x-section">
+        <div class="x-container x-local-intro x-local-intro--wide">
+            <p class="x-eyebrow">For junior league players, with parents and coaches in your corner</p>
+            <h1 class="x-display">Junior rugby league stats: your tackles made, your metres gained, every carry counted.</h1>
+            <p class="x-lede">ScorX tracks junior league the way the game's actually played — fast, physical, repetition after repetition — so the effort you put in finally shows up somewhere. Score it yourself after the game, or have a parent or coach tap it in from the sideline.</p>
+            <p class="x-text">ScorX is a free iOS app that keeps time, score, and activity records — tackles, carries and tries — for youth rugby league. Celebrate success with shareable graphics and develop performance with training modules.</p>
+            <div class="x-btn-row">
+                <a href="https://apps.apple.com/au/app/scorx/id6753859833" class="x-btn x-btn--primary" target="_blank" rel="noopener">Track this week's game — free</a>
             </div>
-            <p class="fade-in-up" style="margin-top: 1rem; color: var(--scorx-off-white); opacity: 0.8; font-size: 0.95rem;">Built for community league. No representative talk, just real development.</p>
+            <p class="x-sub">Built for community league. No representative talk, just real development.</p>
         </div>
     </section>
 
     <!-- 2. PROBLEM-AGITATE -->
-    <section>
-        <div class="section-inner" style="max-width: 760px; margin: 0 auto; text-align: center;">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container x-prose">
+            <div class="x-section-head">
                 <h2>By full time, all anyone remembers is the score.</h2>
             </div>
-            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">You've made a dozen tackles, carried it up the middle three times, played the ball quick out of dummy half. By full time, all anyone remembers is the score.</p>
-            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">League rewards effort and repetition more than almost any other junior sport — and almost none of it gets recorded. Your coach knows you're tackling better than round one. Now there's a record to show it.</p>
-            <p style="font-size: 1.2rem; line-height: 1.8; font-weight: 600; color: var(--scorx-deep-navy);">ScorX counts what league actually runs on.</p>
+            <p>You've made a dozen tackles, carried it up the middle three times, played the ball quick out of dummy half. By full time, all anyone remembers is the score.</p>
+            <p>League rewards effort and repetition more than almost any other junior sport — and almost none of it gets recorded. Your coach knows you're tackling better than round one. Now there's a record to show it.</p>
+            <p class="x-prose__key">ScorX counts what league actually runs on.</p>
         </div>
     </section>
 
     <!-- 3. SPORT PROOF -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>The skills that make up a league performance</h2>
-                <p class="section-subtitle" style="color: var(--scorx-off-white);">League moves fast, and the things that matter — tackle efficiency, quick play-the-balls, metres gained — usually disappear the moment the next set starts. ScorX tracks them properly.</p>
+                <p class="x-lede">League moves fast, and the things that matter — tackle efficiency, quick play-the-balls, metres gained — usually disappear the moment the next set starts. ScorX tracks them properly.</p>
             </div>
 
-            <div class="features-grid">
-                <div class="feature-card">
-                    <span class="feature-icon">💪</span>
+            <div class="x-grid x-grid--4">
+                <div>
                     <h3>Tackling</h3>
                     <p>Getting it done, set after set.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🤝</span>
+                <div>
                     <h3>Passing</h3>
                     <p>Out the back, under pressure, both sides of the ruck.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🦵</span>
+                <div>
                     <h3>Kicking</h3>
                     <p>Territory, bombs, the last-tackle option.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🏉</span>
+                <div>
                     <h3>Ball Carrying</h3>
                     <p>Metres gained and tackle breaks, the stuff that actually moves a team up the field.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">⚡</span>
+                <div>
                     <h3>Dummy Half Play</h3>
                     <p>Speed out of the ruck, decision-making at the base. League-specific, and most generic stats tools don't track it at all.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🛡️</span>
+                <div>
                     <h3>Defensive Line</h3>
                     <p>Line speed, staying connected set after set.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🗣️</span>
+                <div>
                     <h3>Communication</h3>
                     <p>Calling shape, organising the defensive line.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🔥</span>
+                <div>
                     <h3>Effort / Intensity</h3>
                     <p>The willingness to do it again next set, and the one after that.</p>
                 </div>
             </div>
 
-            <p style="max-width: 720px; margin: 2.5rem auto 0; text-align: center; font-size: 1.1rem; line-height: 1.8; color: var(--scorx-off-white);">Dummy half play gets its own category because it's its own job — no other sport on ScorX has anything quite like it, and no generic tracking app gets it right.</p>
+            <p class="x-local-closing">Dummy half play gets its own category because it's its own job — no other sport on ScorX has anything quite like it, and no generic tracking app gets it right.</p>
         </div>
     </section>
 
     <!-- 4. VALUE STACK -->
-    <section>
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>A league life, kept.</h2>
             </div>
 
-            <div class="features-grid">
-                <div class="feature-card">
-                    <span class="feature-icon">📓</span>
+            <div class="x-grid x-grid--4">
+                <div>
                     <h3>The Game Journal</h3>
                     <p>Every game, every set, every stat — recorded properly, not remembered roughly.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">📈</span>
+                <div>
                     <h3>The Progress Report</h3>
                     <p>A monthly read on tackle efficiency, metres gained, and the parts of the game that don't show up in a final score.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🪪</span>
+                <div>
                     <h3>The Highlight Card</h3>
                     <p>Shareable after every game, with family and friends.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🗓️</span>
+                <div>
                     <h3>The Athlete Timeline</h3>
                     <p>From first season through to club football, all in one place.</p>
                 </div>
             </div>
 
-            <p style="max-width: 720px; margin: 2.5rem auto 0; text-align: center; font-size: 1.1rem; line-height: 1.8;">ScorX Premium is <strong>$4.99/month</strong>. Less than a new mouthguard, and it lasts the whole season.</p>
+            <p class="x-local-closing">ScorX Premium is <strong>$4.99/month</strong>. Less than a new mouthguard, and it lasts the whole season.</p>
         </div>
     </section>
 
     <!-- 5. COACH SECTION -->
-    <section class="section-dark">
-        <div class="section-inner" style="max-width: 900px; margin: 0 auto;">
-            <div style="background: linear-gradient(135deg, var(--scorx-deep-navy) 0%, var(--scorx-navy-light) 100%); border-radius: 20px; padding: 3rem; border: 1px solid rgba(31,237,216,0.2); text-align: center;">
-                <p style="color: var(--scorx-bright-turquoise); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.75rem;">For Coaches</p>
-                <h2 style="color: white; margin-bottom: 1rem;">Free team management. No club budget required.</h2>
-                <p style="color: rgba(255,255,255,0.75); max-width: 640px; margin: 0 auto 2rem; line-height: 1.7;">League clubs run on volunteers and a tight roster of helpers. ScorX's coaching tools — team setup, game day, live scoring — are free for up to 5 teams and 25 players in total. Get parents tapping in stats from the sideline during the game, and the squad's full picture builds itself, set by set.</p>
-                <a href="../../coaches.html" class="btn btn-primary"><span>See what's free for coaches →</span></a>
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-local-coach">
+                <p class="x-eyebrow">For Coaches</p>
+                <h2>Free team management. No club budget required.</h2>
+                <p>League clubs run on volunteers and a tight roster of helpers. ScorX's coaching tools — team setup, game day, live scoring — are free for up to 5 teams and 25 players in total. Get parents tapping in stats from the sideline during the game, and the squad's full picture builds itself, set by set.</p>
+                <a href="../../coaches.html" class="x-btn x-btn--primary">See what's free for coaches →</a>
             </div>
         </div>
     </section>
 
     <!-- 6. TRANSFORMATION -->
-    <section>
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>From first tackle to club football</h2>
             </div>
 
-            <div class="steps-grid">
-                <div class="step-card">
-                    <div class="step-number">1</div>
+            <div class="x-grid x-grid--4">
+                <div>
+                    <span class="x-local-step-num">1</span>
                     <h3>First season</h3>
                     <p>First tackles logged, first cards shared.</p>
                 </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
+                <div>
+                    <span class="x-local-step-num">2</span>
                     <h3>Mid-season</h3>
                     <p>The Progress Report shows real movement in tackle technique and metres gained.</p>
                 </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
+                <div>
+                    <span class="x-local-step-num">3</span>
                     <h3>First 80-minute game</h3>
                     <p>A genuine milestone, with the data to back up how you got there.</p>
                 </div>
-                <div class="step-card">
-                    <div class="step-number">4</div>
+                <div>
+                    <span class="x-local-step-num">4</span>
                     <h3>End of season</h3>
                     <p>A full record of every set, every game, every improvement.</p>
                 </div>
@@ -258,55 +247,64 @@
     </section>
 
     <!-- 7. SECONDARY CTA -->
-    <section class="cta-section">
-        <div class="container">
+    <section class="x-section x-section--end">
+        <div class="x-container x-local-intro">
             <h2>See what the scoreboard never shows.</h2>
             <p>The tackles, the metres, the effort that actually wins games.</p>
-            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="https://apps.apple.com/au/app/scorx/id6753859833" class="btn btn-primary" target="_blank" rel="noopener"><span>Start tracking — free on the App Store</span></a>
+             <div class="x-btn-row">
+                <a href="https://apps.apple.com/au/app/scorx/id6753859833" class="x-btn x-btn--primary" target="_blank" rel="noopener">Start tracking — free on the App Store</a>
             </div>
         </div>
     </section>
 
     <!-- 8. FOOTER -->
-    <footer>
+    </main>
+
+    <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-brand">
-                <div class="logo brand-wordmark" aria-label="ScorX">SCOR<img class="brand-wordmark__x" src="../../images/brand/scorx-mark-on-dark.png" width="123" height="122" alt=""></div>
-                <p>Score. Review. Train. Measure.</p>
-                <p style="margin-top: 0.5rem; opacity: 0.8;">Every athlete deserves to see the effort pay off.</p>
+                <div class="logo brand-wordmark" aria-label="ScorX">SCOR<picture><source media="(prefers-color-scheme: light)" srcset="/images/brand/scorx-mark-on-light.png"><img class="brand-wordmark__x" src="/images/brand/scorx-mark-on-dark.png" width="123" height="122" alt=""></picture></div>
+                <p>Player Development Analytics</p>
+                <a class="footer-badge" href="https://apps.apple.com/au/app/scorx/id6753859833?ct=footer&amp;mt=8" target="_blank" rel="noopener">
+                    <img src="/images/app-store-badge.svg" width="120" height="40" alt="Download on the App Store" loading="lazy" />
+                </a>
             </div>
             <div class="footer-section">
                 <h4>Product</h4>
                 <ul>
-                    <li><a href="../../athletes.html">Athletes</a></li>
-                    <li><a href="../../coaches.html">Coaches</a></li>
-                    <li><a href="../../train.html">Train</a></li>
-                    <li><a href="../../training-program-app.html">Training Program</a></li>
-                    <li><a href="../../sports.html">Other Sports</a></li>
-                    <li><a href="../../pricing.html">Pricing</a></li>
-                    <li><a href="../../sports-graphic-generator.html">Sports Graphic Generator</a></li>
-                    <li><a href="../../download.html">Download</a></li>
+                    <li><a href="/athletes.html">Athletes</a></li>
+                    <li><a href="/coaches.html">Coaches</a></li>
+                    <li><a href="/train.html">Train</a></li>
+                    <li><a href="/training-program-app.html">Training Program</a></li>
+                    <li><a href="/features.html">Player Development Features</a></li>
+                    <li><a href="/sports.html">Supported Sports</a></li>
+                    <li><a href="/pricing.html">Pricing</a></li>
+                    <li><a href="/how-it-works.html">How It Works</a></li>
+                    <li><a href="/card/">Make a free card</a></li>
+                    <li><a href="/sports-graphic-generator.html">Sports Graphic Generator</a></li>
+                    <li><a href="/download.html">Download</a></li>
                 </ul>
             </div>
             <div class="footer-section">
                 <h4>Resources</h4>
                 <ul>
-                    <li><a href="../../blog/">Blog</a></li>
-                    <li><a href="../../support.html">FAQ &amp; Support</a></li>
-                    <li><a href="../../scorx-vs-rookie-me.html">ScorX vs Rookie Me</a></li>
-                    <li><a href="../../about.html">About</a></li>
+                    <li><a href="/support.html">FAQ &amp; Support</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/compare.html">Platform Comparison</a></li>
+                    <li><a href="/scorx-vs-gamechanger.html">ScorX vs GameChanger</a></li>
+                    <li><a href="/scorx-vs-rookie-me.html">ScorX vs Rookie Me</a></li>
+                    <li><a href="/about.html">About</a></li>
                     <li><a href="mailto:scorxapp@gmail.com">Contact</a></li>
                 </ul>
             </div>
             <div class="footer-section">
                 <h4>Legal</h4>
                 <ul>
-                    <li><a href="../../privacy.html">Privacy Policy</a></li>
-                    <li><a href="../../terms.html">Terms of Service</a></li>
-                    <!-- ADS-OFF: <li><a href="../../privacy.html" data-cookie-settings>Cookie settings</a></li> -->
+                    <li><a href="/privacy.html">Privacy Policy</a></li>
+                    <li><a href="/terms.html">Terms of Service</a></li>
+                    <!-- ADS-OFF: <li><a href="/privacy.html" data-cookie-settings>Cookie settings</a></li> -->
                 </ul>
-                <p style="margin-top: 1rem;">Email: <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a></p>
+                <p class="footer-contact">Email: <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a></p>
             </div>
         </div>
         <div class="footer-bottom">
@@ -315,16 +313,23 @@
     </footer>
 
     <script>
-        const menuToggle = document.querySelector('.menu-toggle');
-        const navLinks = document.querySelector('.nav-links');
-        menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        });
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
+        (function () {
+            var toggle = document.querySelector('.menu-toggle');
+            var links = document.querySelector('.nav-links');
+            if (!toggle || !links) return;
+            function setOpen(open) {
+                links.classList.toggle('active', open);
+                toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+            }
+            toggle.addEventListener('click', function () { setOpen(!links.classList.contains('active')); });
+            links.querySelectorAll('a').forEach(function (a) {
+                a.addEventListener('click', function () { setOpen(false); });
             });
-        });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && links.classList.contains('active')) { setOpen(false); toggle.focus(); }
+            });
+        })();
     </script>
+
 </body>
 </html>

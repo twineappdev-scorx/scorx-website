@@ -1,0 +1,108 @@
+/* Core marketing pages (WP2): index, athletes, coaches, features, train, training-program-app.
+   Loads after tokens.css, style.css and components.css. Local pieces use the x-local- prefix.
+   Flat, no shadows or gradients, teal only on links, buttons and data. */
+
+/* ---- Shared local helpers ---- */
+.x-local-inline-link { min-height: 0; display: inline; font-size: inherit; }
+.x-local-inline-link::after { content: none; }
+.x-local-fig { margin: 0; display: grid; gap: 12px; justify-items: center; text-align: center; min-width: 0; }
+.x-local-note { max-width: 640px; margin: 24px 0 0; font-size: 17px; color: var(--text); }
+.x-local-note--small { font-size: 15px; color: var(--text-2); }
+.x-local-tag { font-size: 15px; font-weight: 500; color: var(--text-2); }
+.x-local-flush { padding-bottom: 0; }
+.x-local-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+
+/* ---- Home: hero ---- */
+.x-local-hero { display: grid; gap: 40px; align-items: center; }
+.x-local-hero__copy { display: grid; gap: 20px; justify-items: start; min-width: 0; }
+.x-local-hero__copy > * { margin: 0; }
+.x-local-tagline { font-size: 17px; font-weight: 600; color: var(--text); }
+.x-local-cta { display: flex; flex-direction: column; gap: 16px; align-items: stretch; }
+.x-local-store { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.x-local-store .x-btn { flex: 1 1 100%; }
+.x-local-qr { display: none; align-items: center; gap: 12px; font-size: 13px; line-height: 1.3; color: var(--text-2); }
+.x-local-qr img { width: 100px; height: 100px; padding: 10px; background: #fff; border-radius: var(--radius-tile); }
+.x-local-hero__stats { width: 100%; padding-top: 24px; border-top: var(--row-line) solid var(--divider); display: grid; gap: 20px; }
+.x-local-hero__card { display: flex; justify-content: center; }
+.x-local-hero__img { display: block; width: min(320px, 78vw); height: auto; aspect-ratio: 9 / 16; border-radius: var(--radius-tile); }
+.x-local-sports { margin-top: 32px; }
+@media (min-width: 600px) {
+  .x-local-cta { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .x-local-store .x-btn { flex: 0 0 auto; }
+}
+@media (min-width: 900px) {
+  .x-local-hero { grid-template-columns: 1.25fr 1fr; gap: 64px; }
+  .x-local-cta { flex-direction: column; align-items: flex-start; }
+  .x-local-qr { display: flex; }
+}
+
+/* ---- Home: sections ---- */
+.x-local-proof-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.x-local-proof-quotes { display: grid; gap: 16px; grid-template-columns: 1fr; margin-top: 16px; }
+@media (min-width: 720px) { .x-local-proof-quotes { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); } }
+
+.x-local-promo { display: grid; gap: 24px; align-items: center; }
+.x-local-promo__copy > :last-child { margin-bottom: 0; }
+@media (min-width: 800px) { .x-local-promo { grid-template-columns: 1.4fr auto; gap: 48px; } }
+
+.x-local-shots { margin-top: 32px; max-width: 760px; margin-left: auto; margin-right: auto; align-items: start; }
+.x-local-shots .x-local-fig { gap: 8px; }
+
+.x-local-train { display: grid; gap: 16px; justify-items: start; }
+.x-local-train > * { margin: 0; }
+.x-local-train .x-lede { max-width: 60ch; }
+.x-pair .x-local-fig { flex: 1 1 0; max-width: 220px; }
+.x-pair .x-local-fig .x-device { width: 100%; }
+
+.x-local-price { display: grid; gap: 32px; align-items: end; }
+.x-local-price__copy > :last-child { margin-bottom: 0; }
+.x-local-price__side { display: grid; gap: 20px; justify-items: start; }
+.x-local-price__side > * { margin: 0; }
+@media (min-width: 768px) { .x-local-price { grid-template-columns: 1.3fr 1fr; } }
+
+.x-local-coach { margin: 0; font-size: 20px; font-weight: 600; color: var(--text); display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; }
+
+.x-local-badge { display: inline-flex; align-items: center; min-height: 56px; }
+.x-local-badge img { height: 56px; width: auto; display: block; }
+
+.x-grid article h3 a { color: var(--text); }
+.x-grid article h3 a:hover { color: var(--accent-text); }
+
+/* ---- Page hero (athletes, coaches, features) ---- */
+.x-local-pagehero { display: grid; gap: 20px; justify-items: start; }
+.x-local-pagehero > * { margin: 0; }
+.x-local-pagehero .x-display { max-width: 20ch; }
+.x-local-btns { align-items: stretch; margin-top: 4px; }
+@media (min-width: 600px) { .x-local-btns { flex-direction: row; flex-wrap: wrap; align-items: center; } }
+
+.x-local-fig--ipad .x-device { max-width: 420px; }
+.x-detail__media .x-local-fig--ipad { width: 100%; }
+.x-cap { text-align: center; }
+
+/* ---- Walkthrough (athletes): numbered steps as hairline rows ---- */
+.x-local-walk { list-style: none; margin: 0; padding: 0; display: grid; border-top: var(--row-line) solid var(--divider); }
+.x-local-walk__item { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); align-items: center; padding: 32px 0; border-bottom: var(--row-line) solid var(--divider); }
+.x-local-walk__item > div:first-child { display: grid; gap: 8px; max-width: 62ch; }
+.x-local-walk__item p { margin: 0; color: var(--text-2); }
+.x-local-walk__item h3 { margin: 0; }
+.x-local-walk__num { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.x-local-walk__shot { display: grid; justify-items: center; }
+@media (min-width: 768px) { .x-local-walk__item { grid-template-columns: minmax(0, 1fr) 260px; gap: 48px; } }
+
+/* ---- Notes, plans, pairs ---- */
+.x-local-plan { display: grid; gap: 12px; padding-top: 8px; }
+.x-local-plan > * { margin: 0; }
+.x-local-pair { display: grid; gap: 32px; justify-items: center; margin-top: 32px; }
+@media (min-width: 768px) { .x-local-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.x-local-narrow { max-width: 820px; }
+.x-local-note a:not(.x-btn), .x-local-note--small a:not(.x-btn) { color: var(--accent-text); }
+
+/* ---- Train / Training Program pages ---- */
+.x-local-tr-hero { display: grid; gap: 20px; justify-items: start; }
+
+.x-local-walk__item { align-items: start; }
+@media (min-width: 768px) { .x-local-walk__item:not(:has(.x-device)) { grid-template-columns: minmax(0, 1fr); } }
+.x-local-walk__item:not(:has(.x-device)) .x-local-walk__shot { display: none; }
+.x-local-plan { justify-items: start; }
+.x-local-copy > * { max-width: 68ch; }
+.x-local-copy > .x-section-head, .x-local-copy > .x-faq-list { max-width: 820px; }

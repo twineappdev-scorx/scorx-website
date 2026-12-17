@@ -1,515 +1,654 @@
-/* ScorX site components: Train + Measure design language.
-   Built on css/tokens.css. Everything is prefixed x- so it can't clash with css/style.css.
-   Mobile-first: base styles are for phones, min-width queries add the desktop layout.
+/* ScorX site components, design spec v1.1.
+   Built on css/tokens.css (load order: tokens.css, style.css, components.css).
+   Everything is prefixed x- so it can't clash with css/style.css. Mobile-first: base styles are
+   for phones and min-width queries add the desktop layout. Copy-paste markup for every component
+   is in documentation/design/components-demo.html.
 
-   Where tokens.css is NOT loaded (blog posts: tokens.css would override the legacy
-   --font-display and --shadow-card that style.css relies on), wrap the component in
-   .x-scope, which re-declares the light-theme tokens locally. */
+   Rules this file follows (plan section 3): flat, no shadows, no gradients, no hover lifts, teal only
+   on things you click and on your data, amber only for an achievement, sentence case, Inter only.
+   Blocks marked LEGACY keep old class names working (flat) until the page packages migrate. */
 
-.x-scope {
-  --canvas: #F4F7F8;
-  --surface: #FFFFFF;
-  --surface-tint: #EDF4F4;
-  --inset: #E8EEF1;
-  --line: #E2E9ED;
-  --line-strong: #D2DCE2;
-  --navy: #0F2A44;
-  --navy-deep: #081B2E;
-  --turq: #00D4C4;
-  --turq-ink: #00897C;
-  --turq-bright: #1FEDD8;
-  --ink: #0F2A44;
-  --mid: #51677A;
-  --faint: #8DA0AF;
-  --r-card: 22px;
-  --r-inner: 14px;
-  --r-pill: 100px;
-  --shadow-card: 0 8px 24px -16px rgba(15, 42, 68, 0.14);
-  --shadow-raised: 0 16px 36px -18px rgba(8, 27, 46, 0.45);
-  --grad-turq: linear-gradient(160deg, var(--turq-bright), var(--turq));
-  --font-display: 'Fraunces', Georgia, serif;
-  --font-text: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  font-family: var(--font-text);
-  color: var(--ink);
-}
-
-/* ---------- Layout ---------- */
-.x-section {
-  padding: 56px 0;
-  position: relative;
-}
-.x-section--tint { background: var(--surface-tint); }
-.x-section--tight { padding: 32px 0; }
-
+/* =====================================================================
+   Layout
+   ===================================================================== */
 .x-container {
   width: 100%;
   max-width: 1120px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 var(--margin);
 }
-.x-container--narrow { max-width: 760px; }
-
-/* ---------- Type ---------- */
-.x-eyebrow {
-  font-family: var(--font-text);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--turq-ink);
-  margin: 0 0 12px;
-  line-height: 1.4;
+.x-container--narrow > * { max-width: 760px; }  /* same left edge as the wide container; the text measure is capped */
+@media (min-width: 768px) {
+  .x-container { padding: 0 32px; }
 }
 
-.x-display {
-  font-family: var(--font-display);
-  font-weight: 900;
-  font-size: clamp(30px, 8.4vw, 56px);
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  text-transform: none;
-  color: var(--ink);
-  margin: 0 0 14px;
+/* Every section ends on a 2px --divider line. Related sections form a group; groups are split by an
+   .x-band. Never a line and a band together, and nothing after the last section before the footer. */
+.x-section {
+  position: relative;
+  padding: 48px 0;
+  border-bottom: var(--section-line) solid var(--divider);
 }
-.x-display em {
-  font-style: italic;
-  font-weight: 500;
-  color: var(--turq-ink);
+.x-section--end { border-bottom: 0; }
+.x-section--tight { padding: 32px 0; }
+.x-section--tint { background: transparent; } /* LEGACY: tints are gone, bands do this job */
+@media (min-width: 768px) {
+  .x-section { padding: 72px 0; }
+  .x-section--tight { padding: 40px 0; }
 }
-.x-display--md {
+
+/* 10px --bg-sunken band between groups. Put it directly after a section that has .x-section--end. */
+.x-band {
+  height: var(--band);
+  background: var(--bg-sunken);
+}
+
+.x-section-head { margin-bottom: 32px; max-width: 680px; display: grid; gap: 12px; }
+.x-section-head--center { margin-left: auto; margin-right: auto; text-align: center; }
+.x-section-head > * { margin: 0; }
+.x-section-head .x-lede { margin-bottom: 0; }
+
+.x-section-foot { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+
+/* Two-column layout: copy beside media, stacks on mobile */
+.x-split { display: grid; gap: 32px; align-items: center; }
+@media (min-width: 900px) { .x-split { grid-template-columns: 1fr 1fr; gap: 64px; } }
+.x-stack { display: grid; gap: 16px; }
+
+/* =====================================================================
+   Type
+   ===================================================================== */
+/* Eyebrow / kicker: a quiet text-2 line above a heading. Not uppercase, not teal. */
+.x-eyebrow, .x-kicker {
+  font-size: 15px;
   font-weight: 600;
-  font-size: clamp(26px, 6vw, 38px);
-  line-height: 1.12;
+  line-height: 1.4;
+  color: var(--text-2);
+  margin: 0 0 8px;
+}
+
+/* h1 style (hero heading) and h2 style (section heading) for when the tag can't be changed */
+.x-display {
+  font-size: clamp(34px, 5.2vw, 56px);
+  line-height: 1.06;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  margin: 0 0 16px;
+}
+.x-display em { font-style: normal; color: inherit; font-weight: inherit; }
+.x-display--md {
+  font-size: clamp(22px, 3vw, 34px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.015em;
 }
 
 .x-lede {
-  font-family: var(--font-text);
-  font-size: clamp(16px, 4.2vw, 18px);
-  line-height: 1.55;
-  color: var(--mid);
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--text-2);
   margin: 0 0 20px;
-  max-width: 560px;
+  max-width: 60ch;
+}
+.x-text { font-size: 17px; line-height: 1.5; color: var(--text-2); margin: 0 0 14px; }
+.x-sub { font-size: 15px; line-height: 1.5; color: var(--text-2); }
+.x-cap { font-size: 13px; line-height: 1.4; color: var(--text-2); }
+.x-tnum { font-variant-numeric: tabular-nums; }
+.x-step, .x-step-num {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 4px;
 }
 
-.x-text {
-  font-family: var(--font-text);
-  font-size: 16px;
-  line-height: 1.65;
-  color: var(--mid);
-  margin: 0 0 14px;
-}
-
-.x-link {
-  color: var(--turq-ink);
-  font-weight: 700;
-  text-decoration: none;
-  border-bottom: 1.5px solid transparent;
-}
-.x-link:hover { color: var(--turq-ink); border-bottom-color: currentColor; }
-
-/* ---------- Buttons (pill) ---------- */
+/* =====================================================================
+   Buttons (spec 6.2): capsule, 56px, 17/600. Pressed = scale .97 + --accent-pressed.
+   One accent-filled (primary) button per section.
+   ===================================================================== */
 .x-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 52px;
-  padding: 14px 28px;
-  border-radius: var(--r-pill);
-  border: 1.5px solid transparent;
-  font-family: var(--font-text);
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 0.005em;
+  min-height: 56px;
+  padding: 12px 28px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 17px;
+  font-weight: 600;
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
   cursor: pointer;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  transition: transform .15s ease-out, background-color .15s ease-out, border-color .15s ease-out;
   -webkit-tap-highlight-color: transparent;
 }
-.x-btn:active { transform: scale(0.98); }
-.x-btn:focus-visible { outline: 3px solid var(--turq-ink); outline-offset: 3px; }
+.x-btn:hover { text-decoration: none; }
+.x-btn:active { transform: scale(.97); }
 
-.x-btn--primary {
-  background: var(--grad-turq);
-  color: #0F2A44;
-  box-shadow: 0 10px 24px -12px rgba(0, 212, 196, 0.7);
-}
-.x-btn--primary:hover { color: #0F2A44; transform: translateY(-1px); box-shadow: 0 14px 28px -12px rgba(0, 212, 196, 0.8); }
+.x-btn--primary { background: var(--accent); color: var(--on-accent); }
+.x-btn--primary:hover { color: var(--on-accent); }
+.x-btn--primary:active { background: var(--accent-pressed); }
 
-.x-btn--ghost {
-  background: transparent;
-  color: var(--ink);
-  border-color: var(--line-strong);
-}
-.x-btn--ghost:hover { color: var(--ink); border-color: var(--turq-ink); background: var(--surface); }
+.x-btn--secondary, .x-btn--ghost { border-color: var(--text); color: var(--text); }
+.x-btn--secondary:hover, .x-btn--ghost:hover { color: var(--text); }
+
+/* Destructive: sits above the primary, never beside it */
+.x-btn--destructive { border-color: var(--danger); color: var(--danger); }
+.x-btn--destructive:hover { color: var(--danger); }
+
+/* Compact: 36px high, 15/600. The pseudo-element keeps the tap target at 44px. */
+.x-btn--compact, .x-btn--sm { min-height: 36px; padding: 6px 16px; font-size: 15px; }
+.x-btn--compact::before, .x-btn--sm::before { content: ""; position: absolute; inset: -4px 0; }
 
 .x-btn--block { width: 100%; }
-.x-btn--sm { min-height: 44px; padding: 10px 20px; font-size: 15px; }
+.x-btn[disabled], .x-btn[aria-disabled="true"] { background: var(--surface-raised); color: var(--text-3); border-color: transparent; pointer-events: none; }
 
 .x-btn-row { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
 @media (min-width: 560px) {
-  .x-btn-row { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .x-btn-row { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 }
 
-/* ---------- Card ---------- */
-.x-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--r-card);
-  box-shadow: var(--shadow-card);
-  padding: 24px;
-  color: var(--ink);
-}
-.x-card h3 {
-  font-family: var(--font-display);
+/* Tertiary link: accent-text, optional chevron, 44px hit area */
+.x-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  color: var(--accent-text);
+  font-size: 15px;
   font-weight: 600;
-  font-size: 21px;
-  line-height: 1.25;
-  letter-spacing: -0.01em;
-  text-transform: none;
-  color: var(--ink);
-  margin: 0 0 8px;
+  text-decoration: none;
 }
-.x-card p { color: var(--mid); font-size: 15.5px; line-height: 1.6; margin: 0 0 12px; }
-.x-card p:last-child { margin-bottom: 0; }
+.x-link::after { content: "\203A"; font-size: 18px; line-height: 1; }
+.x-link:hover { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.x-link--plain::after { content: none; }
 
+@media (prefers-reduced-motion: reduce) {
+  .x-btn { transition: none; }
+  .x-btn:active { transform: none; }
+}
+
+/* =====================================================================
+   Fields (spec 6.3): 56px, surface fill, 1px border, 12px radius. Focus = accent 1.5px.
+   ===================================================================== */
+.x-field { display: grid; gap: 8px; }
+.x-field__label { font-size: 17px; font-weight: 600; color: var(--text); }
+.x-field__input {
+  width: 100%;
+  height: 56px;
+  padding: 0 16px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-field);
+  font-family: var(--font);
+  font-size: 17px;
+  transition: border-color var(--ease);
+}
+textarea.x-field__input { height: auto; min-height: 120px; padding: 14px 16px; line-height: 1.5; resize: vertical; }
+select.x-field__input {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 44px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9' fill='none' stroke='%238C97AB' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+.x-field__input::placeholder { color: var(--text-2); opacity: 1; }
+.x-field__input:focus, .x-field__input:focus-visible {
+  border-color: var(--accent);
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+}
+.x-field__help { font-size: 15px; color: var(--text-2); margin: 0; }
+.x-field--error .x-field__input { border-color: var(--danger); }
+.x-field--error .x-field__help { color: var(--danger); }
+
+/* =====================================================================
+   Chips (spec 6.4): 32px capsule inside a 44px hit area.
+   Unselected = 1px --border, --text-2. Selected = 1.5px accent outline, --accent-text, no fill.
+   Select with .is-selected or aria-pressed="true".
+   ===================================================================== */
+.x-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-2);
+  font-family: var(--font);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color var(--ease), border-color var(--ease);
+}
+.x-chip::before { content: ""; position: absolute; inset: -6px -2px; }
+.x-chip:hover { color: var(--text); border-color: var(--text-2); text-decoration: none; }
+.x-chip.is-selected, .x-chip[aria-pressed="true"], .x-chip[aria-current="true"] {
+  border: 1.5px solid var(--accent);
+  padding: 0 13.5px;
+  color: var(--accent-text);
+}
+.x-chip.is-selected:hover, .x-chip[aria-pressed="true"]:hover { color: var(--accent-text); border-color: var(--accent); }
+.x-chip--action, .x-chip--more { color: var(--accent-text); }
+.x-chip-row, .x-chips { display: flex; flex-wrap: wrap; gap: 12px 8px; align-items: center; }
+
+/* =====================================================================
+   Stat block (spec 6.5): 13px label above a 24/600 tabular value.
+   Two to four per row. At most one emphasised value per section.
+   ===================================================================== */
+.x-stat-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 16px; }
+.x-stat-row--2 { grid-template-columns: repeat(2, 1fr); }
+.x-stat-row--3 { grid-template-columns: repeat(3, 1fr); }
+.x-stat-row--4 { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 768px) {
+  .x-stat-row--4 { grid-template-columns: repeat(4, 1fr); }
+}
+.x-stat__label { display: block; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+.x-stat__value { display: block; font-size: 24px; line-height: 1.2; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
+.x-stat__value small { font-size: 13px; font-weight: 400; color: var(--text-2); margin-left: 2px; }
+.x-stat--accent .x-stat__value, .x-stat__value--accent { color: var(--accent-text); }
+.x-stat--achieve .x-stat__value, .x-stat__value--achieve { color: var(--achieve-text); }
+
+/* =====================================================================
+   Flat divided grid: replaces card grids. No fill, no radius, no shadow, 0.5px lines.
+   Stacked rows on mobile, columns divided by hairlines from 768px.
+   ===================================================================== */
+.x-grid { display: grid; grid-template-columns: 1fr; border-top: var(--row-line) solid var(--divider); }
+.x-grid > * { padding: 24px 0; border-bottom: var(--row-line) solid var(--divider); min-width: 0; }
+.x-grid h3 { margin: 8px 0 4px; }
+.x-grid p, .x-grid li { font-size: 15px; color: var(--text-2); }
+.x-grid p { margin-bottom: 8px; }
+.x-grid ul { list-style: none; display: grid; gap: 6px; margin: 8px 0 4px; }
+.x-grid li::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 2px; background: var(--text-3); margin: 0 10px 2px 0; }
+@media (min-width: 768px) {
+  .x-grid { border-top: 0; }
+  .x-grid > * { padding: 24px; border-bottom: 0; border-left: var(--row-line) solid var(--divider); border-top: var(--row-line) solid var(--divider); }
+  .x-grid--2 { grid-template-columns: repeat(2, 1fr); }
+  .x-grid--3 { grid-template-columns: repeat(3, 1fr); }
+  .x-grid--4 { grid-template-columns: repeat(2, 1fr); }
+  /* first row has no top line, first column no left line and flush padding */
+  .x-grid--2 > :nth-child(-n+2), .x-grid--3 > :nth-child(-n+3), .x-grid--4 > :nth-child(-n+2) { border-top: 0; padding-top: 4px; }
+  .x-grid--2 > :nth-child(2n+1), .x-grid--4 > :nth-child(2n+1) { border-left: 0; padding-left: 0; }
+  .x-grid--3 > :nth-child(3n+1) { border-left: 0; padding-left: 0; }
+}
+@media (min-width: 1024px) {
+  .x-grid--4 { grid-template-columns: repeat(4, 1fr); }
+  .x-grid--4 > :nth-child(-n+4) { border-top: 0; padding-top: 4px; }
+  .x-grid--4 > :nth-child(2n+1) { border-left: var(--row-line) solid var(--divider); padding-left: 24px; }
+  .x-grid--4 > :nth-child(4n+1) { border-left: 0; padding-left: 0; }
+}
+.x-icon-tile { width: 40px; height: 40px; border-radius: var(--radius-tile); background: var(--surface-raised); display: grid; place-items: center; }
+.x-icon-tile svg, .x-icon-tile img { width: 22px; height: 22px; }
+.x-icon-tile svg { stroke: var(--text); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* =====================================================================
+   Hero number (spec 6.10): the page's one statXL. 34px / 800 / -0.02em, tabular, --accent-text,
+   with a 15px --text-2 caption. Rises 8px over .6s once. Off under reduced motion.
+   One per page.
+   ===================================================================== */
+.x-hero-num { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.x-hero-num__value {
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-text);
+}
+.x-hero-num__caption { font-size: 15px; color: var(--text-2); }
+@media (prefers-reduced-motion: no-preference) {
+  .x-hero-num { animation: x-rise .6s cubic-bezier(.2, .8, .2, 1) .05s both; }
+}
+@keyframes x-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Progress (spec 6.11): 10px capsule, --surface-raised track, accent fill, grows in once (.8s).
+   Markup: <div class="x-progress" role="progressbar" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100" style="--value:62%"><span></span></div> */
+.x-progress { height: var(--progress); border-radius: var(--radius-pill); background: var(--surface-raised); overflow: hidden; }
+.x-progress > span { display: block; height: 100%; width: var(--value, 0%); border-radius: var(--radius-pill); background: var(--accent); transform-origin: left center; }
+@media (prefers-reduced-motion: no-preference) {
+  .x-progress > span { animation: x-grow .8s ease-out both; }
+}
+@keyframes x-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Achievement badge (spec 6.14): 24px amber capsule, trophy icon, navy text. One per page, achievements only. */
+.x-badge-pb {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 10px 0 8px;
+  border-radius: var(--radius-pill);
+  background: var(--achieve);
+  color: var(--on-achieve);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  flex: none;
+}
+.x-badge-pb svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.x-pb-row { display: flex; align-items: center; gap: 12px; font-size: 15px; color: var(--text-2); }
+
+/* =====================================================================
+   Session-type swatches (spec 2.4). Always pair with a text label.
+   Game = solid accent. Training = 1.5px accent outline. Workout = 1.5px --text outline.
+   Mixed = accent outline with a 2px --text-2 diagonal. Recovery = --surface with a leaf.
+   Planned = dashed (2.5px game, 1px others): add .x-swatch--planned.
+   ===================================================================== */
+.x-swatch {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 1.5px solid transparent;
+  overflow: hidden;
+  vertical-align: middle;
+}
+.x-swatch--game { background: var(--accent); border-color: var(--accent); }
+.x-swatch--training { border-color: var(--accent); }
+.x-swatch--workout { border-color: var(--text); }
+.x-swatch--mixed { border-color: var(--accent); }
+.x-swatch--mixed::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 150%; height: 2px;
+  background: var(--text-2);
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+.x-swatch--recovery { background: var(--surface); border-color: var(--surface); }
+.x-swatch--recovery::after, .x-swatch--leaf::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  background: var(--text-2);
+  -webkit-mask: var(--x-leaf) center / contain no-repeat;
+  mask: var(--x-leaf) center / contain no-repeat;
+}
+.x-swatch--empty { background: var(--surface); border-color: var(--surface); }
+.x-swatch--planned { background: transparent; border-style: dashed; border-width: 1px; }
+.x-swatch--game.x-swatch--planned { border-width: 2.5px; border-color: var(--accent); }
+.x-swatch--training.x-swatch--planned { border-color: var(--accent); }
+.x-swatch--workout.x-swatch--planned, .x-swatch--recovery.x-swatch--planned { border-color: var(--text); }
+.x-swatch--empty.x-swatch--planned { border-style: solid; border-width: 1.5px; border-color: var(--border); }
+:root { --x-leaf: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 19c0-9 5-14 15-14 0 10-5 15-14 15'/%3E%3Cpath d='M5 19l8-8'/%3E%3C/svg%3E"); }
+
+.x-legend { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.x-legend > span { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); }
+.x-legend .x-swatch { width: 16px; height: 16px; border-radius: 4px; }
+.x-legend .x-swatch--recovery::after { inset: 2px; }
+
+/* =====================================================================
+   Device frame for real app screenshots (spec 10). The only place a frame look is allowed.
+   Markup: <div class="x-device"><img src="..." width="800" height="1731" alt="..."></div>
+   ===================================================================== */
+.x-device {
+  width: 100%;
+  max-width: 260px;
+  margin: 0 auto;
+  background: #000;
+  border: 1px solid var(--border);
+  border-radius: 40px;
+  padding: 10px;
+}
+.x-device img { display: block; width: 100%; height: auto; border-radius: 30px; }
+.x-device--sm { max-width: 200px; padding: 8px; border-radius: 32px; }
+.x-device--sm img { border-radius: 24px; }
+.x-device--ipad { max-width: 420px; border-radius: 24px; padding: 10px; }
+.x-device--ipad img { border-radius: 14px; }
+.x-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.x-shots .x-device { padding: 6px; border-radius: 26px; }
+.x-shots .x-device img { border-radius: 20px; }
+@media (min-width: 768px) {
+  .x-shots { gap: 24px; }
+  .x-shots .x-device { padding: 10px; border-radius: 40px; }
+  .x-shots .x-device img { border-radius: 30px; }
+}
+.x-pair { display: flex; gap: 16px; justify-content: center; }
+.x-pair .x-device { flex: 1 1 0; max-width: 220px; margin: 0; }
+
+/* Both-modes showcase (plan decision 2): a full-width split, a dark half and a light half, each with
+   a real screenshot in that mode and a one-line caption. Stacks on mobile. The 2px line above keeps
+   the light half visible on a light page. Follow it with an .x-band. One per page at most.
+   .theme-dark / .theme-light are for use inside .x-modes only. */
+.x-modes { display: grid; grid-template-columns: 1fr; border-top: var(--section-line) solid var(--divider); }
+@media (min-width: 768px) { .x-modes { grid-template-columns: 1fr 1fr; } }
+.x-modes__half { padding: 40px var(--margin) 48px; display: grid; justify-items: center; align-content: start; gap: 16px; text-align: center; }
+.x-modes__half .x-device { max-width: 240px; }
+.x-modes__half h3 { font-size: 17px; margin: 0; }
+.x-modes__half p { font-size: 15px; color: var(--text-2); max-width: 32ch; margin: 0; }
+
+/* =====================================================================
+   FAQ rows: hairline rows, chevron, 44px+ hit area.
+   Markup: <div class="x-faq-list"><details class="x-faq"><summary>Question</summary><div class="x-faq__a"><p>Answer</p></div></details>...</div>
+   ===================================================================== */
+.x-faq-list { border-top: var(--row-line) solid var(--divider); }
+.x-faq { border-bottom: var(--row-line) solid var(--divider); }
+.x-faq > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+  padding: 12px 0;
+  list-style: none;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text);
+}
+.x-faq > summary::-webkit-details-marker { display: none; }
+.x-faq > summary::after {
+  content: "";
+  flex: none;
+  width: 9px; height: 9px;
+  border-right: 2px solid var(--text-2);
+  border-bottom: 2px solid var(--text-2);
+  transform: rotate(45deg);
+  transition: transform var(--ease);
+}
+.x-faq[open] > summary::after { transform: rotate(-135deg); }
+.x-faq__a { padding: 0 0 20px; max-width: 70ch; }
+.x-faq__a p { margin: 0 0 12px; font-size: 15px; color: var(--text-2); }
+.x-faq__a p:last-child { margin-bottom: 0; }
+
+/* Empty state (spec 6.8): the empty fact, a hint, then the next action. Never an apology. */
+.x-empty { display: grid; gap: 4px; justify-items: start; padding: 24px 0; }
+.x-empty__title { font-size: 17px; font-weight: 600; color: var(--text); margin: 0; }
+.x-empty__hint { font-size: 15px; color: var(--text-2); margin: 0 0 12px; }
+
+/* Ticks list (trust lines): text-2, never teal */
+.x-ticks { list-style: none; display: grid; gap: 8px; padding: 0; margin: 8px 0 0; }
+.x-ticks li { display: flex; gap: 10px; font-size: 15px; color: var(--text-2); }
+.x-ticks li::before { content: "\2713"; font-weight: 700; color: var(--text-2); }
+@media (min-width: 768px) { .x-ticks { grid-template-columns: repeat(2, auto); justify-content: start; column-gap: 40px; } }
+
+/* =====================================================================
+   LEGACY (remove in WP7 once pages migrate): old x- classes, restyled flat so nothing breaks.
+   ===================================================================== */
+
+/* Bordered container: pricing tiers may use one 1px --border container each (one level only) */
+.x-card {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-field);
+  padding: 24px;
+  color: var(--text);
+}
+.x-card h3 { font-size: 17px; font-weight: 600; line-height: 1.35; color: var(--text); margin: 0 0 8px; }
+.x-card p { color: var(--text-2); font-size: 15px; line-height: 1.5; margin: 0 0 12px; }
+.x-card p:last-child { margin-bottom: 0; }
 .x-card-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
 @media (min-width: 720px) {
   .x-card-grid--3 { grid-template-columns: repeat(3, 1fr); }
   .x-card-grid--2 { grid-template-columns: repeat(2, 1fr); }
   .x-card-grid--4 { grid-template-columns: repeat(2, 1fr); }
 }
-@media (min-width: 1000px) {
-  .x-card-grid--4 { grid-template-columns: repeat(4, 1fr); }
-}
+@media (min-width: 1000px) { .x-card-grid--4 { grid-template-columns: repeat(4, 1fr); } }
 
-.x-step-num {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--turq-ink);
-  margin-bottom: 10px;
-}
+.x-quote { margin: 0; padding: 4px 0 4px 16px; border-left: 2px solid var(--border); }
+.x-quote p { font-size: 17px; line-height: 1.5; color: var(--text); margin: 0 0 8px; }
+.x-quote footer, .x-quote cite { font-style: normal; font-size: 13px; font-weight: 500; color: var(--text-2); }
 
-/* ---------- Chips ---------- */
-.x-chip {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  padding: 6px 16px;
-  border-radius: var(--r-pill);
-  background: var(--surface);
-  border: 1px solid var(--line-strong);
-  color: var(--ink);
-  font-family: var(--font-text);
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
-}
-a.x-chip:hover { color: var(--ink); border-color: var(--turq-ink); }
-.x-chip--more { color: var(--turq-ink); border-style: dashed; }
-.x-chip-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.x-strip { border-top: var(--row-line) solid var(--divider); border-bottom: var(--row-line) solid var(--divider); padding: 20px 0; }
+.x-strip__inner { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: center; }
+.x-strip__meta { font-size: 13px; font-weight: 600; color: var(--text-2); }
+@media (min-width: 720px) { .x-strip__inner { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } }
 
-/* ---------- Quote ---------- */
-.x-quote {
-  margin: 0;
-  padding: 22px 24px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--turq);
-  border-radius: var(--r-inner);
-}
-.x-quote p {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.45;
-  color: var(--ink);
-  margin: 0 0 10px;
-}
-.x-quote footer, .x-quote cite {
-  font-style: normal;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--mid);
-}
-
-/* ---------- Strip (social proof / trust rows) ---------- */
-.x-strip {
-  background: var(--surface);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 22px 0;
-}
-.x-strip__inner {
-  display: grid;
-  gap: 16px;
-  grid-template-columns: 1fr;
-  align-items: center;
-}
-.x-strip__meta {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--mid);
-}
-@media (min-width: 720px) {
-  .x-strip__inner { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-}
-
-@media (min-width: 720px) {
-  .x-section { padding: 88px 0; }
-  .x-container { padding: 0 32px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .x-btn { transition: none; }
-  .x-btn:active, .x-btn--primary:hover { transform: none; }
-}
-
-/* ---------- Blog end-of-post CTA (_includes/card-cta.html) ---------- */
-.x-card--cta { margin: 40px 0 8px; text-align: left; }
-.x-card--cta .x-btn { margin-top: 6px; }
-.x-card__actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.x-card--cta .x-eyebrow { margin-bottom: 8px; }
-.x-card--cta h3 { text-transform: none; letter-spacing: -0.01em; line-height: 1.25; }
-.x-card--cta p { font-family: var(--font-text); color: var(--mid); line-height: 1.6; }
-.x-card--cta p.x-eyebrow { color: var(--turq-ink); font-size: 11px; line-height: 1.4; }
-.x-card--cta a.x-btn--primary, .x-card--cta a.x-btn--primary:hover { color: #0F2A44; }
-
-/* =====================================================================
-   WP-1 shared components (Nov 2026): .x-tier, .x-pillars, .x-shot
-   Copy-paste markup lives in documentation/components-demo.html.
-   All three work on pages that load tokens.css; in blog posts wrap them in .x-scope.
-   ===================================================================== */
-
-/* ---------- .x-tier: Free / Premium chip ----------
-   Markup: <span class="x-tier x-tier--free">Free</span>
-           <span class="x-tier x-tier--premium">Premium</span>
-   Same shape as the pricing page badges (pill, uppercase, 800 weight).
-   Contrast (AA, 4.5:1): free ink #00675C on #DDF4F1 is about 6:1 in light; #1FEDD8 on the dark tint is 9:1+.
-   Premium: navy #0F2A44 on the turquoise gradient is 7:1+ in both themes. */
-:root, .x-scope {
-  --x-free-bg: #DDF4F1;
-  --x-free-ink: #00675C;
-  --x-free-line: rgba(0, 103, 92, 0.28);
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --x-free-bg: rgba(0, 212, 196, 0.14);
-    --x-free-ink: #1FEDD8;
-    --x-free-line: rgba(31, 237, 216, 0.4);
-  }
-}
-:root[data-theme="dark"] {
-  --x-free-bg: rgba(0, 212, 196, 0.14);
-  --x-free-ink: #1FEDD8;
-  --x-free-line: rgba(31, 237, 216, 0.4);
-}
-
+/* Free / Premium chip: flat. Free = 1px border; Premium = 1.5px text outline (teal is for taps and your data). */
 .x-tier {
   display: inline-flex;
   align-items: center;
   vertical-align: middle;
-  padding: 3px 10px;
-  border-radius: var(--r-pill, 100px);
-  border: 1px solid transparent;
-  font-family: var(--font-text, sans-serif);
-  font-size: 11px;
-  font-weight: 800;
-  line-height: 1.4;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-.x-tier--free {
-  background: var(--x-free-bg);
-  color: var(--x-free-ink);
-  border-color: var(--x-free-line);
-}
-.x-tier--premium {
-  background: var(--grad-turq, linear-gradient(160deg, #1FEDD8, #00D4C4));
-  color: #0F2A44;
-}
-
-/* ---------- .x-pillars: Score / Track / Train ----------
-   Markup: <div class="x-pillars"> 3x <article class="x-pillar"> with
-   .x-pillar__icon > img, h3.x-pillar__title, p.x-pillar__tag, ul.x-pillar__list, a.x-pillar__link.
-   Stacks below 768px. */
-.x-pillars {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px;
-  margin: 0;
-  padding: 0;
-}
-@media (min-width: 768px) {
-  .x-pillars { grid-template-columns: repeat(3, 1fr); gap: 20px; }
-}
-.x-pillar {
-  display: flex;
-  flex-direction: column;
-  background: var(--surface, #fff);
-  border: 1px solid var(--line, #E2E9ED);
-  border-radius: var(--r-card, 22px);
-  box-shadow: var(--shadow-card, none);
-  padding: 24px;
-  color: var(--ink, #0F2A44);
-}
-.x-pillar__icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 56px;
-  height: 56px;
-  margin-bottom: 16px;
-  border-radius: 16px;
-  background: linear-gradient(165deg, #16385A, #081B2E);
-}
-.x-pillar__icon img { display: block; width: 32px; height: 32px; }
-.x-pillar__title {
-  font-family: var(--font-display, Georgia, serif);
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  font-size: 13px;
   font-weight: 600;
-  font-size: 22px;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
-  text-transform: none;
-  color: var(--ink, #0F2A44);
-  margin: 0 0 4px;
+  line-height: 1.4;
+  white-space: nowrap;
+  color: var(--text-2);
 }
-.x-pillar__tag {
-  font-family: var(--font-text, sans-serif);
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--turq-ink, #00897C);
-  margin: 0 0 14px;
-}
-.x-pillar__list {
-  list-style: none;
-  margin: 0 0 18px;
-  padding: 0;
-  flex: 1 1 auto;
-}
-.x-pillar__list li {
-  position: relative;
-  padding-left: 20px;
-  margin: 0 0 8px;
-  font-family: var(--font-text, sans-serif);
-  font-size: 15.5px;
-  line-height: 1.5;
-  color: var(--mid, #51677A);
-}
-.x-pillar__list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.55em;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--turq, #00D4C4);
-}
-.x-pillar__link {
-  align-self: flex-start;
-  font-family: var(--font-text, sans-serif);
-  font-size: 15.5px;
-  font-weight: 700;
-  color: var(--turq-ink, #00897C);
-  text-decoration: none;
-  border-bottom: 1.5px solid transparent;
-}
-.x-pillar__link:hover { border-bottom-color: currentColor; }
-.x-pillar__link:focus-visible { outline: 3px solid var(--turq-ink, #00897C); outline-offset: 3px; border-radius: 4px; }
+.x-tier--premium { border: 1.5px solid var(--text); padding: 1.5px 9.5px; color: var(--text); }
 
-/* ---------- .x-shot: screenshot figure ----------
-   Markup: <figure class="x-shot x-shot--phone"> <div class="x-shot__frame"><img ... width height loading="lazy" alt=""></div>
-           <figcaption class="x-shot__cap">...</figcaption></figure>
-   Variants: default/--phone (portrait, max 280px) and --ipad (portrait tablet, max 420px).
-   Always set width and height attributes to the image's real pixels so the page doesn't jump.
-   Missing screenshot: use .x-shot__slot (no image) plus an <!-- ASSET NEEDED: ... --> comment. */
-.x-shot {
-  margin: 0 auto;
-  width: 100%;
-  max-width: 280px;
-  text-align: center;
+/* Pillars: flat divided grid */
+.x-pillars { display: grid; grid-template-columns: 1fr; margin: 0; padding: 0; border-top: var(--row-line) solid var(--divider); }
+.x-pillar { display: flex; flex-direction: column; padding: 24px 0; border-bottom: var(--row-line) solid var(--divider); color: var(--text); }
+@media (min-width: 768px) {
+  .x-pillars { grid-template-columns: repeat(3, 1fr); border-top: 0; }
+  .x-pillar { border-bottom: 0; padding: 4px 24px 8px; border-left: var(--row-line) solid var(--divider); }
+  .x-pillar:first-child { border-left: 0; padding-left: 0; }
 }
+.x-pillar__icon { display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 12px; border-radius: var(--radius-tile); background: var(--surface-raised); }
+.x-pillar__icon img { display: block; width: 24px; height: 24px; }
+.x-pillar__title { font-size: 17px; font-weight: 600; line-height: 1.35; color: var(--text); margin: 0 0 4px; }
+.x-pillar__tag { font-size: 15px; font-weight: 500; color: var(--text-2); margin: 0 0 12px; }
+.x-pillar__list { list-style: none; margin: 0 0 12px; padding: 0; flex: 1 1 auto; }
+.x-pillar__list li { display: flex; gap: 10px; margin: 0 0 6px; font-size: 15px; line-height: 1.5; color: var(--text-2); }
+.x-pillar__list li::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 0.55em; border-radius: 2px; background: var(--text-3); }
+.x-pillar__link { display: inline-flex; align-items: center; min-height: 44px; align-self: flex-start; font-size: 15px; font-weight: 600; color: var(--accent-text); }
+
+/* Screenshot figure: same frame as .x-device. Always set width and height on the img. */
+.x-shot { margin: 0 auto; width: 100%; max-width: 280px; text-align: center; }
 .x-shot--ipad { max-width: 420px; }
-.x-shot__frame {
-  background: #081B2E;
-  border: 1px solid var(--line-strong, #D2DCE2);
-  border-radius: 34px;
-  padding: 8px;
-  box-shadow: var(--shadow-raised, 0 16px 36px -18px rgba(8, 27, 46, 0.45));
-  overflow: hidden;
-}
-.x-shot--ipad .x-shot__frame { border-radius: 24px; padding: 10px; }
-.x-shot__frame img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 26px;
-}
+.x-shot__frame { background: #000; border: 1px solid var(--border); border-radius: 40px; padding: 10px; overflow: hidden; }
+.x-shot--ipad .x-shot__frame { border-radius: 24px; }
+.x-shot__frame img { display: block; width: 100%; height: auto; border-radius: 30px; }
 .x-shot--ipad .x-shot__frame img { border-radius: 14px; }
-.x-shot__cap {
-  margin-top: 12px;
-  font-family: var(--font-text, sans-serif);
-  font-size: 14px;
-  line-height: 1.5;
-  color: var(--mid, #51677A);
-}
-/* TEMPORARY: hide empty screenshot slots (and their orphaned captions) on the live site.
-   The owner doesn't want dashed empty frames. Remove this rule once the ASSET NEEDED images land
-   and replace each slot with a real .x-shot__frame image. */
+.x-shot__cap { margin-top: 12px; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+/* TEMPORARY: hide empty screenshot slots (and their orphaned captions) until the real images land (WP6). */
 .x-shot__slot { display: none !important; }
 .x-shot:has(> .x-shot__slot) { display: none; }
-/* Collapse layouts whose only media is a hidden slot, so no empty column or gap is left. */
 .tr-media:has(.x-shot__slot):not(:has(.x-shot__frame)) { display: none; }
 .tr-split:has(.x-shot__slot):not(:has(.x-shot__frame)) { grid-template-columns: 1fr; }
 .walk-step__shot:has(.x-shot__slot):not(:has(.x-shot__frame)) { display: none; }
 .walk-step:has(.x-shot__slot):not(:has(.x-shot__frame)) { grid-template-columns: minmax(0, 1fr); }
 .feature-detail-image:has(.x-shot__slot):not(:has(.x-shot__frame)) { display: none; }
 .feature-detail:has(.x-shot__slot):not(:has(.x-shot__frame)) { grid-template-columns: 1fr; }
-.x-shot__slot {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  aspect-ratio: 1170 / 2532;
-  padding: 16px;
-  border: 2px dashed var(--line-strong, #D2DCE2);
-  border-radius: 34px;
-  font-family: var(--font-text, sans-serif);
-  font-size: 14px;
-  color: var(--mid, #51677A);
-}
 
-/* ---- Shared page blocks: section head, FAQ and closer (lifted from index.html and train.css in WP-9) ---- */
-.x-section-head { margin-bottom: 26px; max-width: 680px; }
-.x-section-head--center { margin-left: auto; margin-right: auto; text-align: center; }
-.x-section-head .x-lede { margin-bottom: 0; }
+/* Blog end-of-post CTA (_includes/card-cta.html) */
+.x-card--cta { margin: 40px 0 8px; text-align: left; }
+.x-card--cta .x-btn { margin-top: 6px; }
+.x-card__actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.x-card--cta .x-eyebrow { margin-bottom: 8px; }
+.x-card--cta a.x-btn--primary, .x-card--cta a.x-btn--primary:hover { color: var(--on-accent); }
 
-/* FAQ */
-.x-faq { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-inner); margin-bottom: 10px; }
-.x-faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-size: 16px; color: var(--ink); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
-.x-faq summary::-webkit-details-marker { display: none; }
-.x-faq summary::after { content: '+'; color: var(--turq-ink); font-size: 22px; line-height: 1; font-weight: 600; }
-.x-faq[open] summary::after { content: '\2212'; }
-.x-faq summary:focus-visible { outline: 3px solid var(--turq-ink); outline-offset: 2px; border-radius: var(--r-inner); }
-.x-faq__a { padding: 0 20px 18px; }
-.x-faq__a p { margin: 0; }
-
-/* Closer */
-.closer { background: var(--grad-board); border-radius: var(--r-card); padding: 44px 22px; text-align: center; color: #F8F9FA; box-shadow: var(--shadow-raised); }
-.closer .x-display { color: #F8F9FA; margin-left: auto; margin-right: auto; max-width: 760px; }
+/* Closer (old home page): flat */
+.closer { padding: 40px 0; text-align: center; color: var(--text); }
+.closer .x-display { color: var(--text); margin-left: auto; margin-right: auto; max-width: 760px; }
 .closer__badge { display: inline-block; margin: 8px 0 22px; }
 .closer__badge img { height: 56px; width: auto; display: block; }
-.closer__trust { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; list-style: none; padding: 0; margin: 0; }
-.closer__trust li::before { content: '\2713\00a0'; color: var(--turq-bright); }
+.closer__trust { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; list-style: none; padding: 0; margin: 0; color: var(--text-2); font-size: 15px; }
+.closer__trust li::before { content: '\2713\00a0'; color: var(--text-2); }
 
+/* =====================================================================
+   Promoted from page CSS (WP7): list, prose, table, detail, closer.
+   ===================================================================== */
+
+/* Square-marker list. Inline children (strong, tier chips, links) are fine. */
+.x-list { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; max-width: 68ch; }
+.x-list li { display: block; position: relative; min-width: 0; padding-left: 20px; font-size: 17px; line-height: 1.5; color: var(--text-2); overflow-wrap: anywhere; }
+.x-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 2px; background: var(--text-3); }
+.x-list strong { color: var(--text); font-weight: 600; }
+.x-list li > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Running copy with a 68ch measure */
+.x-prose, .x-prose > * { max-width: 68ch; }
+.x-prose p { font-size: 17px; line-height: 1.6; color: var(--text); margin: 0 0 16px; }
+.x-prose > .x-section-head { margin-bottom: 20px; }
+.x-prose__key { font-weight: 600; }
+
+/* Hairline table. Add .x-table--stack (with data-label on each td) to stack rows on small screens;
+   .x-table--wide stacks below 960px instead of 720px. Tables without it scroll inside .x-table-wrap. */
+.x-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; margin: 0 0 24px; }
+.x-table-wrap:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.x-table { width: 100%; border-collapse: collapse; font-size: 15px; background: none; }
+.x-table:not(.x-table--stack) { min-width: 520px; }
+.x-table th, .x-table td { padding: 14px 20px 14px 0; text-align: left; vertical-align: top; line-height: 1.5; border: 0; border-bottom: var(--row-line) solid var(--divider); background: none; color: var(--text-2); font-weight: 400; }
+.x-table thead th { font-size: 13px; font-weight: 600; color: var(--text); vertical-align: bottom; border-bottom: 1px solid var(--border); }
+.x-table tbody th[scope="row"], .x-table td:first-child { color: var(--text); font-weight: 500; }
+.x-table td strong { color: var(--text); font-weight: 500; }
+.x-table--pricing tbody th[scope="row"] { width: 44%; }
+.x-table--wide { font-size: 14px; }
+.x-table--wide th:first-child { width: 14%; }
+@media (max-width: 719px) {
+  .x-table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .x-table--stack, .x-table--stack tbody, .x-table--stack tr, .x-table--stack th, .x-table--stack td { display: block; width: auto; }
+  .x-table--stack tr { padding: 16px 0; border-bottom: var(--row-line) solid var(--divider); }
+  .x-table--stack th, .x-table--stack td { padding: 4px 0; border: 0; }
+  .x-table--pricing tbody th[scope="row"] { width: auto; }
+  .x-table--stack td[data-label]::before { content: attr(data-label); display: block; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+}
+@media (max-width: 959px) {
+  .x-table--wide.x-table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .x-table--wide.x-table--stack, .x-table--wide.x-table--stack tbody, .x-table--wide.x-table--stack tr, .x-table--wide.x-table--stack th, .x-table--wide.x-table--stack td { display: block; width: auto; }
+  .x-table--wide.x-table--stack tr { padding: 16px 0; border-bottom: var(--row-line) solid var(--divider); }
+  .x-table--wide.x-table--stack th, .x-table--wide.x-table--stack td { padding: 4px 0; border: 0; }
+  .x-table--wide.x-table--stack th:first-child { width: auto; }
+  .x-table--wide.x-table--stack td[data-label]::before { content: attr(data-label); display: block; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+}
+
+/* Feature detail: copy beside media, flat. Children: .x-detail__copy, .x-detail__media. */
+.x-detail { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 56px; align-items: start; }
+.x-detail:first-of-type, .x-section-head + .x-detail { margin-top: 0; }
+.x-detail + .x-detail { padding-top: 56px; border-top: var(--row-line) solid var(--divider); }
+.x-detail__copy { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.x-detail__copy > * { margin: 0; }
+.x-detail__copy h2 { margin-top: 4px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 700; letter-spacing: -0.015em; }
+.x-detail__copy h3 { margin-top: 4px; font-size: 20px; line-height: 1.3; font-weight: 600; }
+.x-detail__copy p { color: var(--text-2); }
+.x-detail__copy .x-tier { justify-self: start; }
+.x-detail__media { display: grid; gap: 12px; justify-items: center; min-width: 0; }
+.x-detail__media .x-device { max-width: 260px; }
+.x-detail:not(:has(.x-detail__media)) .x-detail__copy { max-width: 68ch; }
+@media (min-width: 900px) {
+  .x-detail { gap: 64px; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+  .x-detail:not(:has(.x-detail__media)) { grid-template-columns: minmax(0, 1fr); }
+  .x-detail--reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+  .x-detail--reverse .x-detail__copy { order: 2; }
+}
+
+/* Closing call to action: left-aligned stack ending a page */
+.x-closer { display: grid; gap: 16px; justify-items: start; }
+.x-closer > * { margin: 0; }
+.x-closer .x-display { max-width: 22ch; }
+.x-closer .x-ticks { margin-top: 8px; }
+.x-closer .x-btn-row { margin-top: 4px; }

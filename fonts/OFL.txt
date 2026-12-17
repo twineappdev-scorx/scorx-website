@@ -1,4 +1,7 @@
-Fonts in this folder: Archivo (800, 900 italic) and Oswald (600), from Google Fonts.
+Fonts in this folder: Inter (variable, 400 to 800; the site typeface), plus Archivo (800, 900 italic) and Oswald (600), which are used only by the card maker to draw Player Card images. All from Google Fonts, all under the SIL Open Font License 1.1 below.
+
+--- Inter ---
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 
 --- Archivo ---
 Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)

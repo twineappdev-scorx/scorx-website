@@ -1,0 +1,80 @@
+/* =====================================================================
+   Conversion and comparison pages (WP3): pricing, download, how-it-works,
+   compare, scorx-vs-*, free-junior-afl-stats-app, afl-rotations-app, about.
+   Loads after components.css. Local components use the x-local- prefix.
+   Spec v1.1: flat, no shadows or gradients, teal only on taps and data.
+   ===================================================================== */
+
+/* ---- Hero / closer copy block ---- */
+.x-local-hero { display: grid; gap: 16px; justify-items: start; max-width: 760px; }
+.x-local-hero > * { margin: 0; }
+.x-local-hero .x-display { margin: 0; }
+.x-local-hero .x-btn-row { margin-top: 8px; }
+.x-closer .x-local-hero { max-width: 640px; }
+.x-container--narrow > h2 { margin: 0 0 16px; }
+
+/* ---- Misc ---- */
+.x-local-cell { min-width: 0; }
+.x-section .x-faq-list { max-width: 820px; }
+.x-section-head h3 { margin: 0; }
+.x-local-train { margin-top: 48px; }
+.x-local-h3 { font-size: 17px; line-height: 1.35; font-weight: 600; letter-spacing: 0; margin: 8px 0 4px; color: var(--text); }
+.x-local-h4 { font-size: 15px; line-height: 1.4; font-weight: 600; margin: 16px 0 4px; color: var(--text); }
+.x-grid p > a:only-child, .x-grid p > a:first-child:last-child { display: inline-flex; align-items: center; min-height: 44px; }
+.x-local-after { margin-top: 24px; max-width: 70ch; }
+.x-local-ready { margin: 16px 0 0; font-size: 17px; font-weight: 600; color: var(--text); }
+
+/* ---- Pricing tiers: one 1px border container each, one level only ---- */
+.x-local-tiers { display: grid; gap: 24px; }
+@media (min-width: 768px) { .x-local-tiers { grid-template-columns: repeat(2, 1fr); align-items: stretch; } }
+.x-local-tier { display: flex; flex-direction: column; gap: 12px; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius-field); min-width: 0; }
+.x-local-tier > * { margin: 0; }
+.x-local-tier h3 { font-size: 24px; line-height: 1.2; font-weight: 600; }
+.x-local-tier .x-ticks { margin: 8px 0 16px; flex: 1 1 auto; }
+.x-local-tier .x-btn { align-self: stretch; }
+.x-local-tier .x-eyebrow { margin: 0; }
+.x-ticks li.x-local-lead::before { content: none; }
+.x-local-price { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.x-local-price__value { font-size: 34px; line-height: 1; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--text); }
+.x-local-price--accent .x-local-price__value { color: var(--accent-text); }
+.x-local-price__period { font-size: 15px; color: var(--text-2); }
+.x-local-all { margin-top: 48px; padding-top: 32px; border-top: var(--row-line) solid var(--divider); display: grid; gap: 12px; }
+.x-local-all > * { margin: 0; }
+@media (min-width: 768px) { .x-local-all .x-ticks { grid-template-columns: repeat(2, 1fr); column-gap: 40px; } }
+
+/* Comparison table row groups and marks (used with .x-table) */
+.x-local-group th { padding-top: 32px; font-size: 13px; font-weight: 600; color: var(--text-2); }
+.x-local-mark { color: var(--text); font-weight: 500; white-space: nowrap; }
+.x-local-mark--no { color: var(--text-2); font-weight: 400; }
+@media (max-width: 719px) {
+  .x-local-group { padding: 24px 0 0; border-bottom: 0; }
+  .x-local-group th { padding: 0; }
+}
+
+/* ---- How it works ---- */
+.x-local-step { display: grid; gap: 32px; align-items: center; padding: 48px 0; border-bottom: var(--row-line) solid var(--divider); }
+.x-local-step:first-child { padding-top: 0; }
+.x-local-step:last-child { border-bottom: 0; padding-bottom: 0; }
+.x-local-step .x-stack { gap: 12px; align-content: start; }
+.x-local-step .x-stack > * { margin: 0; }
+@media (min-width: 900px) {
+  .x-local-step { grid-template-columns: 1fr 1fr; gap: 64px; }
+  .x-local-step:nth-child(even) .x-device { order: -1; }
+}
+.x-local-video { position: relative; aspect-ratio: 16 / 9; margin: 16px 0 8px; }
+.x-local-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: var(--radius-tile); }
+
+/* ---- Download ---- */
+.x-local-dl { align-items: start; }
+@media (min-width: 900px) { .x-local-dl { grid-template-columns: 1.25fr 1fr; } }
+.x-local-badge { display: inline-flex; align-items: center; min-height: 56px; margin-top: 8px; }
+.x-local-badge img { display: block; height: 56px; width: auto; }
+.x-local-qr { display: grid; gap: 12px; justify-items: start; }
+.x-local-qr > * { margin: 0; }
+.x-local-qr img { width: 160px; height: 160px; border-radius: var(--radius-tile); }
+.x-local-shots { grid-template-columns: repeat(2, 1fr); margin-top: 48px; }
+@media (min-width: 768px) { .x-local-shots { grid-template-columns: repeat(4, 1fr); gap: 24px; } }
+
+@media (prefers-reduced-motion: reduce) { .x-local-hero * { animation: none !important; } }
+
+.x-local-tier .x-ticks { grid-template-columns: 1fr; }

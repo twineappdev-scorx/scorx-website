@@ -1,21 +1,22 @@
 {%- comment -%}
-  Site header. Optional param: active = athletes | coaches | train | sports | pricing | blog | card
+  Site header (design spec v1.1). Optional param: active = athletes | coaches | train | sports | pricing | blog | card
   Usage: {% include site-header.html active="pricing" %}
   The Blog link is also marked active automatically on any /blog/ URL.
+  Hard-coded pages copy the final markup from documentation/design/header-footer-snippet.html.
 {%- endcomment -%}
-    <header>
-        <nav>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main">
             <a href="/" class="logo"><img src="/images/Card.png" width="900" height="300" alt="ScorX" class="logo-img"></a>
-            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-            <ul class="nav-links">
-                <li><a href="/athletes.html"{% if include.active == 'athletes' %} class="active"{% endif %}>Athletes</a></li>
-                <li><a href="/coaches.html"{% if include.active == 'coaches' %} class="active"{% endif %}>Coaches</a></li>
-                <li><a href="/train.html"{% if include.active == 'train' %} class="active"{% endif %}>Train</a></li>
-                <li><a href="/sports.html"{% if include.active == 'sports' %} class="active"{% endif %}>Sports</a></li>
-                <li><a href="/pricing.html"{% if include.active == 'pricing' %} class="active"{% endif %}>Pricing</a></li>
-                <li><a href="/blog/"{% if include.active == 'blog' or page.url contains '/blog/' %} class="active"{% endif %}>Blog</a></li>
-                <li><a href="/card/"{% if include.active == 'card' %} class="active"{% endif %}>Make a card</a></li>
-                <li><a href="/download.html" class="nav-cta">Download Free</a></li>
+            <ul class="nav-links" id="site-nav-links">
+                <li><a href="/athletes.html"{% if include.active == 'athletes' %} class="active" aria-current="page"{% endif %}>Athletes</a></li>
+                <li><a href="/coaches.html"{% if include.active == 'coaches' %} class="active" aria-current="page"{% endif %}>Coaches</a></li>
+                <li><a href="/train.html"{% if include.active == 'train' %} class="active" aria-current="page"{% endif %}>Train</a></li>
+                <li><a href="/sports.html"{% if include.active == 'sports' %} class="active" aria-current="page"{% endif %}>Sports</a></li>
+                <li><a href="/pricing.html"{% if include.active == 'pricing' %} class="active" aria-current="page"{% endif %}>Pricing</a></li>
+                <li><a href="/blog/"{% if include.active == 'blog' or page.url contains '/blog/' %} class="active" aria-current="page"{% endif %}>Blog</a></li>
+                <li><a href="/card/"{% if include.active == 'card' %} class="active" aria-current="page"{% endif %}>Make a card</a></li>
             </ul>
+            <a href="/download.html" class="nav-cta">Download free</a>
+            <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav-links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
         </nav>
     </header>

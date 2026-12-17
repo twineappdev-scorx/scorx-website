@@ -10,7 +10,6 @@ permalink: /about.html
 
     <meta name="description" content="ScorX is a youth sports performance tracking app built in Brisbane so young athletes can score games, track their stats and train on what matters next.">
     <meta name="author" content="ScorX">
-    <meta name="theme-color" content="#0F2A44">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -26,7 +25,12 @@ permalink: /about.html
     <meta name="twitter:image" content="https://www.scorx.com.au/images/phone_screen_game_card.jpg">
 
     <title>About ScorX | Built in Brisbane for Australian Sport</title>
+    <link rel="stylesheet" href="./css/tokens.css">
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/pages/conversion.css">
+    <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon32.png">
@@ -65,95 +69,100 @@ permalink: /about.html
 
     <main>
 
-        <section class="hero hero-compact">
-            <div class="orb orb-1"></div>
-            <div class="orb orb-2"></div>
-            <div class="orb orb-3"></div>
-            <div class="hero-content">
-                <h1>Built in Brisbane.<br>Built for the Sideline.</h1>
-                <p class="tagline">ScorX started on a Saturday morning at a junior AFL ground in Kenmore, Queensland — and it hasn't left the sideline since.</p>
+        <section class="x-section">
+        <div class="x-container">
+            <div class="x-local-hero">
+                <h1 class="x-display">Built in Brisbane.<br>Built for the Sideline.</h1>
+                <p class="x-lede">ScorX started on a Saturday morning at a junior AFL ground in Kenmore, Queensland — and it hasn't left the sideline since.</p>
             </div>
-        </section>
+        </div>
+    </section>
 
         <!-- ORIGIN STORY -->
-        <section>
-            <div class="section-inner" style="max-width: 800px;">
+        <section class="x-section">
+        <div class="x-container x-container--narrow">
                 <h2>Why ScorX Exists</h2>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--scorx-charcoal); margin-bottom: 1.5rem;">
+                <p class="x-text">
                     ScorX was built by a solo developer based in Brisbane, Queensland, Australia. The idea came from watching junior AFL matches and noticing a consistent gap: parents were deeply invested in their child's athletic development, coaches were giving their time for free, but nobody had a simple way to capture what was actually happening on the field — let alone turn it into something useful for training the following week.
                 </p>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--scorx-charcoal); margin-bottom: 1.5rem;">
+                <p class="x-text">
                     The apps that existed were either too complex for a grassroots coach running three teams on a weekend, too expensive for a family tracking one player, or built for elite programs that had dedicated analytics staff. Nobody was building for the Kenmore Bears. Nobody was building for the Saturday morning netball comp in Cairns or the after-school basketball clinic in Brisbane's west.
                 </p>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--scorx-charcoal);">
+                <p class="x-text">
                     ScorX is that app. It's built around the athlete: simple enough to set up in under two minutes and use every week without friction, with a parent or coach able to tap in the scoring from the sideline while you play — and still producing insights that a serious athlete, coach or family can act on.
                 </p>
             </div>
         </section>
 
         <!-- MISSION -->
-        <section class="section-dark">
-            <div class="section-inner" style="max-width: 800px;">
-                <h2 style="color: var(--scorx-off-white);">The Mission</h2>
-                <p style="font-size: 1.2rem; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 1.5rem;">
+        <section class="x-section">
+        <div class="x-container x-container--narrow">
+                <h2>The Mission</h2>
+                <p class="x-text">
                     Every young athlete deserves their own development story — a record of where you started, how far you've come, and what to work on next. That story shouldn't require a sports science degree to produce or a club budget to afford.
                 </p>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: rgba(255,255,255,0.75);">
+                <p class="x-text">
                     ScorX makes professional-grade athlete development intelligence accessible to young Australian athletes — and to the families and grassroots coaches who show up every Saturday, drive to training twice a week, and back you all the way.
                 </p>
             </div>
         </section>
 
         <!-- WHAT SCORX IS -->
-        <section>
-            <div class="section-inner" style="max-width: 800px;">
-                <h2>What ScorX Is</h2>
+        <section class="x-section">
+        <div class="x-container">
+                <div class="x-section-head"><h2>What ScorX Is</h2></div>
 
-                <div style="display: grid; gap: 1.5rem; margin-top: 2rem;">
-                    <div style="padding: 1.5rem; background: var(--scorx-off-white); border-radius: 12px; border-left: 4px solid var(--scorx-turquoise);">
-                        <h3 style="color: var(--scorx-deep-navy); margin-bottom: 0.5rem;">A youth sports performance tracking app for iOS</h3>
-                        <p style="color: var(--scorx-charcoal); line-height: 1.7;">Available on iPhone and iPad running iOS 18.0 or later. Built natively for Apple platforms with full offline functionality — works anywhere, including remote grounds with no mobile signal.</p>
+                <div class="x-grid x-grid--2">
+                    <div>
+                        <h3>A youth sports performance tracking app for iOS</h3>
+                        <p>Available on iPhone and iPad running iOS 18.0 or later. Built natively for Apple platforms with full offline functionality — works anywhere, including remote grounds with no mobile signal.</p>
                     </div>
 
-                    <div style="padding: 1.5rem; background: var(--scorx-off-white); border-radius: 12px; border-left: 4px solid var(--scorx-turquoise);">
-                        <h3 style="color: var(--scorx-deep-navy); margin-bottom: 0.5rem;">Supporting 16 sports across Queensland and Australia</h3>
-                        <p style="color: var(--scorx-charcoal); line-height: 1.7;">AFL, Basketball, Netball, Rugby Union, Rugby League, Touch Rugby, Soccer, Field Hockey, Volleyball, Water Polo, Tennis, Badminton, Squash, Racquetball, Pickleball, and Table Tennis — each with sport-specific statistics and custom scoring rules.</p>
+                    <div>
+                        <h3>Supporting 16 sports across Queensland and Australia</h3>
+                        <p>AFL, Basketball, Netball, Rugby Union, Rugby League, Touch Rugby, Soccer, Field Hockey, Volleyball, Water Polo, Tennis, Badminton, Squash, Racquetball, Pickleball, and Table Tennis — each with sport-specific statistics and custom scoring rules.</p>
                     </div>
 
-                    <div style="padding: 1.5rem; background: var(--scorx-off-white); border-radius: 12px; border-left: 4px solid var(--scorx-turquoise);">
-                        <h3 style="color: var(--scorx-deep-navy); margin-bottom: 0.5rem;">Free to score and track. Premium for athlete development.</h3>
-                        <p style="color: var(--scorx-charcoal); line-height: 1.7;">ScorX Free covers scoring, tracking and training tools at no cost, with limits of 5 teams, 25 players in total and 20 saved games. ScorX Premium (A$4.99/month or A$49.99/year) removes the limits and adds AI training recommendations, AI Season Narratives, the full Player Card library, export and iCloud sync.</p>
+                    <div>
+                        <h3>Free to score and track. Premium for athlete development.</h3>
+                        <p>ScorX Free covers scoring, tracking and training tools at no cost, with limits of 5 teams, 25 players in total and 20 saved games. ScorX Premium (A$4.99/month or A$49.99/year) removes the limits and adds AI training recommendations, AI Season Narratives, the full Player Card library, export and iCloud sync.</p>
                     </div>
 
-                    <div style="padding: 1.5rem; background: var(--scorx-off-white); border-radius: 12px; border-left: 4px solid var(--scorx-turquoise);">
-                        <h3 style="color: var(--scorx-deep-navy); margin-bottom: 0.5rem;">Privacy-first, by design</h3>
-                        <p style="color: var(--scorx-charcoal); line-height: 1.7;">No ads. We never sell your data. Data collection is opt-in and only used to improve the app. Built with privacy in mind. <a href="./privacy.html">Read our privacy policy</a>. Your data lives on your device and syncs through your own iCloud account with Premium.</p>
+                    <div>
+                        <h3>Privacy-first, by design</h3>
+                        <p>No ads. We never sell your data. Data collection is opt-in and only used to improve the app. Built with privacy in mind. <a href="./privacy.html">Read our privacy policy</a>. Your data lives on your device and syncs through your own iCloud account with Premium.</p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- CONTACT -->
-        <section class="section-dark">
-            <div class="section-inner" style="max-width: 700px; text-align: center;">
-                <h2 style="color: var(--scorx-off-white);">Get in Touch</h2>
-                <p style="color: rgba(255,255,255,0.8); font-size: 1.1rem; margin-bottom: 2rem;">
+        <section class="x-section x-section--end">
+        <div class="x-container x-container--narrow">
+                <h2>Get in Touch</h2>
+                <p class="x-text">
                     Questions, feedback, partnership enquiries, or just want to share how ScorX is helping your team — we'd love to hear from you.
                 </p>
-                <a href="mailto:scorxapp@gmail.com" class="btn btn-primary"><span>scorxapp@gmail.com</span></a>
-                <p style="color: rgba(255,255,255,0.5); font-size: 0.9rem; margin-top: 1.5rem;">Based in Brisbane, Queensland, Australia &bull; App Store ID: 6753859833</p>
+                <div class="x-btn-row"><a href="mailto:scorxapp@gmail.com" class="x-btn x-btn--secondary">scorxapp@gmail.com</a></div>
+                <p class="x-sub">Based in Brisbane, Queensland, Australia &bull; App Store ID: 6753859833</p>
             </div>
         </section>
 
         <!-- CTA -->
-        <section class="final-cta">
-            <h2>Ready to Track Your First Game?</h2>
-            <p>Download free — no credit card and no setup fee.</p>
-            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="./download.html" class="btn btn-primary"><span>Download on the App Store</span></a>
-                <a href="./pricing.html" class="btn btn-outline"><span>See Pricing</span></a>
+        <div class="x-band"></div>
+
+    <section class="x-section x-section--end x-closer">
+        <div class="x-container">
+            <div class="x-local-hero">
+            <h2 class="x-display x-display--md">Ready to Track Your First Game?</h2>
+            <p class="x-lede">Download free — no credit card and no setup fee.</p>
+            <div class="x-btn-row">
+                <a href="./download.html" class="x-btn x-btn--primary">Download on the App Store</a>
+                <a href="./pricing.html" class="x-btn x-btn--secondary">See pricing</a>
             </div>
-        </section>
+        </div>
+        </div>
+    </section>
 
     </main>
 
