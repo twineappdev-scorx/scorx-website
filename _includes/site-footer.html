@@ -1,14 +1,12 @@
 {%- comment -%} Site footer + mobile menu toggle script. Contact email lives in _config.yml (contact_email). {%- endcomment -%}
-    <footer>
+    <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-brand">
-                <div class="logo brand-wordmark" aria-label="ScorX">SCOR<img class="brand-wordmark__x" src="/images/brand/scorx-mark-on-dark.png" width="123" height="122" alt=""></div>
+                <div class="logo brand-wordmark" aria-label="ScorX">SCOR<picture><source media="(prefers-color-scheme: light)" srcset="/images/brand/scorx-mark-on-light.png"><img class="brand-wordmark__x" src="/images/brand/scorx-mark-on-dark.png" width="123" height="122" alt=""></picture></div>
                 <p>Player Development Analytics</p>
-                <p style="margin-top: 1rem;">
-                    <a href="https://apps.apple.com/au/app/scorx/id6753859833?ct=footer&amp;mt=8" target="_blank" rel="noopener">
-                        <img src="/images/app-store-badge.svg" width="120" height="40" alt="Download on the App Store" style="height: 40px;" loading="lazy" />
-                    </a>
-                </p>
+                <a class="footer-badge" href="https://apps.apple.com/au/app/scorx/id6753859833?ct=footer&amp;mt=8" target="_blank" rel="noopener">
+                    <img src="/images/app-store-badge.svg" width="120" height="40" alt="Download on the App Store" loading="lazy" />
+                </a>
             </div>
             <div class="footer-section">
                 <h4>Product</h4>
@@ -45,7 +43,7 @@
                     <li><a href="/terms.html">Terms of Service</a></li>
                     <!-- ADS-OFF: <li><a href="/privacy.html" data-cookie-settings>Cookie settings</a></li> -->
                 </ul>
-                <p style="margin-top: 1rem;">Email: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+                <p class="footer-contact">Email: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
             </div>
         </div>
         <div class="footer-bottom">
@@ -58,9 +56,16 @@
             var toggle = document.querySelector('.menu-toggle');
             var links = document.querySelector('.nav-links');
             if (!toggle || !links) return;
-            toggle.addEventListener('click', function () { links.classList.toggle('active'); });
+            function setOpen(open) {
+                links.classList.toggle('active', open);
+                toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+            }
+            toggle.addEventListener('click', function () { setOpen(!links.classList.contains('active')); });
             links.querySelectorAll('a').forEach(function (a) {
-                a.addEventListener('click', function () { links.classList.remove('active'); });
+                a.addEventListener('click', function () { setOpen(false); });
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && links.classList.contains('active')) { setOpen(false); toggle.focus(); }
             });
         })();
     </script>
