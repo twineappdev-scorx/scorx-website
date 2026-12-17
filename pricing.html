@@ -15,17 +15,9 @@ permalink: /pricing.html
     <link rel="stylesheet" href="./css/tokens.css">
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/components.css">
-    <style>
-        .pt-wrap { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 16px; box-shadow: var(--shadow-sm); overflow-x: auto; }
-        .pt-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; color: var(--scorx-charcoal); }
-        .pt-table th, .pt-table td { padding: 0.75rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(0,0,0,0.08); line-height: 1.5; }
-        .pt-table thead th { background: var(--scorx-deep-navy); color: #fff; font-size: 1rem; white-space: nowrap; }
-        .pt-table tbody th[scope="row"] { font-weight: 500; width: 44%; }
-        .pt-table .pt-group th { background: #EDF4F4; color: var(--scorx-deep-navy); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
-        .pt-yes { color: #00675C; font-weight: 700; }
-        .pt-no { color: #6B7C8A; }
-        @media (max-width: 600px) { .pt-table { font-size: 0.875rem; } .pt-table th, .pt-table td { padding: 0.6rem 0.6rem; } }
-    </style>
+    <link rel="stylesheet" href="./css/pages/conversion.css">
+    <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon32.png">
@@ -101,34 +93,34 @@ permalink: /pricing.html
 <body>
 {% include site-header.html active="pricing" %}
 
-    <section class="hero hero-compact">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
-        <div class="hero-content">
-            <h1>ScorX Pricing: Free for Every Athlete</h1>
-            <p class="tagline">Score every game, track your stats and train for what's next, free. Free covers 5 teams, 25 players in total and 20 saved games. Premium removes the limits and adds AI training. Try full Premium for 30 days, no card required.</p>
+<main>
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-local-hero">
+                <h1 class="x-display">ScorX Pricing: Free for Every Athlete</h1>
+                <p class="x-lede">Score every game, track your stats and train for what's next, free. Free covers 5 teams, 25 players in total and 20 saved games. Premium removes the limits and adds AI training. Try full Premium for 30 days, no card required.</p>
+            </div>
         </div>
     </section>
 
-    <!-- PRICING CARDS -->
-    <section>
-        <div class="section-inner">
-            <div class="section-title">
+    <!-- PRICING TIERS -->
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Choose Your Plan</h2>
-                <p class="section-subtitle">Start free today. Upgrade when you need more room or want AI training.</p>
+                <p class="x-lede">Start free today. Upgrade when you need more room or want AI training.</p>
             </div>
 
-            <div class="pricing-grid" style="max-width: 900px; margin: 0 auto;">
+            <div class="x-local-tiers">
 
                 <!-- ScorX Free -->
-                <div class="pricing-card x-scope" style="background: #fff;">
-                    <span class="pricing-badge-alt" style="background: var(--scorx-success-green);">Always Free</span>
+                <div class="x-local-tier">
+                    <p class="x-eyebrow">Always Free</p>
                     <h3>ScorX <span class="x-tier x-tier--free">Free</span></h3>
-                    <p>Score every game. Track your stats. Train.</p>
-                    <div class="price"><span class="price-currency">$</span>0<span class="price-period">/forever</span></div>
-                    <p class="text-muted" style="font-size: 0.9rem; text-align: center; margin-bottom: 1rem;">No credit card. 5 teams, 25 players in total, 20 saved games.</p>
-                    <ul class="pricing-features">
+                    <p class="x-sub">Score every game. Track your stats. Train.</p>
+                    <p class="x-local-price"><span class="x-local-price__value">$0</span><span class="x-local-price__period">/forever</span></p>
+                    <p class="x-sub">No credit card. 5 teams, 25 players in total, 20 saved games.</p>
+                    <ul class="x-ticks">
                         <li>Live scoring in 16 sports</li>
                         <li>Game history and 14 athleticism metrics</li>
                         <li>Age and sex benchmarking</li>
@@ -137,19 +129,19 @@ permalink: /pricing.html
                         <li>One standard Player Card style</li>
                         <li>Works fully offline</li>
                     </ul>
-                    <a href="./download.html" class="btn btn-outline" style="width: 100%;"><span>Download Free</span></a>
+                    <a href="./download.html" class="x-btn x-btn--secondary">Download free</a>
                 </div>
 
                 <!-- ScorX Premium -->
-                <div class="pricing-card featured x-scope">
-                    <span class="pricing-badge">30-Day Free Trial</span>
+                <div class="x-local-tier">
+                    <p class="x-eyebrow">30-Day Free Trial</p>
                     <h3>ScorX <span class="x-tier x-tier--premium">Premium</span></h3>
-                    <p>Turn every game into your season story.</p>
-                    <div class="price"><span class="price-currency">A$</span>49.99<span class="price-period">/year</span></div>
-                    <p class="text-muted" style="margin-top: -0.5rem; font-size: 0.95rem; text-align: center;">Only A$4.16/month &bull; or A$4.99/month billed monthly</p>
-                    <p class="text-muted" style="font-size: 0.8rem; text-align: center; margin-top: 0.25rem;">Prices in Australian Dollars (AUD)</p>
-                    <ul class="pricing-features">
-                        <li><strong>Everything in ScorX Free, plus:</strong></li>
+                    <p class="x-sub">Turn every game into your season story.</p>
+                    <p class="x-local-price x-local-price--accent"><span class="x-local-price__value x-stat__value--accent">A$49.99</span><span class="x-local-price__period">/year</span></p>
+                    <p class="x-sub">Only A$4.16/month &bull; or A$4.99/month billed monthly</p>
+                    <p class="x-cap">Prices in Australian Dollars (AUD)</p>
+                    <ul class="x-ticks">
+                        <li class="x-local-lead"><strong>Everything in ScorX Free, plus:</strong></li>
                         <li>Unlimited teams, players and saved games</li>
                         <li>AI training recommendations and AI Season Narratives</li>
                         <li>Voice stat recording (iOS 26 and later)</li>
@@ -158,36 +150,36 @@ permalink: /pricing.html
                         <li>PDF and CSV export, iCloud sync</li>
                         <li>Family Sharing (5 members), so your parents can follow along</li>
                     </ul>
-                    <a href="./download.html" class="btn btn-primary" style="width: 100%;"><span>Start Free Trial</span></a>
-                    <p style="font-size: 0.85rem; color: var(--scorx-medium-gray); margin-top: 0.75rem; text-align: center;">Try full Premium free for 30 days, no card required.</p>
+                    <a href="./download.html" class="x-btn x-btn--primary">Start free trial</a>
+                    <p class="x-cap">Try full Premium free for 30 days, no card required.</p>
                 </div>
 
             </div>
 
             <!-- All tiers include -->
-            <div style="text-align: center; margin-top: 3rem; padding: 2rem; background: white; border-radius: 12px; box-shadow: var(--shadow-sm); max-width: 700px; margin-left: auto; margin-right: auto;">
-                <h3 style="margin-bottom: 1rem; color: var(--scorx-deep-navy);">All plans include</h3>
-                <p style="color: var(--scorx-charcoal); line-height: 2;">
-                    No ads. We never sell your data. Data collection is opt-in and only used to improve the app. &bull;
-                    Works fully offline &bull;
-                    Cancel anytime in your App Store settings &bull;
-                    Your game history stays on your device
-                </p>
+            <div class="x-local-all">
+                <h3>All plans include</h3>
+                <ul class="x-ticks">
+                    <li>No ads. We never sell your data. Data collection is opt-in and only used to improve the app.</li>
+                    <li>Works fully offline</li>
+                    <li>Cancel anytime in your App Store settings</li>
+                    <li>Your game history stays on your device</li>
+                </ul>
             </div>
         </div>
     </section>
 
     <!-- COMPARISON TABLE -->
-    <section>
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section x-section--end">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Free and Premium, side by side</h2>
-                <p class="section-subtitle">Every Train tool is free except AI training recommendations, the full run drill library, ScorX programs and AI plans, and PB detail and cards.</p>
+                <p class="x-lede">Every Train tool is free except AI training recommendations, the full run drill library, ScorX programs and AI plans, and PB detail and cards.</p>
             </div>
 
-            <div class="x-scope pt-wrap">
+            <div class="x-local-table-wrap" role="region" aria-label="ScorX Free compared with ScorX Premium" tabindex="0">
                 <!-- Source: pricing.json updated 2026-12-10; app-facts.md verified 2026-11-19 against the current App Store build (Training Program rows added 2026-12-10 from the owner's confirmation). Update when TierLimits changes. -->
-                <table class="pt-table">
+                <table class="x-local-table x-local-table--pricing">
                     <caption class="sr-only">ScorX Free compared with ScorX Premium</caption>
                     <thead>
                         <tr>
@@ -197,94 +189,102 @@ permalink: /pricing.html
                         </tr>
                     </thead>
                     <tbody>
-                        <tr class="pt-group"><th scope="colgroup" colspan="3">Limits</th></tr>
-                        <tr><th scope="row">Teams</th><td>5</td><td>Unlimited</td></tr>
-                        <tr><th scope="row">Players</th><td>25 in total</td><td>Unlimited</td></tr>
-                        <tr><th scope="row">Saved games</th><td>20 in total</td><td>Unlimited</td></tr>
-                        <tr class="pt-group"><th scope="colgroup" colspan="3">Score</th></tr>
-                        <tr><th scope="row">Live scoring, 16 sports (racquet sports are simplified game tracking)</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Voice stat recording (team sports, iOS 26 and later)</th><td><span class="pt-no" aria-hidden="true">&mdash;</span><span class="sr-only">Not included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Spreadsheet team import (PlayHQ .xlsx or .csv)</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Game pack export and import</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">iPad Team Mode</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr class="pt-group"><th scope="colgroup" colspan="3">Track</th></tr>
-                        <tr><th scope="row">Game history and per-game activity timeline</th><td>Up to 20 saved games</td><td>Unlimited</td></tr>
-                        <tr><th scope="row">Season and career stats, Career Timeline</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">14 athleticism metrics with trend chart</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Custom metrics</th><td>1</td><td>Unlimited</td></tr>
-                        <tr><th scope="row">Age and sex benchmarking</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Player Cards</th><td>One standard Player Card style</td><td>Full card library, Share Cards carousel, sticker cards and card configurator</td></tr>
-                        <tr><th scope="row">AI Season Narratives</th><td><span class="pt-no" aria-hidden="true">&mdash;</span><span class="sr-only">Not included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr class="pt-group"><th scope="colgroup" colspan="3">Train</th></tr>
-                        <tr><th scope="row">Development Plan and big goal (BHAG)</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Drill Library and Drill Animator (AFL drills, plus running drills for every sport)</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Play Library and Play Animator</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Training Sessions and Run Session with beep pacing</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Training Program builder: build your own or add your coach's, run it, schedule it, share it as a file</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Workout logger, Start and Log, Field sessions</th><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Personal bests (PBs)</th><td>PB tag on each new PB</td><td>PB improvement, finish-screen celebration, history and PB cards, plus PB entry on a logged session</td></tr>
-                        <tr><th scope="row">ScorX programs (templates) and AI plans, for athletes 18 and over</th><td><span class="pt-no" aria-hidden="true">&mdash;</span><span class="sr-only">Not included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Saving a field session to reuse</th><td><span class="pt-no" aria-hidden="true">&mdash;</span><span class="sr-only">Not included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Run drills</th><td>Beep Test, 800m and 2km time trials</td><td>Full library with sprint and interval drills, plus custom run drills</td></tr>
-                        <tr><th scope="row">AI training recommendations and AI athleticism insight</th><td><span class="pt-no" aria-hidden="true">&mdash;</span><span class="sr-only">Not included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr class="pt-group"><th scope="colgroup" colspan="3">Data and sharing</th></tr>
-                        <tr><th scope="row">PDF and CSV export</th><td><span class="pt-no" aria-hidden="true">&mdash;</span><span class="sr-only">Not included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">iCloud sync across devices</th><td><span class="pt-no" aria-hidden="true">&mdash;</span><span class="sr-only">Not included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
-                        <tr><th scope="row">Family Sharing (up to 5 members)</th><td><span class="pt-no" aria-hidden="true">&mdash;</span><span class="sr-only">Not included</span></td><td><span class="pt-yes" aria-hidden="true">&#10003;</span><span class="sr-only">Included</span></td></tr>
+                        <tr class="x-local-group"><th scope="colgroup" colspan="3">Limits</th></tr>
+                        <tr><th scope="row">Teams</th><td data-label="ScorX Free">5</td><td data-label="ScorX Premium">Unlimited</td></tr>
+                        <tr><th scope="row">Players</th><td data-label="ScorX Free">25 in total</td><td data-label="ScorX Premium">Unlimited</td></tr>
+                        <tr><th scope="row">Saved games</th><td data-label="ScorX Free">20 in total</td><td data-label="ScorX Premium">Unlimited</td></tr>
+                        <tr class="x-local-group"><th scope="colgroup" colspan="3">Score</th></tr>
+                        <tr><th scope="row">Live scoring, 16 sports (racquet sports are simplified game tracking)</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Voice stat recording (team sports, iOS 26 and later)</th><td data-label="ScorX Free"><span class="x-local-mark x-local-mark--no"><span aria-hidden="true">&mdash;</span> Not included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Spreadsheet team import (PlayHQ .xlsx or .csv)</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Game pack export and import</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">iPad Team Mode</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr class="x-local-group"><th scope="colgroup" colspan="3">Track</th></tr>
+                        <tr><th scope="row">Game history and per-game activity timeline</th><td data-label="ScorX Free">Up to 20 saved games</td><td data-label="ScorX Premium">Unlimited</td></tr>
+                        <tr><th scope="row">Season and career stats, Career Timeline</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">14 athleticism metrics with trend chart</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Custom metrics</th><td data-label="ScorX Free">1</td><td data-label="ScorX Premium">Unlimited</td></tr>
+                        <tr><th scope="row">Age and sex benchmarking</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Player Cards</th><td data-label="ScorX Free">One standard Player Card style</td><td data-label="ScorX Premium">Full card library, Share Cards carousel, sticker cards and card configurator</td></tr>
+                        <tr><th scope="row">AI Season Narratives</th><td data-label="ScorX Free"><span class="x-local-mark x-local-mark--no"><span aria-hidden="true">&mdash;</span> Not included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr class="x-local-group"><th scope="colgroup" colspan="3">Train</th></tr>
+                        <tr><th scope="row">Development Plan and big goal (BHAG)</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Drill Library and Drill Animator (AFL drills, plus running drills for every sport)</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Play Library and Play Animator</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Training Sessions and Run Session with beep pacing</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Training Program builder: build your own or add your coach's, run it, schedule it, share it as a file</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Workout logger, Start and Log, Field sessions</th><td data-label="ScorX Free"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Personal bests (PBs)</th><td data-label="ScorX Free">PB tag on each new PB</td><td data-label="ScorX Premium">PB improvement, finish-screen celebration, history and PB cards, plus PB entry on a logged session</td></tr>
+                        <tr><th scope="row">ScorX programs (templates) and AI plans, for athletes 18 and over</th><td data-label="ScorX Free"><span class="x-local-mark x-local-mark--no"><span aria-hidden="true">&mdash;</span> Not included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Saving a field session to reuse</th><td data-label="ScorX Free"><span class="x-local-mark x-local-mark--no"><span aria-hidden="true">&mdash;</span> Not included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Run drills</th><td data-label="ScorX Free">Beep Test, 800m and 2km time trials</td><td data-label="ScorX Premium">Full library with sprint and interval drills, plus custom run drills</td></tr>
+                        <tr><th scope="row">AI training recommendations and AI athleticism insight</th><td data-label="ScorX Free"><span class="x-local-mark x-local-mark--no"><span aria-hidden="true">&mdash;</span> Not included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr class="x-local-group"><th scope="colgroup" colspan="3">Data and sharing</th></tr>
+                        <tr><th scope="row">PDF and CSV export</th><td data-label="ScorX Free"><span class="x-local-mark x-local-mark--no"><span aria-hidden="true">&mdash;</span> Not included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">iCloud sync across devices</th><td data-label="ScorX Free"><span class="x-local-mark x-local-mark--no"><span aria-hidden="true">&mdash;</span> Not included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
+                        <tr><th scope="row">Family Sharing (up to 5 members)</th><td data-label="ScorX Free"><span class="x-local-mark x-local-mark--no"><span aria-hidden="true">&mdash;</span> Not included</span></td><td data-label="ScorX Premium"><span class="x-local-mark"><span aria-hidden="true">&#10003;</span> Included</span></td></tr>
                     </tbody>
                 </table>
             </div>
-            <p style="text-align: center; margin-top: 1.5rem; color: var(--scorx-charcoal);">Try full Premium free for 30 days, no card required. Every Premium feature is on and the Free limits are lifted.</p>
+            <p class="x-text x-local-after">Try full Premium free for 30 days, no card required. Every Premium feature is on and the Free limits are lifted.</p>
         </div>
     </section>
+
+    <div class="x-band"></div>
 
     <!-- FAQ SECTION -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section x-section--end">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Pricing FAQ</h2>
             </div>
-            <div style="max-width: 800px; margin: 0 auto;">
-                <details class="faq-item">
+            <div class="x-faq-list">
+                <details class="x-faq">
                     <summary>What does ScorX Free include, and what are the limits?</summary>
-                    <div class="faq-answer"><p>ScorX Free covers live scoring in 16 sports, your game history, 14 athleticism metrics with age and sex benchmarking, your Development Plan, drills, plays and training sessions. The limits are 5 teams, 25 players in total and 20 saved games. Premium removes them. Playing footy? See what the <a href="./free-junior-afl-stats-app.html">free junior AFL stats app</a> includes.</p></div>
+                    <div class="x-faq__a"><p>ScorX Free covers live scoring in 16 sports, your game history, 14 athleticism metrics with age and sex benchmarking, your Development Plan, drills, plays and training sessions. The limits are 5 teams, 25 players in total and 20 saved games. Premium removes them. Playing footy? See what the <a href="./free-junior-afl-stats-app.html">free junior AFL stats app</a> includes.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>What happens when I reach 20 saved games?</summary>
-                    <div class="faq-answer"><p>Free keeps up to 20 saved games. When you reach 20, delete a game or upgrade to Premium to save more. The 20 is a total, not a monthly limit.</p></div>
+                    <div class="x-faq__a"><p>Free keeps up to 20 saved games. When you reach 20, delete a game or upgrade to Premium to save more. The 20 is a total, not a monthly limit.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>What does ScorX Premium add?</summary>
-                    <div class="faq-answer"><p>ScorX Premium (A$4.99/month or A$49.99/year AUD) removes the limits, with unlimited teams, players, saved games and custom metrics. It adds AI training recommendations, AI Season Narratives, voice stat recording on iOS 26 and later, the full run drill library, ScorX programs and AI plans (18 and over), PB detail and cards, the full Player Card library, PDF and CSV export and iCloud sync.</p></div>
+                    <div class="x-faq__a"><p>ScorX Premium (A$4.99/month or A$49.99/year AUD) removes the limits, with unlimited teams, players, saved games and custom metrics. It adds AI training recommendations, AI Season Narratives, voice stat recording on iOS 26 and later, the full run drill library, ScorX programs and AI plans (18 and over), PB detail and cards, the full Player Card library, PDF and CSV export and iCloud sync.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Is there a free trial for ScorX Premium?</summary>
-                    <div class="faq-answer"><p>Yes. Try full Premium free for 30 days, no card required. Every Premium feature is on and the Free limits are lifted. After 30 days you can subscribe or carry on with ScorX Free. If your trial ends or you stop Premium while you're over the Free limits, everything you've recorded is kept and you can still view it. You can't add new games, teams or players until you're back under the limit or upgrade.</p></div>
+                    <div class="x-faq__a"><p>Yes. Try full Premium free for 30 days, no card required. Every Premium feature is on and the Free limits are lifted. After 30 days you can subscribe or carry on with ScorX Free. If your trial ends or you stop Premium while you're over the Free limits, everything you've recorded is kept and you can still view it. You can't add new games, teams or players until you're back under the limit or upgrade.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Do I have to pay to record my games and see my stats?</summary>
-                    <div class="faq-answer"><p>No. Scoring, your game history (up to 20 saved games), the 14 athleticism metrics with trend indicators and benchmarking, the Career Timeline, your Development Plan, training sessions, and the Training Program builder and workout logger are all in ScorX Free. Premium is for when you want AI training recommendations, PB detail and cards, the full Player Card library, exports and no limits.</p></div>
+                    <div class="x-faq__a"><p>No. Scoring, your game history (up to 20 saved games), the 14 athleticism metrics with trend indicators and benchmarking, the Career Timeline, your Development Plan, training sessions, and the Training Program builder and workout logger are all in ScorX Free. Premium is for when you want AI training recommendations, PB detail and cards, the full Player Card library, exports and no limits.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Can I cancel ScorX Premium anytime?</summary>
-                    <div class="faq-answer"><p>Yes. Cancel anytime in your App Store settings, with no cancellation fees. If your trial ends or you stop Premium while you're over the Free limits, everything you've recorded is kept and you can still view it. You can't add new games, teams or players until you're back under the limit or upgrade.</p></div>
+                    <div class="x-faq__a"><p>Yes. Cancel anytime in your App Store settings, with no cancellation fees. If your trial ends or you stop Premium while you're over the Free limits, everything you've recorded is kept and you can still view it. You can't add new games, teams or players until you're back under the limit or upgrade.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Does ScorX Premium support Family Sharing?</summary>
-                    <div class="faq-answer"><p>Yes. ScorX Premium can be shared with up to 5 family members through Apple Family Sharing at no additional cost, so your parents can follow along too. One subscription covers the whole family.</p></div>
+                    <div class="x-faq__a"><p>Yes. ScorX Premium can be shared with up to 5 family members through Apple Family Sharing at no additional cost, so your parents can follow along too. One subscription covers the whole family.</p></div>
                 </details>
             </div>
         </div>
     </section>
 
-    <!-- FINAL CTA -->
-    <section class="final-cta">
-        <h2>Start Free Today</h2>
-        <p>No credit card required &bull; 30-day Premium trial &bull; Cancel anytime in your App Store settings</p>
-        <a href="./download.html" class="btn btn-primary"><span>Download on the App Store</span></a>
-    </section>
+    <div class="x-band"></div>
 
-    <!-- FOOTER -->
+    <!-- FINAL CTA -->
+    <section class="x-section x-section--end x-local-closer">
+        <div class="x-container">
+            <div class="x-local-hero">
+                <h2 class="x-display x-display--md">Start Free Today</h2>
+                <p class="x-lede">No credit card required &bull; 30-day Premium trial &bull; Cancel anytime in your App Store settings</p>
+                <div class="x-btn-row"><a href="./download.html" class="x-btn x-btn--primary">Download on the App Store</a></div>
+            </div>
+        </div>
+    </section>
+</main>
+
 {% include site-footer.html %}
 
 </body>
