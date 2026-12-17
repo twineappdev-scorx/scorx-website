@@ -1,6 +1,6 @@
 # Website redesign plan: design spec v1.0
 
-Status: draft, waiting for owner decisions (section 2) · 17 December 2026
+Status: draft. Decision 2 settled; waiting on 1, 3, 4 and 5 · 17 December 2026
 Source of truth: `documentation/design/scorx-design-spec-v1.md` (with `ScorXTheme.swift` alongside it)
 Implementers: Sonnet sub-agents, one per work package. Each package lists the files it owns. A package never edits a file it doesn't own.
 
@@ -27,7 +27,13 @@ Other things the work has to deal with:
 
 1. **The light-mode primary button fails WCAG AA.** White text on #0FA593 is 3.08:1. A 17px semibold label needs 4.5:1, which breaks spec section 9. Accent text on the light background (#0FA593 on #F7F8FA) is 2.9:1. The spec's own `accentText` #0B7F72 passes at 4.6:1.
    Recommendation: on the web in light mode, use `--on-accent: #0B1220` (6.08:1), which is how the Volt variant already works. Fix the app the same way.
-2. **Dark is the default.** This flips the site from light-first to dark-first, so every screenshot, OG image and the `theme-color` meta need to fit a dark page. The existing `[data-theme]` override stays.
+2. **Fixed dark and light sections; visitors get no choice (decided 17 Dec 2026).** The site ignores `prefers-color-scheme` and has no theme toggle. The page is dark. Individual sections switch to the light palette with the `.on-light` class. This is a deliberate departure from spec section 10 ("light mode following the visitor's system setting"), so update the spec to match. The rule that decides which sections are light:
+   - **Dark = the product:** hero, anything showing app screens, feature/pillar grids, and the closing call to action. Dark-UI screenshots sit naturally here.
+   - **Light = the people:** stories and scenarios, reassurance ("Isn't this just more pressure?"), pricing, FAQ, testimonials, and long-form reading (blog posts, legal pages, support) as whole light pages.
+   - Never use a light section only for variety. Two adjacent sections in the same palette are fine; a page shouldn't flip more than about six times.
+   - No 8px `--bg-sunken` band where the palette changes, because the change already separates the groups. Bands stay for breaks inside the same palette.
+   - The header and footer are always dark. `theme-color` is #0B1220 everywhere.
+   - Remove the old `[data-theme]` and `prefers-color-scheme` code from `tokens.css`.
 3. **Real screens only (spec section 10).** Most images in `images/` show the old app UI. A restyled site full of old screenshots breaks that rule and looks inconsistent. The owner needs to supply new screenshots (list in WP6). Until they arrive, the old images stay in place and are listed as known debt.
 4. **Typography.** Inter replaces Fraunces, Archivo, Bebas Neue, Plus Jakarta Sans and Oswald everywhere, including big hero headings. A marketing site with only Inter will look quieter. That's what the spec asks for, and it matches the app.
 5. **Brand marks.** Keep `images/Card.png`, favicon assets and `.brand-wordmark` as they are. The logo isn't part of this spec. Check that `Card.png` still reads well on #0B1220.
@@ -38,7 +44,7 @@ Other things the work has to deal with:
 |---|---|
 | One primary action per screen | One accent-filled button per page section. Everything else is secondary or a tertiary link |
 | Flat, no card in a card | Feature, pillar and sport grids become flat grid cells divided by 0.5px `--divider` lines: no shadow, no radius, no fill. Pricing tiers may use one bordered container each (one level only) |
-| Sections separated by hairline or an 8pt band | Page sections alternate between `--bg` and an 8px `--bg-sunken` band between unrelated groups. No gradient or mesh backgrounds |
+| Sections separated by hairline or an 8pt band | Groups are separated by a palette change (decision 2), or by an 8px `--bg-sunken` band inside the same palette. No gradient or mesh backgrounds |
 | Type scale (pt) | Same numbers in px for body and UI. Only hero h1 and section h2 scale up on desktop, using `clamp()` with these caps: h1 ≤ 56px, h2 ≤ 34px (`statXL`). Weight 700, sentence case, no uppercase eyebrows with letter-spacing |
 | Stat block | `.x-stat`: label (13px, `--text-2`) above value (24px/600, tabular-nums). At most one accent value per block row |
 | Session-type swatches | Game = solid accent, Training = 1.5px accent outline, Workout = solid `--text`. Wherever the site shows a calendar or legend |
@@ -63,8 +69,15 @@ Other things the work has to deal with:
   --ease: 0.25s ease-out;
   color-scheme: dark;
 }
-/* light: spec 2.2, plus --surface-raised:#EEF1F5, --accent-pressed:#0B8C7D,
-   --accent-text:#0B7F72, --on-accent per decision 1 */
+/* Light sections: a page-design choice, never a visitor setting (decision 2) */
+.on-light {
+  --bg:#F7F8FA; --bg-sunken:#ECEFF3; --surface:#FFFFFF; --surface-raised:#EEF1F5;
+  --border:#D5DBE4; --divider:#E3E7ED; --text:#0B1220; --text-2:#5B6577; --text-3:#9AA3B2;
+  --accent:#0FA593; --accent-pressed:#0B8C7D; --accent-text:#0B7F72;
+  --on-accent:#0B1220; /* decision 1: #FFFFFF fails AA */
+  --danger:#D92D3A;
+  background: var(--bg); color: var(--text); color-scheme: light;
+}
 ```
 
 **Alias layer.** Map every old variable to the new tokens so all pages change colour the moment WP1 ships. This makes the later work packages safe to run in any order:
@@ -103,7 +116,8 @@ All sub-agents run on Sonnet 5.5. WP1 must finish before the others start. WP2�
   - `.x-empty`
 - Header: `--bg` with a 0.5px bottom divider, no blur, accent on the active link, and the "Download free" nav CTA as a compact primary button.
 - Footer: flat on `--bg-sunken`.
-- Set `theme-color` to #0B1220, plus a light variant via `media`.
+- Set `theme-color` to #0B1220 on every page. Light sections use the `.on-light` scope only.
+- Reference implementation of the section rule: `documentation/design/home-mockup.html`.
 - Build `documentation/design/components-demo.html` showing every component in dark and light. Later agents copy markup from it.
 
 **WP2 Core marketing pages (1 agent).** Owns `index.html`, `athletes.html`, `coaches.html`, `features.html`, `train.html`, `training-program-app.html`, `css/train.css`, and a new `css/pages/core.css`.
@@ -144,7 +158,8 @@ All sub-agents run on Sonnet 5.5. WP1 must finish before the others start. WP2�
 ## 6. Verification (every package, then a final pass)
 
 A Playwright script (`documentation/design/check.mjs`, written in WP1) that:
-- Takes screenshots of every page the package touched at 375, 768 and 1280px, in both `prefers-color-scheme` dark and light, saved to the scratchpad.
+- Takes screenshots of every page the package touched at 375, 768 and 1280px, saved to the scratchpad. There's no system theme to test, but run one pass with `prefers-color-scheme: light` emulated to confirm nothing changes.
+- Fails if any CSS contains `prefers-color-scheme` or `data-theme`.
 - Fails on horizontal scroll at 375px, any `text-overflow: ellipsis`, any computed `box-shadow` or `background-image: linear-gradient` outside `.x-device`, and any font-family other than Inter or the system stack.
 - Runs an axe-core contrast check (AA).
 - Counts accent-filled buttons per `<section>`. More than one is a failure.
