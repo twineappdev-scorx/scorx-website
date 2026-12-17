@@ -66,6 +66,7 @@ faq:
     <link rel="stylesheet" href="/css/tokens.css">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/pages/core.css">
     <link rel="preload" as="image" href="/images/card/hero-card.jpg" fetchpriority="high">
 
     <!-- Favicons -->
@@ -151,145 +152,54 @@ faq:
     }
     </script>
 </head>
-<body class="home-v2">
-<style>
-/* Homepage v2: scoped under body.home-v2 so legacy css/style.css rules don't fight these. */
-body.home-v2 { background: var(--canvas); color: var(--ink); font-family: var(--font-text); overflow-x: clip; }
-body.home-v2 .x-section { padding: 48px 0; }
-body.home-v2 p { color: var(--mid); font-size: 16px; line-height: 1.6; }
-body.home-v2 .x-display, body.home-v2 .x-card h3, body.home-v2 .x-quote p { text-transform: none; }
-body.home-v2 a.x-btn--primary, body.home-v2 a.x-btn--primary:hover { color: #0F2A44; }
-body.home-v2 .x-lede { color: var(--mid); font-size: clamp(16px, 4.2vw, 18px); margin-bottom: 18px; }
-
-/* Hero */
-.hero-v2 { padding: 84px 0 28px !important; overflow: hidden; }
-.hero-v2__grid { display: grid; gap: 22px; grid-template-columns: 1fr; align-items: center; }
-.hero-v2 .x-display { font-size: clamp(30px, 8.6vw, 62px); margin-bottom: 12px; }
-.hero-v2__sub { font-family: var(--font-display); font-weight: 700; margin: 0 0 12px; }
-body.home-v2 .hero-v2__sub { color: var(--turq-ink); font-size: clamp(18px, 4.6vw, 24px); line-height: 1.3; }
-.hero-v2__trust { font-size: 14px; font-weight: 600; color: var(--mid); margin: 12px 0 0; }
-.hero-v2__card { display: flex; justify-content: center; }
-.hero-card {
-  display: block; width: min(340px, 70vw); height: auto; aspect-ratio: 9 / 16;
-  border-radius: 26px; background: var(--inset);
-  box-shadow: 0 30px 60px -24px rgba(8, 27, 46, 0.55), 0 0 0 1px var(--line);
-  animation: card-settle 0.9s cubic-bezier(.2, .8, .2, 1) 0.1s both;
-}
-@keyframes card-settle {
-  from { opacity: 0; transform: translateY(26px) rotate(2.2deg) scale(0.96); }
-  to   { opacity: 1; transform: none; }
-}
-.hero-cta { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
-.hero-store { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-.hero-store__badge img { height: 48px; width: auto; display: block; }
-.hero-store__qr { display: none; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; color: var(--mid); line-height: 1.3; }
-.hero-store__qr img { width: 100px; height: 100px; background: #fff; padding: 10px; box-sizing: border-box; border-radius: 12px; border: 1px solid var(--line); }
-.hero-sports { margin-top: 22px; }
-.hero-sports .x-chip-row { justify-content: center; }
-@media (min-width: 560px) { .hero-cta { flex-direction: row; flex-wrap: wrap; align-items: center; } }
-@media (min-width: 900px) {
-  .hero-v2 { padding: 120px 0 44px !important; }
-  .hero-v2__grid { grid-template-columns: 1.15fr 0.85fr; gap: 56px; }
-  .hero-v2__card { justify-content: flex-end; }
-  .hero-card { width: 340px; }
-  .hero-cta { flex-direction: column; align-items: flex-start; gap: 18px; }
-  .hero-store__qr { display: flex; }
-  .hero-sports .x-chip-row { justify-content: flex-start; }
-}
-@media (prefers-reduced-motion: reduce) { .hero-card { animation: none; } }
-
-/* Sections */
-.home-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 760px; margin: 28px auto 0; }
-.home-shots figure { margin: 0; text-align: center; }
-.home-shots img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); box-shadow: var(--shadow-card); background: var(--inset); }
-.home-shots figcaption { font-size: 12px; font-weight: 700; color: var(--mid); margin-top: 8px; }
-.home-center { text-align: center; margin-top: 26px; }
-.home-note { max-width: 640px; margin: 22px auto 0; text-align: center; font-size: 15px; }
-
-/* Card promo band */
-.promo-band {
-  background: var(--grad-board); border-radius: var(--r-card); padding: 32px 22px; color: #F8F9FA;
-  display: grid; gap: 18px; align-items: center; box-shadow: var(--shadow-raised);
-}
-.promo-band .x-eyebrow { color: var(--turq-bright); }
-.promo-band .x-display { color: #F8F9FA; margin-bottom: 10px; }
-.promo-band .x-display em { color: var(--turq-bright); }
-body.home-v2 .promo-band p { color: rgba(248, 249, 250, 0.78); margin: 0; }
-@media (min-width: 800px) { .promo-band { grid-template-columns: 1.4fr auto; padding: 44px 48px; gap: 36px; } }
-
-/* Train block (season story) */
-.train-block { margin-top: 48px; }
-.train-shots { display: flex; justify-content: center; gap: 10px; max-width: 880px; margin: 0 auto; }
-.train-shots .x-shot { flex: 1 1 0; min-width: 0; }
-.train-shots .x-shot__frame { border-radius: 16px; padding: 4px; }
-.train-shots .x-shot__frame img { border-radius: 12px; }
-.train-shots .x-shot__slot { border-radius: 16px; padding: 8px; font-size: 12px; text-align: center; }
-.train-shots .x-shot__cap { font-size: 12px; font-weight: 700; margin-top: 8px; }
-.train-block .home-center { margin-top: 26px; }
-@media (min-width: 768px) {
-  .train-shots { gap: 24px; }
-  .train-shots .x-shot__frame { border-radius: 34px; padding: 8px; }
-  .train-shots .x-shot__frame img { border-radius: 26px; }
-  .train-shots .x-shot__slot { border-radius: 34px; padding: 16px; font-size: 14px; }
-  .train-shots .x-shot__cap { font-size: 14px; font-weight: 400; }
-}
-body.home-v2 .x-pillar__tag { color: var(--turq-ink); font-size: 14px; }
-
-/* Free reassurance + coaches */
-.free-card { text-align: center; padding: 34px 22px; }
-.free-card .x-display { margin-bottom: 8px; }
-.free-card p { max-width: 520px; margin: 0 auto 18px; }
-.coach-line { text-align: center; font-family: var(--font-display); font-size: clamp(20px, 5vw, 26px); font-weight: 600; color: var(--ink); margin: 0; }
-body.home-v2 .coach-line { color: var(--ink); font-size: clamp(20px, 5vw, 26px); }
-
-/* Closer (base rules live in components.css) */
-body.home-v2 .closer p { color: rgba(248, 249, 250, 0.78); }
-body.home-v2 .closer__trust li { font-size: 14px; font-weight: 600; color: rgba(248, 249, 250, 0.85); }
-
-/* Social proof strip */
-.proof-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: center; }
-.proof-quotes { display: grid; gap: 14px; grid-template-columns: 1fr; margin-top: 14px; }
-@media (min-width: 720px) { .proof-quotes { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); } }
-
-/* Blog cards */
-.home-blog .x-card h3 a { color: var(--ink); }
-.home-blog .x-card h3 a:hover { color: var(--turq-ink); }
-.home-blog__meta { font-size: 13px; color: var(--faint); font-weight: 600; margin-top: 10px; }
-</style>
+<body>
 
 {% include site-header.html %}
 
     <main>
-    <!-- HERO -->
-    <section class="x-section hero-v2">
-        <div class="x-container hero-v2__grid">
-            <div class="hero-v2__copy">
+    {%- assign proof = site.data.social_proof -%}
+    {%- assign has_proof = false -%}
+    {%- if proof.quotes.size > 0 or proof.clubs.size > 0 or proof.rating -%}{%- assign has_proof = true -%}{%- endif -%}
+
+    <!-- GROUP 1: hero, pillars, social proof -->
+    <section class="x-section">
+        <div class="x-container x-local-hero">
+            <div class="x-local-hero__copy">
                 <p class="x-eyebrow">Don&rsquo;t just score your game. Grow your Game.</p>
                 <h1 class="x-display">The AFL stats app that helps players <em>grow their game</em></h1>
-                <p class="hero-v2__sub">Score it. Track it. Train it.</p>
+                <p class="x-local-tagline">Score it. Track it. Train it.</p>
                 <p class="x-lede">Built for junior AFL and footy families, from Auskick to U17. Parents and players can score live, track stats like disposals, marks and tackles, and see real progress over the season, then train what matters with drills, plans and fitness tests. Free to start, no credit card.</p>
 
                 <!-- App Store is the primary action; the card demo is secondary. Desktop set is server-rendered (no-JS fallback); the script below adapts it for iOS and Android. -->
-                <div class="hero-cta" id="hero-cta" data-device="desktop">
-                    <div class="hero-store" data-role="primary">
+                <div class="x-local-cta" id="hero-cta" data-device="desktop">
+                    <div class="x-local-store" data-role="primary">
                         <a href="https://apps.apple.com/au/app/scorx/id6753859833?ct=hero&amp;mt=8" class="x-btn x-btn--primary" target="_blank" rel="noopener">Download free on the App Store</a>
-                        <div class="hero-store__qr">
+                        <div class="x-local-qr">
                             <img src="/images/qr-app-store.svg" width="100" height="100" alt="QR code to download ScorX on the App Store" loading="lazy">
                             <span>Scan with<br>your iPhone</span>
                         </div>
                     </div>
-                    <a href="/card/?src=hero" class="x-btn x-btn--ghost x-btn--sm" data-role="secondary">Or try it first: make a free card</a>
+                    <a href="/card/?src=hero" class="x-btn x-btn--secondary x-btn--compact" data-role="secondary">Or try it first: make a free card</a>
                 </div>
-                <p class="hero-v2__trust">Free for up to 5 teams and 25 players in total. No credit card. Built in Australia.</p>
+                <p class="x-sub">Free for up to 5 teams and 25 players in total. No credit card. Built in Australia.</p>
+
+                <div class="x-local-hero__stats">
+                    <div class="x-hero-num"><span class="x-hero-num__value">$0</span><span class="x-hero-num__caption">to start · no credit card</span></div>
+                    <div class="x-stat-row x-stat-row--3">
+                        <div class="x-stat"><span class="x-stat__label">Sports</span><span class="x-stat__value">16</span></div>
+                        <div class="x-stat"><span class="x-stat__label">Setup</span><span class="x-stat__value">&lt;2<small>min</small></span></div>
+                        <div class="x-stat"><span class="x-stat__label">Fitness tests</span><span class="x-stat__value">14</span></div>
+                    </div>
+                </div>
             </div>
 
-            <div class="hero-v2__card">
-                <img class="hero-card" src="/images/card/hero-card.jpg" width="1080" height="1920" alt="ScorX full-time card: Bayside Bulldogs 84 def. Northcote Hawks 61" fetchpriority="high" decoding="async">
+            <div class="x-local-hero__card">
+                <img class="x-local-hero__img" src="/images/card/hero-card.jpg" width="1080" height="1920" alt="ScorX full-time card: Bayside Bulldogs 84 def. Northcote Hawks 61" fetchpriority="high" decoding="async">
             </div>
         </div>
 
-        <div class="x-container hero-sports">
-            <div class="x-chip-row" aria-label="Sports">
+        <div class="x-container x-local-sports">
+            <div class="x-chips" aria-label="Sports">
                 <a class="x-chip" href="/sports/afl/">AFL</a>
                 <a class="x-chip" href="/sports/netball/">Netball</a>
                 <a class="x-chip" href="/sports/basketball/">Basketball</a>
@@ -300,59 +210,58 @@ body.home-v2 .closer__trust li { font-size: 14px; font-weight: 600; color: rgba(
     </section>
 
     <!-- THREE PILLARS -->
-    <section class="x-section x-section--tight" id="pillars">
+    <section class="x-section{% unless has_proof %} x-section--end{% endunless %}" id="pillars">
         <div class="x-container">
-            <div class="x-pillars">
-                <article class="x-pillar">
-                    <div class="x-pillar__icon"><img src="/images/icons/score.svg" width="32" height="32" alt="" loading="lazy"></div>
-                    <h3 class="x-pillar__title">Score</h3>
-                    <p class="x-pillar__tag">Score it</p>
-                    <ul class="x-pillar__list">
+            <div class="x-grid x-grid--3">
+                <article>
+                    <div class="x-icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                    <h3>Score</h3>
+                    <p class="x-local-tag">Score it</p>
+                    <ul>
                         <li>Live scoring across 16 sports</li>
                         <li>Rotations and playing time</li>
                         <li>Works fully offline at the ground</li>
                     </ul>
-                    <a class="x-pillar__link" href="/features.html#score">See scoring</a>
+                    <a class="x-link" href="/features.html#score">See scoring</a>
                 </article>
-                <article class="x-pillar">
-                    <div class="x-pillar__icon"><img src="/images/icons/track.svg" width="32" height="32" alt="" loading="lazy"></div>
-                    <h3 class="x-pillar__title">Track</h3>
-                    <p class="x-pillar__tag">Track it</p>
-                    <ul class="x-pillar__list">
+                <article>
+                    <div class="x-icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div>
+                    <h3>Track</h3>
+                    <p class="x-local-tag">Track it</p>
+                    <ul>
                         <li>Game-by-game stats and timelines</li>
                         <li>Your Career Timeline across seasons</li>
                         <li>See if you&rsquo;re actually improving</li>
                     </ul>
-                    <a class="x-pillar__link" href="/features.html#track">See tracking</a>
+                    <a class="x-link" href="/features.html#track">See tracking</a>
                 </article>
-                <article class="x-pillar">
-                    <div class="x-pillar__icon"><img src="/images/icons/train.svg" width="32" height="32" alt="" loading="lazy"></div>
-                    <h3 class="x-pillar__title">Train</h3>
-                    <p class="x-pillar__tag">Train it</p>
-                    <ul class="x-pillar__list">
+                <article>
+                    <div class="x-icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></div>
+                    <h3>Train</h3>
+                    <p class="x-local-tag">Train it</p>
+                    <ul>
                         <li>14 fitness tests with goals and benchmarks</li>
                         <li>Drills, plays and your Development Plan</li>
                         <li>AI training recommendations with Premium</li>
                     </ul>
-                    <a class="x-pillar__link" href="/train.html">See training</a>
+                    <a class="x-link" href="/train.html">See training</a>
                 </article>
             </div>
         </div>
     </section>
 
-    {%- assign proof = site.data.social_proof -%}
-    {%- if proof.quotes.size > 0 or proof.clubs.size > 0 or proof.rating -%}
+    {%- if has_proof %}
     <!-- SOCIAL PROOF (from _data/social_proof.yml) -->
-    <div class="x-strip">
+    <section class="x-section x-section--end x-section--tight">
         <div class="x-container">
             {%- if proof.rating or proof.clubs.size > 0 %}
-            <div class="proof-meta">
+            <div class="x-local-proof-meta">
                 {%- if proof.rating %}<span class="x-strip__meta">{{ proof.rating.value }}&#9733; on the {{ proof.rating.source | default: "App Store" }}{% if proof.rating.count %} ({{ proof.rating.count }} ratings){% endif %}</span>{% endif -%}
                 {%- if proof.clubs.size > 0 %}<span class="x-strip__meta">Used at {{ proof.clubs | join: ", " }}</span>{% endif -%}
             </div>
             {%- endif %}
             {%- if proof.quotes.size > 0 %}
-            <div class="proof-quotes">
+            <div class="x-local-proof-quotes">
                 {%- for q in proof.quotes %}
                 <blockquote class="x-quote">
                     <p>&ldquo;{{ q.text }}&rdquo;</p>
@@ -362,10 +271,12 @@ body.home-v2 .closer__trust li { font-size: 14px; font-weight: 600; color: rgba(
             </div>
             {%- endif %}
         </div>
-    </div>
+    </section>
     {%- endif %}
 
-    <!-- SATURDAY MORNING -->
+    <div class="x-band"></div>
+
+    <!-- GROUP 2: Saturday, card promo, how it works, both modes -->
     <section class="x-section">
         <div class="x-container">
             <div class="x-section-head">
@@ -373,24 +284,24 @@ body.home-v2 .closer__trust li { font-size: 14px; font-weight: 600; color: rgba(
                 <h2 class="x-display x-display--md">It's Saturday, 8:40am. Game day.</h2>
                 <p class="x-lede">This time, you'll know exactly how you went.</p>
             </div>
-            <div class="x-card-grid x-card-grid--4">
-                <div class="x-card">
-                    <span class="x-step-num">8:40am</span>
+            <div class="x-grid x-grid--4">
+                <div>
+                    <span class="x-step">8:40am</span>
                     <h3>Before the first whistle</h3>
                     <p>Open ScorX, pick your game, and you're ready. No setup, no spreadsheet, no notepad.</p>
                 </div>
-                <div class="x-card">
-                    <span class="x-step-num">Quarter time</span>
+                <div>
+                    <span class="x-step">Quarter time</span>
                     <h3>Live stats as it happens</h3>
                     <p>Every tackle, goal and intercept recorded as it happens. Usually a parent or coach taps it in from the sideline while you play.</p>
                 </div>
-                <div class="x-card">
-                    <span class="x-step-num">Final siren</span>
+                <div>
+                    <span class="x-step">Final siren</span>
                     <h3>Ready to share</h3>
                     <p>Your card is ready to share, in the group chat before you've finished the oranges.</p>
                 </div>
-                <div class="x-card">
-                    <span class="x-step-num">Sunday</span>
+                <div>
+                    <span class="x-step">Sunday</span>
                     <h3>Sunday morning</h3>
                     <p>The family's commented. And every game adds another chapter to your season story.</p>
                 </div>
@@ -399,151 +310,183 @@ body.home-v2 .closer__trust li { font-size: 14px; font-weight: 600; color: rgba(
     </section>
 
     <!-- CARD PROMO -->
-    <section class="x-section x-section--tight" id="make-a-card">
-        <div class="x-container">
-            <div class="promo-band">
-                <div>
-                    <p class="x-eyebrow">Try it now</p>
-                    <h2 class="x-display x-display--md">Make a card from <em>Saturday's game</em></h2>
-                    <p>Score it live or just enter the result, add a photo, and get a full-time card to share with your team and family. Free, and it works right here in your browser.</p>
-                </div>
-                <div><a href="/card/?src=home-promo" class="x-btn x-btn--ghost">Make a free card now</a></div>
+    <section class="x-section" id="make-a-card">
+        <div class="x-container x-local-promo">
+            <div class="x-local-promo__copy">
+                <p class="x-eyebrow">Try it now</p>
+                <h2 class="x-display x-display--md">Make a card from <em>Saturday's game</em></h2>
+                <p class="x-lede">Score it live or just enter the result, add a photo, and get a full-time card to share with your team and family. Free, and it works right here in your browser.</p>
             </div>
+            <div><a href="/card/?src=home-promo" class="x-btn x-btn--secondary">Make a free card now</a></div>
         </div>
     </section>
 
     <!-- HOW THE CARD GETS MADE -->
     <section class="x-section" id="how-it-works">
         <div class="x-container">
-            <div class="x-section-head x-section-head--center">
+            <div class="x-section-head">
                 <p class="x-eyebrow">How it works</p>
                 <h2 class="x-display x-display--md">From game day to group chat in three steps</h2>
-                <p class="x-lede">Works for AFL, basketball, netball, rugby and <a class="x-link" href="/sports.html">16 sports</a>, fully offline at the ground.</p>
+                <p class="x-lede">Works for AFL, basketball, netball, rugby and <a class="x-link x-local-inline-link" href="/sports.html">16 sports</a>, fully offline at the ground.</p>
             </div>
-            <div class="x-card-grid x-card-grid--3">
-                <div class="x-card">
-                    <span class="x-step-num">Step 1</span>
+            <div class="x-grid x-grid--3">
+                <div>
+                    <span class="x-step">Step 1</span>
                     <h3>Add yourself</h3>
                     <p>Name, number, sport. Setup takes less than 2 minutes, so you'll be done before the warm-up is.</p>
                 </div>
-                <div class="x-card">
-                    <span class="x-step-num">Step 2</span>
+                <div>
+                    <span class="x-step">Step 2</span>
                     <h3>Tap stats live</h3>
                     <p>Big buttons for the stats that matter in your sport. Score it yourself after the game, or have a parent or coach tap it in as it happens.</p>
                 </div>
-                <div class="x-card">
-                    <span class="x-step-num">Step 3</span>
+                <div>
+                    <span class="x-step">Step 3</span>
                     <h3>Share at the siren</h3>
                     <p>ScorX turns your game into a card automatically. One tap to share it with family and friends.</p>
                 </div>
             </div>
 
-            <div class="home-shots">
-                <figure><img src="/images/setup.webp" width="800" height="1731" alt="Adding yourself in ScorX: quick team setup" loading="lazy"><figcaption>Add yourself</figcaption></figure>
-                <figure><img src="/images/game.webp" width="800" height="1731" alt="Live game scoring: tap stats as the game happens" loading="lazy"><figcaption>Tap stats live</figcaption></figure>
-                <figure><img src="/images/livestats1.webp" width="800" height="1731" alt="Real-time player statistics ready to share" loading="lazy"><figcaption>Share at the siren</figcaption></figure>
+            <div class="x-shots x-local-shots">
+                <figure class="x-local-fig"><div class="x-device"><img src="/images/setup.webp" width="800" height="1731" alt="Adding yourself in ScorX: quick team setup" loading="lazy"></div><figcaption class="x-cap">Add yourself</figcaption></figure>
+                <figure class="x-local-fig"><div class="x-device"><img src="/images/game.webp" width="800" height="1731" alt="Live game scoring: tap stats as the game happens" loading="lazy"></div><figcaption class="x-cap">Tap stats live</figcaption></figure>
+                <figure class="x-local-fig"><div class="x-device"><img src="/images/livestats1.webp" width="800" height="1731" alt="Real-time player statistics ready to share" loading="lazy"></div><figcaption class="x-cap">Share at the siren</figcaption></figure>
             </div>
 
-            <p class="home-note"><strong>You don't need to be a stats person. ScorX does the maths.</strong></p>
-            <div class="home-center">
-                <a href="/how-it-works.html" class="x-btn x-btn--ghost">See the full workflow</a>
+            <p class="x-local-note"><strong>You don't need to be a stats person. ScorX does the maths.</strong></p>
+            <div class="x-section-foot">
+                <a href="/how-it-works.html" class="x-btn x-btn--secondary">See the full workflow</a>
             </div>
-            <p class="home-note">Cards are one format. See the whole <a class="x-link" href="/sports-graphic-generator.html">sports graphic generator</a>: score updates, final score cards and team stat charts.</p>
+            <p class="x-local-note x-local-note--small">Cards are one format. See the whole <a class="x-link x-local-inline-link" href="/sports-graphic-generator.html">sports graphic generator</a>: score updates, final score cards and team stat charts.</p>
         </div>
     </section>
 
-    <!-- THE SEASON STORY -->
-    <section class="x-section x-section--tint">
+    <!-- BOTH MODES: the one place the page shows dark and light side by side, whatever the visitor's setting -->
+    <section class="x-section x-section--end x-local-flush">
         <div class="x-container">
-            <div class="x-section-head x-section-head--center">
+            <div class="x-section-head">
+                <h2 class="x-display x-display--md">Dark for night games. Light for the sideline sun.</h2>
+                <p class="x-lede">ScorX follows your phone&rsquo;s setting, so it&rsquo;s easy to read under lights or in full sun.</p>
+            </div>
+        </div>
+        <div class="x-modes">
+            <div class="x-modes__half theme-dark">
+                <div class="x-device"><img src="/images/newhomelandingdark.webp" width="800" height="1731" alt="ScorX home screen in dark mode" loading="lazy"></div>
+                <h3>Dark</h3><p>Easy on the eyes at night training and under lights.</p>
+            </div>
+            <div class="x-modes__half theme-light">
+                <div class="x-device"><img src="/images/newhomelandinglight.webp" width="800" height="1731" alt="ScorX home screen in light mode" loading="lazy"></div>
+                <h3>Light</h3><p>High contrast for scoring in bright sun on the sideline.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="x-band"></div>
+
+    <!-- GROUP 3: season story and train -->
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <p class="x-eyebrow">The season story</p>
                 <h2 class="x-display x-display--md">One card is a moment. <em>A season of them is proof.</em></h2>
                 <p class="x-lede">Every game you record adds to your season story, so by round 18 you'll know exactly how you've improved.</p>
             </div>
-            <div class="x-card-grid x-card-grid--3">
-                <div class="x-card">
+            <div class="x-grid x-grid--3">
+                <div>
                     <h3>Complete game history</h3>
                     <p>Every game archived automatically, with per-game stat breakdowns and activity timelines, searchable by player, date and sport. Free keeps up to 20 saved games. Premium has no limit.</p>
                 </div>
-                <div class="x-card">
+                <div>
                     <h3>Development trends</h3>
                     <p>Watch your numbers move across the season: tackles up, turnovers down, trend indicators on every athleticism metric. Real improvement, made visible.</p>
                 </div>
-                <div class="x-card">
+                <div>
                     <h3>Training focus, from real games</h3>
                     <p>Premium&rsquo;s AI training recommendations read your season story and tell you what to work on next, built from your actual games rather than generic drills.</p>
                 </div>
             </div>
-            <div class="train-block">
-                <div class="x-section-head x-section-head--center">
-                    <p class="x-eyebrow">Train it</p>
-                    <h3 class="x-display x-display--md">Then work on what the numbers show</h3>
-                    <p class="x-lede">Test yourself, set a goal and see your progress. Free covers the 14 fitness tests with age and sex benchmarking, your Development Plan, the drill and play libraries, and a Training Program you build and log yourself. <span class="x-tier x-tier--premium">Premium</span> adds AI training recommendations, the full run drill library and PB cards.</p>
+        </div>
+    </section>
+
+    <section class="x-section x-section--end">
+        <div class="x-container x-split">
+            <div class="x-local-train">
+                <p class="x-eyebrow">Train it</p>
+                <h2 class="x-display x-display--md">Then work on what the numbers show</h2>
+                <p class="x-lede">Test yourself, set a goal and see your progress. Free covers the 14 fitness tests with age and sex benchmarking, your Development Plan, the drill and play libraries, and a Training Program you build and log yourself. <span class="x-tier">Premium</span> adds AI training recommendations, the full run drill library and PB cards.</p>
+                <div class="x-legend" aria-label="Session types">
+                    <span><i class="x-swatch x-swatch--game"></i>Game</span>
+                    <span><i class="x-swatch x-swatch--training"></i>Training</span>
+                    <span><i class="x-swatch x-swatch--workout"></i>Workout</span>
+                    <span><i class="x-swatch x-swatch--mixed"></i>Mixed</span>
                 </div>
-                <div class="train-shots">
-                    <!-- ASSET NEEDED: A-01 images/train/measure-chart-goal.webp. Measure trend chart with goal line (iPhone, webp 800x1731). Replace the Measure input form below when it lands. -->
-                    <figure class="x-shot x-shot--phone">
-                        <div class="x-shot__frame"><img src="/images/measureview.webp" width="800" height="1731" loading="lazy" alt="ScorX Measure tab with fields to log results such as 10m sprint, standing jump height and 2km run"></div>
-                        <figcaption class="x-shot__cap">Log your results in Measure</figcaption>
-                    </figure>
-                    <figure class="x-shot x-shot--phone">
-                        <div class="x-shot__frame"><img src="/images/drillcreator.png" width="1170" height="2532" loading="lazy" alt="ScorX drill editor showing an AFL oval with cones, players and a ball, with a Save Drill button"></div>
-                        <figcaption class="x-shot__cap">Build and save your own drills</figcaption>
-                    </figure>
-                    <figure class="x-shot x-shot--phone">
-                        <!-- ASSET NEEDED: A-04 images/train/development-plan.webp. Development Plan overview with BHAG, 3 skills with 2 drills each, outcome goal and S&C goal (iPhone, webp 800x1731). -->
-                        <div class="x-shot__slot">Screenshot coming soon</div>
-                        <figcaption class="x-shot__cap">Plan your skills and goals</figcaption>
-                    </figure>
-                </div>
-                <div class="home-center">
-                    <a href="/train.html" class="x-btn x-btn--ghost">See how training works</a>
+                <div class="x-pb-row"><span class="x-badge-pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg> New PB</span>Every new best gets a PB tag, free.</div>
+                <div class="x-local-links">
+                    <a href="/train.html" class="x-link">See how training works</a>
+                    <a href="/athletes.html" class="x-link">See athlete stats &amp; development plans</a>
                 </div>
             </div>
-            <div class="home-center">
-                <a href="/athletes.html" class="x-btn x-btn--ghost">See athlete stats &amp; development plans</a>
+            <div class="x-pair">
+                <!-- ASSET NEEDED: A-01 images/train/measure-chart-goal.webp. Measure trend chart with goal line (iPhone, webp 800x1731). Replace the Measure input form below when it lands. -->
+                <figure class="x-local-fig">
+                    <div class="x-device"><img src="/images/measureview.webp" width="800" height="1731" loading="lazy" alt="ScorX Measure tab with fields to log results such as 10m sprint, standing jump height and 2km run"></div>
+                    <figcaption class="x-cap">Log your results in Measure</figcaption>
+                </figure>
+                <figure class="x-local-fig">
+                    <div class="x-device"><img src="/images/drillcreator.png" width="1170" height="2532" loading="lazy" alt="ScorX drill editor showing an AFL oval with cones, players and a ball, with a Save Drill button"></div>
+                    <figcaption class="x-cap">Build and save your own drills</figcaption>
+                </figure>
+                <!-- ASSET NEEDED: A-04 images/train/development-plan.webp. Development Plan overview with BHAG, 3 skills with 2 drills each, outcome goal and S&C goal (iPhone, webp 800x1731). Caption: Plan your skills and goals -->
             </div>
         </div>
     </section>
 
-    <!-- FREE REASSURANCE -->
+    <div class="x-band"></div>
+
+    <!-- GROUP 4: pricing, coaches, fair question, FAQ -->
     <section class="x-section">
-        <div class="x-container x-container--narrow">
-            <div class="x-card free-card">
+        <div class="x-container x-local-price">
+            <div class="x-local-price__copy">
                 <p class="x-eyebrow">Pricing</p>
                 <h2 class="x-display x-display--md">ScorX Free: <em>$0 forever.</em></h2>
-                <p>No credit card. Up to 5 teams, 25 players in total and 20 saved games. Premium removes the limits and starts with a 30-day free trial, no card required.</p>
-                <a href="/pricing.html" class="x-btn x-btn--ghost">Compare Free and Premium</a>
-                <p class="home-note" style="margin-top: 16px;">Comparing apps? <a class="x-link" href="/compare.html">See ScorX vs GameChanger, TeamSnap, Spond and Rookie Me</a></p>
+                <p class="x-lede">No credit card. Up to 5 teams, 25 players in total and 20 saved games. Premium removes the limits and starts with a 30-day free trial, no card required.</p>
+            </div>
+            <div class="x-local-price__side">
+                <div class="x-stat-row x-stat-row--2">
+                    <div class="x-stat"><span class="x-stat__label">ScorX Free</span><span class="x-stat__value">$0</span></div>
+                    <div class="x-stat"><span class="x-stat__label">ScorX Premium</span><span class="x-stat__value">A$4.99<small>/month</small></span></div>
+                </div>
+                <div><a href="/pricing.html" class="x-btn x-btn--secondary">Compare Free and Premium</a></div>
+                <p class="x-sub">Comparing apps? <a class="x-link x-local-inline-link" href="/compare.html">See ScorX vs GameChanger, TeamSnap, Spond and Rookie Me</a></p>
             </div>
         </div>
     </section>
 
     <!-- COACHES -->
     <section class="x-section x-section--tight">
-        <div class="x-container x-container--narrow">
-            <p class="coach-line">Coach a team? <a class="x-link" href="/coaches.html">Free for coaches, up to 5 teams and 25 players in total &rarr;</a></p>
+        <div class="x-container">
+            <p class="x-local-coach">Coach a team? <a class="x-link" href="/coaches.html">Free for coaches, up to 5 teams and 25 players in total</a></p>
         </div>
     </section>
 
     <!-- OBJECTION HANDLING -->
-    <section class="x-section x-section--tint">
+    <section class="x-section">
         <div class="x-container">
-            <div class="x-section-head x-section-head--center">
+            <div class="x-section-head">
                 <p class="x-eyebrow">Fair question</p>
                 <h2 class="x-display x-display--md">"Isn't this just <em>more pressure?</em>"</h2>
                 <p class="x-lede">Here's the honest answer.</p>
             </div>
-            <div class="x-card-grid x-card-grid--3">
-                <div class="x-card">
+            <div class="x-grid x-grid--3">
+                <div>
                     <h3>Developing, not monitoring</h3>
                     <p>ScorX isn't about being watched. It's your own record, there to help you get better. The data is for your development, and it's yours to share or keep.</p>
                 </div>
-                <div class="x-card">
+                <div>
                     <h3>Celebrating, not comparing</h3>
                     <p>Cards measure you against one person: yourself last month. There are no leaderboards and no comparing with teammates, just your own progress, worth sharing.</p>
                 </div>
-                <div class="x-card">
+                <div>
                     <h3>You're already putting in the work</h3>
                     <p>You haven't missed a training or a game all season. ScorX makes sure all that effort adds up to something you can look back on.</p>
                 </div>
@@ -552,57 +495,59 @@ body.home-v2 .closer__trust li { font-size: 14px; font-weight: 600; color: rgba(
     </section>
 
     <!-- FAQ -->
-    <section class="x-section">
+    <section class="x-section x-section--end">
         <div class="x-container x-container--narrow">
             <div class="x-section-head">
                 <p class="x-eyebrow">FAQ</p>
                 <h2 class="x-display x-display--md">Frequently asked questions</h2>
             </div>
+            <div class="x-faq-list">
             {% include faq.html variant="x" %}
-        </div>
-    </section>
-
-    <!-- CLOSER -->
-    <section class="x-section x-section--tight" id="download">
-        <div class="x-container">
-            <div class="closer">
-                <h2 class="x-display">Every athlete deserves to see how far they've come.</h2>
-                <p>Start your record today. Free on the App Store.</p>
-                <a class="closer__badge" href="https://apps.apple.com/au/app/scorx/id6753859833?ct=download-section&amp;mt=8" target="_blank" rel="noopener">
-                    <img src="/images/app-store-badge.svg" width="120" height="40" alt="Download on the App Store" loading="lazy">
-                </a>
-                <ul class="closer__trust">
-                    <li>Free to download and score</li>
-                    <li>No ads. We never sell your data. Data collection is opt-in and only used to improve the app.</li>
-                    <li>Works offline everywhere</li>
-                    <li>Built in Australia for community sport</li>
-                </ul>
             </div>
         </div>
     </section>
 
-    <!-- LATEST FROM THE BLOG -->
-    <section class="x-section home-blog">
+    <div class="x-band"></div>
+
+    <!-- GROUP 5: blog, closer -->
+    <section class="x-section">
         <div class="x-container">
             <div class="x-section-head">
                 <p class="x-eyebrow">The ScorX Sideline</p>
                 <h2 class="x-display x-display--md">Latest from the blog</h2>
                 <p class="x-lede">Practical guides and performance insights on junior athlete development, for athletes, parents and coaches.</p>
             </div>
-            <div class="x-card-grid x-card-grid--3">
+            <div class="x-grid x-grid--3">
                 {% for post in site.posts limit:3 %}
-                <article class="x-card">
+                <article>
                     {% if post.category %}<p class="x-eyebrow">{{ post.category }}</p>{% endif %}
                     <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
-                    <p>{{ post.excerpt | strip_html | truncatewords: 28 }}</p>
-                    <a href="{{ post.url }}" class="x-link">Read more &rarr;</a>
-                    <div class="home-blog__meta">{{ post.date | date: "%-d %B %Y" }}{% if post.read_time %} &middot; {{ post.read_time }} min read{% endif %}</div>
+                    <p>{{ post.description | default: post.excerpt | strip_html | strip }}</p>
+                    <a href="{{ post.url }}" class="x-link">Read more</a>
+                    <p class="x-cap">{{ post.date | date: "%-d %B %Y" }}{% if post.read_time %} &middot; {{ post.read_time }} min read{% endif %}</p>
                 </article>
                 {% endfor %}
             </div>
-            <div class="home-center">
-                <a href="/blog/" class="x-btn x-btn--ghost">View all posts</a>
+            <div class="x-section-foot">
+                <a href="/blog/" class="x-btn x-btn--secondary">View all posts</a>
             </div>
+        </div>
+    </section>
+
+    <!-- CLOSER -->
+    <section class="x-section x-section--end" id="download">
+        <div class="x-container x-local-closer">
+            <h2 class="x-display x-display--md">Every athlete deserves to see how far they've come.</h2>
+            <p class="x-lede">Start your record today. Free on the App Store.</p>
+            <a class="x-local-badge" href="https://apps.apple.com/au/app/scorx/id6753859833?ct=download-section&amp;mt=8" target="_blank" rel="noopener">
+                <img src="/images/app-store-badge.svg" width="120" height="40" alt="Download on the App Store" loading="lazy">
+            </a>
+            <ul class="x-ticks">
+                <li>Free to download and score</li>
+                <li>No ads. We never sell your data. Data collection is opt-in and only used to improve the app.</li>
+                <li>Works offline everywhere</li>
+                <li>Built in Australia for community sport</li>
+            </ul>
         </div>
     </section>
     </main>
@@ -622,7 +567,7 @@ body.home-v2 .closer__trust li { font-size: 14px; font-weight: 600; color: rgba(
                 el.setAttribute('data-device', 'ios');
                 el.innerHTML =
                     '<a href="https://apps.apple.com/au/app/scorx/id6753859833?ct=hero&amp;mt=8" class="x-btn x-btn--primary" target="_blank" rel="noopener">Download free on the App Store</a>' +
-                    '<a href="/card/?src=hero" class="x-btn x-btn--ghost x-btn--sm">Or try it first: make a free card</a>';
+                    '<a href="/card/?src=hero" class="x-btn x-btn--secondary x-btn--compact">Or try it first: make a free card</a>';
             } else {
                 el.setAttribute('data-device', 'android');
                 el.innerHTML = '<a href="/card/?src=hero" class="x-btn x-btn--primary">Make a free card now</a>';

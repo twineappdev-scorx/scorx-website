@@ -1,50 +1,37 @@
-/* Train page (/train.html). Scoped under body.train-page, built on tokens.css and components.css.
-   .x-section-head, .x-faq and .closer base rules live in components.css. */
-body.train-page { background: var(--canvas); color: var(--ink); font-family: var(--font-text); overflow-x: clip; }
-body.train-page .x-section { padding: 48px 0; }
-body.train-page .x-section--tight { padding: 32px 0; }
-body.train-page p { color: var(--mid); font-size: 16px; line-height: 1.6; }
-body.train-page .x-display, body.train-page .x-card h3, body.train-page .x-card h2 { text-transform: none; }
-body.train-page .x-lede { color: var(--mid); font-size: clamp(16px, 4.2vw, 18px); margin-bottom: 18px; }
-body.train-page a.x-btn--primary, body.train-page a.x-btn--primary:hover { color: #0F2A44; }
+/* Train page and Training Program page (/train.html, /training-program-app.html).
+   Spec v1.1: flat, no shadows, teal only on links and buttons. Loads after components.css; core.css loads after this. */
+.x-local-btns { margin-bottom: 4px; }
+.tr-legend { font-size: 15px; color: var(--text-2); display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 16px 0 0; }
 
-.tr-hero { padding: 96px 0 32px !important; }
-.tr-hero .x-display { font-size: clamp(30px, 8vw, 56px); margin-bottom: 14px; max-width: 820px; }
-.tr-hero .x-lede { max-width: 640px; }
-.tr-hero__cta { max-width: 360px; margin-bottom: 14px; }
-.tr-legend { font-size: 14px !important; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.tr-split { display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.tr-split:not(:has(.tr-media)) .tr-copy { max-width: 68ch; }
+.tr-copy { min-width: 0; }
+.tr-copy .x-lede { max-width: 62ch; }
+.tr-media { display: grid; gap: 24px; justify-items: center; align-content: start; min-width: 0; }
+.tr-media .x-device { max-width: 240px; }
+.tr-media--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.tr-media--pair .x-local-fig, .tr-media .x-local-fig { width: 100%; }
+.tr-media .x-local-fig .x-device { width: 100%; }
 
-.tr-split { display: grid; gap: 28px; grid-template-columns: 1fr; align-items: center; }
-.tr-copy .x-display { margin-bottom: 12px; }
-.tr-media { display: flex; flex-direction: column; gap: 22px; align-items: center; }
 .tr-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-.tr-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--ink); font-size: 16px; line-height: 1.5; }
-.tr-list .x-tier { flex: 0 0 auto; margin-top: 2px; min-width: 70px; justify-content: center; }
-.tr-note { margin-top: 16px; font-size: 14px !important; }
+.tr-list li { display: flex; gap: 12px; align-items: flex-start; color: var(--text); font-size: 15px; line-height: 1.5; }
+.tr-list .x-tier { flex: 0 0 auto; margin-top: 1px; min-width: 70px; justify-content: center; }
+.tr-note { margin-top: 16px; font-size: 15px; color: var(--text-2); }
+.tr-safety { border-top: var(--row-line) solid var(--divider); padding-top: 24px; }
+.tr-safety h2 { font-size: clamp(22px, 3vw, 34px); margin: 0 0 8px; }
+.tr-safety p:last-child { margin: 0; color: var(--text-2); }
 
-.tr-safety h2 { font-family: var(--font-display); font-size: 22px; margin: 0 0 8px; color: var(--ink); }
-body.train-page .tr-safety p:last-child { margin: 0; color: var(--ink); }
-
-
-body.train-page .closer p { color: rgba(248, 249, 250, 0.78); }
-body.train-page .closer__trust li { font-size: 14px; font-weight: 600; color: rgba(248, 249, 250, 0.85); }
-
-@media (min-width: 560px) {
-  .tr-media--pair { flex-direction: row; align-items: flex-start; justify-content: center; }
-  .tr-media--pair .x-shot { max-width: 240px; margin: 0; }
-}
 @media (min-width: 900px) {
-  body.train-page .x-section { padding: 72px 0; }
-  .tr-hero { padding: 128px 0 40px !important; }
-  .tr-split { grid-template-columns: 1fr 1fr; gap: 56px; }
+  .tr-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; }
+  .tr-split:not(:has(.tr-media)) { grid-template-columns: minmax(0, 1fr); }
   .tr-split--alt .tr-copy { order: 2; }
 }
 
-/* Training Program page (/training-program-app.html): tier table. Small block, no existing table component fits. */
+/* Training Program page: tier table, hairline rows */
 .tp-table-wrap { overflow-x: auto; }
 .tp-table { width: 100%; border-collapse: collapse; font-size: 15px; }
 .tp-table__cap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.tp-table th, .tp-table td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line-strong, #D2DCE2); vertical-align: middle; }
-.tp-table th { color: var(--ink); font-weight: 700; }
-.tp-table td { color: var(--ink); line-height: 1.45; }
+.tp-table th, .tp-table td { text-align: left; padding: 14px 12px 14px 0; border-bottom: var(--row-line) solid var(--divider); vertical-align: middle; }
+.tp-table th { color: var(--text); font-weight: 600; }
+.tp-table td { color: var(--text-2); line-height: 1.45; }
 .tp-table td:last-child, .tp-table th:last-child { width: 1%; white-space: nowrap; }

@@ -15,22 +15,7 @@ permalink: /coaches.html
     <link rel="stylesheet" href="./css/tokens.css">
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/components.css">
-    <style>
-        /* WP-6 coaches layout (page-scoped) */
-        .wp6-plans { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; max-width: 1000px; margin: 0 auto; }
-        .wp6-plan { background: #fff; border: 1px solid rgba(15, 42, 68, 0.12); border-radius: 20px; padding: 1.75rem; }
-        .wp6-plan h2, .wp6-plan h3 { margin: 0.75rem 0 0.75rem; }
-        .wp6-plan p { margin: 0 0 0.75rem; }
-        .wp6-plan .feature-list { margin-bottom: 0; }
-        .wp6-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; justify-items: center; margin-top: 2rem; }
-        .wp6-limits { max-width: 1000px; margin: 1.5rem auto 0; text-align: center; }
-        .feature-detail-image .x-shot__frame img { max-width: none; box-shadow: none; transform: none; }
-        .feature-detail-image .x-shot__frame img:hover { transform: none; box-shadow: none; }
-        .section-dark .x-shot__cap { color: rgba(255, 255, 255, 0.78); }
-        @media (min-width: 768px) {
-            .wp6-plans, .wp6-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        }
-    </style>
+    <link rel="stylesheet" href="./css/pages/core.css">
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon32.png">
@@ -154,28 +139,27 @@ permalink: /coaches.html
 <body>
 {% include site-header.html active="coaches" %}
 
-    <section class="hero hero-compact">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
-        <div class="hero-content">
-            <h1>ScorX for Coaches: Run Your Team and Plan Your Training</h1>
-            <p class="tagline">Scoring, match invitations, post-game triage, training plans and squad tests are free, for up to 5 teams, 25 players in total and 20 saved games. Premium lifts those limits and adds weekly AI training recommendations and voice stat recording.</p>
+<main>
+
+    <section class="x-section">
+        <div class="x-container x-local-pagehero">
+            <h1 class="x-display">ScorX for Coaches: Run Your Team and Plan Your Training</h1>
+            <p class="x-lede">Scoring, match invitations, post-game triage, training plans and squad tests are free, for up to 5 teams, 25 players in total and 20 saved games. Premium lifts those limits and adds weekly AI training recommendations and voice stat recording.</p>
         </div>
     </section>
 
     <!-- FREE VS PREMIUM -->
-    <section id="free-and-premium">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section x-section--end" id="free-and-premium">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>What Is Free and What Is Premium</h2>
-                <p class="section-subtitle">The coach dashboard is free. The weekly AI recommendations on top of it are the Premium part.</p>
+                <p class="x-lede">The coach dashboard is free. The weekly AI recommendations on top of it are the Premium part.</p>
             </div>
-            <div class="wp6-plans">
-                <div class="wp6-plan">
+            <div class="x-grid x-grid--2">
+                <div class="x-local-plan">
                     <span class="x-tier x-tier--free">Free</span>
                     <h3>ScorX Free</h3>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li>Live scoring, stats and full offline use</li>
                         <li>Match invitations and shared stat recording</li>
                         <li>Rotations and playing time, on iPad</li>
@@ -188,10 +172,10 @@ permalink: /coaches.html
                     </ul>
                     <p><strong>Limits:</strong> up to 5 teams, 25 players in total and 20 saved games.</p>
                 </div>
-                <div class="wp6-plan">
-                    <span class="x-tier x-tier--premium">Premium</span>
+                <div class="x-local-plan">
+                    <span class="x-tier x-local-tier-premium">Premium</span>
                     <h3>ScorX Premium</h3>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>Weekly AI training recommendations</strong> built from your team's match data and player reflections</li>
                         <li>Voice stat recording (team sports, iOS 26 or later)</li>
                         <li>No limit on teams, players or saved games</li>
@@ -204,15 +188,17 @@ permalink: /coaches.html
         </div>
     </section>
 
-    <!-- TEAM & ROSTER MANAGEMENT -->
-    <section>
-        <div class="section-inner">
+    <div class="x-band"></div>
 
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+    <!-- TEAM & ROSTER MANAGEMENT -->
+    <section class="x-section">
+        <div class="x-container">
+
+            <div class="x-split x-local-detail">
+                <div class="x-local-detail__copy">
                     <h2>Team &amp; Roster Management</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>Up to 5 teams on Free</strong> — create and manage the teams you run across seasons</li>
                         <li><strong>Up to 25 players in total on Free</strong> — add each player with name, jersey number, and position</li>
                         <li><strong>Player profiles</strong> — date of birth, position history, and contact details per player</li>
@@ -220,17 +206,17 @@ permalink: /coaches.html
                         <li>Premium removes the team, player and saved game limits. <a href="#squad-import">Import your squad from a spreadsheet</a> to set a team up faster</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <img src="./images/Teamtabview.webp" width="800" height="1731" alt="Team roster showing player list with jersey numbers and positions" loading="lazy" />
+                <div class="x-local-detail__media">
+                    <div class="x-device"><img src="./images/Teamtabview.webp" width="800" height="1731" alt="Team roster showing player list with jersey numbers and positions" loading="lazy" /></div>
                 </div>
             </div>
 
             <!-- MATCH INVITATIONS -->
-            <div class="feature-detail reverse">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail x-local-detail--reverse">
+                <div class="x-local-detail__copy">
                     <h2>Match Invitations</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>Invite parents directly</strong> — send a match invitation to each player's family before game day</li>
                         <li><strong>Attendance confirmation</strong> — parents confirm or decline when accepting; coaches see a real-time headcount before the game</li>
                         <li><strong>Parent stat recording</strong> — parents record their own child's stats during the game; the coach sees the full team view in real time</li>
@@ -238,21 +224,16 @@ permalink: /coaches.html
                         <li>Declining an invitation automatically cancels all game prep notifications for that match</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <figure class="x-shot x-shot--phone">
-                        <!-- ASSET NEEDED: coach-match-invite: iPhone, match invitation screen with player list, invite status and attendance. webp 800x1731. The previous image file never existed in /images/. -->
-                        <div class="x-shot__slot">Screenshot coming soon</div>
-                        <figcaption class="x-shot__cap">Match invitations: invite status and attendance.</figcaption>
-                    </figure>
-                </div>
+                <!-- ASSET NEEDED: coach-match-invite: iPhone, match invitation screen with player list, invite status and attendance. webp 800x1731. The previous image file never existed in /images/. -->
+                
             </div>
 
             <!-- GAME DAY -->
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail">
+                <div class="x-local-detail__copy">
                     <h2>Game Day — Live Scoring &amp; Stats</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>Live score tracking</strong> — real-time team scores with sport-specific scoring rules (goals, tries, sets, rally points)</li>
                         <li><strong>Sport-specific stat categories</strong> — AFL: goals, behinds, marks, tackles, disposals; Basketball: field goals, three-pointers, free throws, rebounds, assists; and equivalents for all 16 sports</li>
                         <li><strong>100+ configurable activities</strong> — customise which stats are tracked per sport per team</li>
@@ -262,17 +243,17 @@ permalink: /coaches.html
                         <li>Works fully offline — no internet required at the ground</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <img src="./images/Gametime.webp" width="800" height="1731" alt="Live game scoring view showing real-time team scores and player stat totals" loading="lazy" />
+                <div class="x-local-detail__media">
+                    <div class="x-device"><img src="./images/Gametime.webp" width="800" height="1731" alt="Live game scoring view showing real-time team scores and player stat totals" loading="lazy" /></div>
                 </div>
             </div>
 
             <!-- ROTATIONS & PLAYING TIME -->
-            <div class="feature-detail reverse">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail x-local-detail--reverse">
+                <div class="x-local-detail__copy">
                     <h2>Player Rotations &amp; Playing Time</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>iPad only:</strong> rotations and time played are on iPad Team Mode, not iPhone</li>
                         <li><strong>Position management</strong> — assign positions before and during the game</li>
                         <li><strong>Rotation tracking</strong> — record interchange events as they happen throughout the game</li>
@@ -282,45 +263,40 @@ permalink: /coaches.html
                         <li>Cross-reference playing time against performance stats to identify load management patterns</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <figure class="x-shot x-shot--phone">
-                        <!-- ASSET NEEDED: coach-rotations: iPhone, rotation screen with playing time percentages and interchange history. webp 800x1731. The previous image file never existed in /images/. -->
-                        <div class="x-shot__slot">Screenshot coming soon</div>
-                        <figcaption class="x-shot__cap">Rotations and playing time.</figcaption>
-                    </figure>
-                </div>
+                <!-- ASSET NEEDED: coach-rotations: iPhone, rotation screen with playing time percentages and interchange history. webp 800x1731. The previous image file never existed in /images/. -->
+                
             </div>
 
             <!-- POST-GAME TRIAGE -->
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail">
+                <div class="x-local-detail__copy">
                     <h2>Post-Game Triage Dashboard</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>Aggregated self-assessment data</strong> — after players submit their post-game reflections, the coach sees team-wide patterns at a glance</li>
                         <li><strong>Data coverage indicator</strong> — shows how many players have submitted (e.g. "8 of 14 players submitted") so you can follow up with those who haven't</li>
                         <li><strong>What to work on this week</strong> — the struggle areas your players flag most often, as a ranked list. It comes from post-game triage, not from the session planner, so it shows what players reported after the game. Build the session in <a href="#plan-your-training">Plan your training</a></li>
                         <li><strong>Individual player flags</strong> — players with multiple struggle signals highlighted for one-on-one attention</li>
                         <li><strong>Historical context</strong> — identifies whether a struggle is recurring across multiple games or first appearing this week</li>
-                        <li style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 0.75rem; margin-top: 0.5rem;"><strong>Weekly AI training recommendations</strong> <span class="x-tier x-tier--premium">Premium</span> — an AI-generated weekly training focus based on actual match data and player self-assessments; specific to what your team did last Saturday, not generic drills</li>
+                        <li><strong>Weekly AI training recommendations</strong> <span class="x-tier x-local-tier-premium">Premium</span> — an AI-generated weekly training focus based on actual match data and player self-assessments; specific to what your team did last Saturday, not generic drills</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <figure class="x-shot x-shot--ipad">
-                        <div class="x-shot__frame">
+                <div class="x-local-detail__media">
+                    <figure class="x-local-fig x-local-fig--ipad">
+                        <div class="x-device x-device--ipad">
                             <img src="./images/ipad/dashboard_ipad.png" width="2048" height="2732" loading="lazy" alt="Team triage dashboard on iPad with Current Game, Season View and Trends tabs, data coverage and player status">
                         </div>
-                        <figcaption class="x-shot__cap">The triage dashboard on iPad.</figcaption>
+                        <figcaption class="x-cap">The triage dashboard on iPad.</figcaption>
                     </figure>
                 </div>
             </div>
 
             <!-- PERCEPTION VS REALITY -->
-            <div class="feature-detail reverse">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail x-local-detail--reverse">
+                <div class="x-local-detail__copy">
                     <h2>Perception vs Reality Analysis</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li>Compare each player's self-assessed performance against their actual recorded statistics</li>
                         <li>Identify players who <strong>overestimate their performance</strong> — a player thinks they played well but the data disagrees</li>
                         <li>Identify players who <strong>undervalue genuine strengths</strong> — confidence gaps that need reinforcing</li>
@@ -329,87 +305,82 @@ permalink: /coaches.html
                         <li>Build athlete self-awareness as a skill alongside technical development</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <figure class="x-shot x-shot--phone">
-                        <!-- ASSET NEEDED: coach-perception-reality: iPhone, Perception vs Reality chart comparing self-assessment to recorded stats. webp 800x1731. The previous image file never existed in /images/. -->
-                        <div class="x-shot__slot">Screenshot coming soon</div>
-                        <figcaption class="x-shot__cap">Perception vs Reality.</figcaption>
-                    </figure>
-                </div>
+                <!-- ASSET NEEDED: coach-perception-reality: iPhone, Perception vs Reality chart comparing self-assessment to recorded stats. webp 800x1731. The previous image file never existed in /images/. -->
+                
             </div>
 
         </div>
     </section>
 
     <!-- PLAN YOUR TRAINING -->
-    <section id="plan-your-training">
-        <div class="section-inner">
+    <section class="x-section" id="plan-your-training">
+        <div class="x-container">
 
-            <div class="section-title">
+            <div class="x-section-head">
                 <h2>Plan Your Training</h2>
-                <p class="section-subtitle">Plays, drills, Training Sessions and Run Session are all free, and they sit in Coach Tools in the Team tab. Athletes can also enter your program by hand in their own Training Program and run it. ScorX doesn't connect to coach platforms.</p>
+                <p class="x-lede">Plays, drills, Training Sessions and Run Session are all free, and they sit in Coach Tools in the Team tab. Athletes can also enter your program by hand in their own Training Program and run it. ScorX doesn't connect to coach platforms.</p>
             </div>
 
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail">
+                <div class="x-local-detail__copy">
                     <h2>Plays and Drills</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>Drill Library and Drill Animator</strong> — build and animate drills (AFL drills, plus running drills for every sport), then save and import them</li>
                         <li><strong>Play Library and Play Animator</strong> — build and animate plays, then save and import them</li>
                         <li><strong>Favourite drills</strong> — keep the ones you reach for every week</li>
                         <li><strong>Injury prevention and general programs</strong> — ready to use alongside your own drills</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <figure class="x-shot x-shot--phone">
-                        <div class="x-shot__frame">
+                <div class="x-local-detail__media">
+                    <figure class="x-local-fig">
+                        <div class="x-device">
                             <img src="./images/teamtabcoach.png" width="1170" height="2532" loading="lazy" alt="Coach Tools with My Coach Code, Player Analytics, Team Insights and Training, Play Library, Drill Library and Training Sessions">
                         </div>
-                        <figcaption class="x-shot__cap">Coach Tools in the Team tab.</figcaption>
+                        <figcaption class="x-cap">Coach Tools in the Team tab.</figcaption>
                     </figure>
                 </div>
             </div>
 
-            <div class="feature-detail reverse">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail x-local-detail--reverse">
+                <div class="x-local-detail__copy">
                     <h2>Training Sessions and Run Session</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>Training Sessions</strong> — build a session plan from your drills and rotations</li>
                         <li><strong>Run Session</strong> — run the session on the day with beep pacing</li>
                         <li>Exporting a session as a PDF is part of ScorX Premium</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <figure class="x-shot x-shot--phone">
+                <div class="x-local-detail__media">
+                    <figure class="x-local-fig">
                         <!-- ASSET NEEDED: A-11 images/train/run-session.webp. iPhone, Run Session mid-run with beep pacing, current drill, countdown and next drill. webp 800x1731. Until it lands, sessioneditor.png shows the session editor. -->
-                        <div class="x-shot__frame">
+                        <div class="x-device">
                             <img src="./images/sessioneditor.png" width="1170" height="2532" loading="lazy" alt="My session with an Envelope drill and a Rotation of 20m sprint and shuttle sprints, plus Edit Session and Record Session buttons">
                         </div>
-                        <figcaption class="x-shot__cap">A Training Session in the editor.</figcaption>
+                        <figcaption class="x-cap">A Training Session in the editor.</figcaption>
                     </figure>
                 </div>
             </div>
 
-            <div class="feature-detail" id="test-your-squad">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail" id="test-your-squad">
+                <div class="x-local-detail__copy">
                     <h2>Test Your Squad</h2>
                     <p><span class="x-tier x-tier--free">Free</span></p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li><strong>Assign a drill or fitness test</strong> to your squad, then see the team results in one place</li>
                         <li><strong>Run drills:</strong> the Beep Test, 800m time trial and 2km time trial are free</li>
                         <li><strong>Age and sex benchmarking</strong> is free, so you can see where each player sits</li>
-                        <li>The full run drill library (sprint and interval drills) and custom run drills are <span class="x-tier x-tier--premium">Premium</span></li>
+                        <li>The full run drill library (sprint and interval drills) and custom run drills are <span class="x-tier x-local-tier-premium">Premium</span></li>
                     </ul>
                     <!-- ASSET NEEDED: A-16 images/train/coach-assign-drill.webp (assign a drill to Demo Hawks U14) and A-17 images/train/team-results.webp (squad results for a run drill). iPhone, webp 800x1731. Stopgap below is traintabview.webp. -->
                 </div>
-                <div class="feature-detail-image">
-                    <figure class="x-shot x-shot--phone">
-                        <div class="x-shot__frame">
+                <div class="x-local-detail__media">
+                    <figure class="x-local-fig">
+                        <div class="x-device">
                             <img src="./images/traintabview.webp" width="800" height="1731" loading="lazy" alt="Train tab with a training goal card and running drills such as the 10m sprint and standing jump height">
                         </div>
-                        <figcaption class="x-shot__cap">Run drills in the Train tab.</figcaption>
+                        <figcaption class="x-cap">Run drills in the Train tab.</figcaption>
                     </figure>
                 </div>
             </div>
@@ -418,33 +389,33 @@ permalink: /coaches.html
     </section>
 
     <!-- IPAD TEAM MODE -->
-    <section id="ipad-team-mode">
-        <div class="section-inner">
+    <section class="x-section" id="ipad-team-mode">
+        <div class="x-container">
 
-            <div class="section-title">
+            <div class="x-section-head">
                 <h2>iPad Team Mode</h2>
-                <p class="section-subtitle">A bigger screen for game-day planning, with a magnet board and lineup planning. Free.</p>
+                <p class="x-lede">A bigger screen for game-day planning, with a magnet board and lineup planning. Free.</p>
             </div>
 
-            <div class="wp6-plan" style="max-width: 1000px; margin: 0 auto;">
+            <div class="x-local-plan">
                 <span class="x-tier x-tier--free">Free</span>
-                <ul class="feature-list">
+                <ul class="x-ticks x-local-list">
                     <li><strong>Plan Mode, step 1:</strong> plan your lineup, with on-field positions and the interchange</li>
                     <li><strong>Plan Mode, step 2:</strong> configure the statistics you want to record for the game</li>
                     <li>Then score the game on the same iPad</li>
                 </ul>
-                <div class="wp6-pair">
-                    <figure class="x-shot x-shot--ipad">
-                        <div class="x-shot__frame">
+                <div class="x-local-pair">
+                    <figure class="x-local-fig x-local-fig--ipad">
+                        <div class="x-device x-device--ipad">
                             <img src="./images/ipad/lineup_ipad.png" width="2048" height="2732" loading="lazy" alt="iPad Plan Mode, step 1 of 2, Plan Your Lineup, showing on-field positions and the interchange">
                         </div>
-                        <figcaption class="x-shot__cap">Step 1: plan your lineup.</figcaption>
+                        <figcaption class="x-cap">Step 1: plan your lineup.</figcaption>
                     </figure>
-                    <figure class="x-shot x-shot--ipad">
-                        <div class="x-shot__frame">
+                    <figure class="x-local-fig x-local-fig--ipad">
+                        <div class="x-device x-device--ipad">
                             <img src="./images/ipad/gameplan_ipad.png" width="2048" height="2732" loading="lazy" alt="iPad Plan Mode, step 2 of 2, Configure Statistics">
                         </div>
-                        <figcaption class="x-shot__cap">Step 2: configure the statistics.</figcaption>
+                        <figcaption class="x-cap">Step 2: configure the statistics.</figcaption>
                     </figure>
                 </div>
                 <!-- ASSET NEEDED: A-24 images/features/ipad-magnet-board.webp. iPad, magnet board with 18 player tokens on an AFL oval during lineup planning. webp 1200x1600 portrait or 1600x1200 landscape. lineup_ipad.png is a lineup list, not the magnet board. -->
@@ -454,23 +425,23 @@ permalink: /coaches.html
     </section>
 
     <!-- VOICE AND SQUAD IMPORT -->
-    <section id="squad-import">
-        <div class="section-inner">
+    <section class="x-section x-section--end" id="squad-import">
+        <div class="x-container">
 
-            <div class="section-title">
+            <div class="x-section-head">
                 <h2>Set Up Faster, Record Hands-Free</h2>
-                <p class="section-subtitle">Bring your squad in from a spreadsheet, and call stats out loud on game day.</p>
+                <p class="x-lede">Bring your squad in from a spreadsheet, and call stats out loud on game day.</p>
             </div>
 
-            <div class="wp6-plans">
-                <div class="wp6-plan">
+            <div class="x-grid x-grid--2">
+                <div class="x-local-plan">
                     <span class="x-tier x-tier--free">Free</span>
                     <h3>Import your squad from a PlayHQ export</h3>
                     <p>Import a team from a spreadsheet in .xlsx or .csv format, such as an export from PlayHQ, instead of typing each player in by hand.</p>
                     <!-- ASSET NEEDED: A-19 images/features/team-import.webp. iPhone, team import preview showing the parsed roster (12 to 18 generic names) and the confirm button, from a sample file. webp 800x1731 -->
                 </div>
-                <div class="wp6-plan">
-                    <span class="x-tier x-tier--premium">Premium</span>
+                <div class="x-local-plan">
+                    <span class="x-tier x-local-tier-premium">Premium</span>
                     <h3>Record stats by voice</h3>
                     <p>Call stats out loud instead of tapping them in. Voice stat recording works for team sports and needs iOS 26 or later.</p>
                     <!-- ASSET NEEDED: A-18 images/features/voice-recording.webp (and A-27 voice-recording.mp4). iPhone, iOS 26 or later, AFL live scoring with voice recording active and a confirmation visible. Premium account. webp 800x1731 -->
@@ -480,60 +451,62 @@ permalink: /coaches.html
         </div>
     </section>
 
+    <div class="x-band"></div>
+
     <!-- FEATURE SHOWCASE -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Built for grassroots coaches. Designed to grow with you.</h2>
-                <p class="section-subtitle" style="color: var(--scorx-off-white);">The essentials are free. Premium takes your team's development further.</p>
+                <p class="x-lede">The essentials are free. Premium takes your team's development further.</p>
             </div>
 
-            <div class="feature-demo">
-                <div class="feature-demo-text">
+            <div class="x-split x-local-detail">
+                <div class="x-local-detail__copy">
                     <h3>Record Every Game. Attribute Every Action.</h3>
                     <p>One-tap scoring with sport-specific rules. Every action is timestamped and attributed to the player who made it — whether you're recording alone on the sideline or parents are recording alongside you.</p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li>100+ sport-specific activities</li>
                         <li>Activity timeline per player</li>
                         <li>Full offline functionality</li>
                     </ul>
                 </div>
-                <div class="feature-demo-image">
-                    <img src="./images/game.webp" width="800" height="1731" alt="Live game scoring interface showing player stat attribution" loading="lazy" />
+                <div class="x-local-detail__media">
+                    <div class="x-device"><img src="./images/game.webp" width="800" height="1731" alt="Live game scoring interface showing player stat attribution" loading="lazy" /></div>
                 </div>
             </div>
 
-            <div class="feature-demo reverse">
-                <div class="feature-demo-text">
+            <div class="x-split x-local-detail x-local-detail--reverse">
+                <div class="x-local-detail__copy">
                     <h3>Post-Game: Know What to Work On Next</h3>
                     <p>The Triage Dashboard aggregates player reflections into actionable training priorities. No more guessing what the team needs. The data — from both stats and player feedback — tells you exactly what to address at Tuesday's session.</p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li>Team-wide struggle patterns</li>
                         <li>Individual player flags</li>
                         <li>Weekly AI training recommendations <em>(ScorX Premium)</em></li>
                     </ul>
                 </div>
-                <div class="feature-demo-image">
-                    <figure class="x-shot x-shot--ipad">
-                        <div class="x-shot__frame">
+                <div class="x-local-detail__media">
+                    <figure class="x-local-fig x-local-fig--ipad">
+                        <div class="x-device x-device--ipad">
                             <img src="./images/ipad/dashboard_ipad.png" width="2048" height="2732" loading="lazy" alt="Team triage dashboard on iPad with Current Game, Season View and Trends tabs, data coverage and player status">
                         </div>
                     </figure>
                 </div>
             </div>
 
-            <div class="feature-demo">
-                <div class="feature-demo-text">
+            <div class="x-split x-local-detail">
+                <div class="x-local-detail__copy">
                     <h3>Complete Game History. Season After Season.</h3>
                     <p>Every game is archived automatically. Search by player, date, or sport. Track how individuals and teams develop across the full season — and carry that history forward into the next.</p>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li>Automatic game archiving (up to 20 saved games on Free)</li>
                         <li>Season-long stat totals</li>
                         <li>iCloud sync across devices (Premium)</li>
                     </ul>
                 </div>
-                <div class="feature-demo-image">
-                    <img src="./images/gamehistoryview.webp" width="800" height="1731" alt="Game history archive showing past games with stats summary" loading="lazy" />
+                <div class="x-local-detail__media">
+                    <div class="x-device"><img src="./images/gamehistoryview.webp" width="800" height="1731" alt="Game history archive showing past games with stats summary" loading="lazy" /></div>
                 </div>
             </div>
 
@@ -541,43 +514,36 @@ permalink: /coaches.html
     </section>
 
     <!-- PREMIUM UPSELL -->
-    <section>
-        <div class="section-inner" style="max-width: 900px; margin: 0 auto;">
-            <div style="background: linear-gradient(135deg, var(--scorx-deep-navy) 0%, var(--scorx-navy-light) 100%); border-radius: 20px; padding: 3rem; border: 1px solid rgba(31,237,216,0.2); text-align: center;">
-                <p style="color: var(--scorx-bright-turquoise); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.75rem;">ScorX Premium</p>
-                <h2 style="color: white; margin-bottom: 1rem;">ScorX Premium for coaches</h2>
-                <p style="color: rgba(255,255,255,0.75); max-width: 620px; margin: 0 auto 2rem; line-height: 1.7;">The free tools, including the post-game triage dashboard, show what happened on Saturday. Premium adds weekly AI training recommendations built from your team's match data and player reflections, and lifts the team, player and saved game limits.</p>
-                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
-                    <div style="background: rgba(255,255,255,0.06); border-radius: 12px; padding: 1rem 1.5rem; border: 1px solid rgba(255,255,255,0.1); text-align: left; min-width: 200px;">
-                        <p style="color: var(--scorx-bright-turquoise); font-weight: 700; margin-bottom: 0.25rem;">AI Training Recommendations</p>
-                        <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin: 0;">Weekly focus grounded in your team's last game</p>
-                    </div>
-                    <div style="background: rgba(255,255,255,0.06); border-radius: 12px; padding: 1rem 1.5rem; border: 1px solid rgba(255,255,255,0.1); text-align: left; min-width: 200px;">
-                        <p style="color: var(--scorx-bright-turquoise); font-weight: 700; margin-bottom: 0.25rem;">Voice stat recording</p>
-                        <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin: 0;">Team sports, iOS 26 or later</p>
-                    </div>
-                    <div style="background: rgba(255,255,255,0.06); border-radius: 12px; padding: 1rem 1.5rem; border: 1px solid rgba(255,255,255,0.1); text-align: left; min-width: 200px;">
-                        <p style="color: var(--scorx-bright-turquoise); font-weight: 700; margin-bottom: 0.25rem;">A$4.99/month or A$49.99/year</p>
-                        <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin: 0;">30-day free trial, no card required.</p>
-                    </div>
-                </div>
-                <a href="./pricing.html" class="btn btn-primary"><span>See Premium pricing</span></a>
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
+                <p class="x-eyebrow">ScorX Premium</p>
+                <h2>ScorX Premium for coaches</h2>
+                <p class="x-lede">The free tools, including the post-game triage dashboard, show what happened on Saturday. Premium adds weekly AI training recommendations built from your team's match data and player reflections, and lifts the team, player and saved game limits.</p>
+            </div>
+            <div class="x-grid x-grid--3">
+                <div><h3>AI Training Recommendations</h3><p>Weekly focus grounded in your team's last game</p></div>
+                <div><h3>Voice stat recording</h3><p>Team sports, iOS 26 or later</p></div>
+                <div><h3>A$4.99/month or A$49.99/year</h3><p>30-day free trial, no card required.</p></div>
+            </div>
+            <div class="x-section-foot">
+                <a href="./pricing.html" class="x-btn x-btn--primary">See Premium pricing</a>
             </div>
         </div>
     </section>
 
     <!-- GAME DAY, SORTED -->
-    <section id="game-day">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section x-section--end" id="game-day">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Game day, sorted</h2>
-                <p class="section-subtitle">What you get free on game day, and where ScorX stops.</p>
+                <p class="x-lede">What you get free on game day, and where ScorX stops.</p>
             </div>
-            <div class="wp6-plans">
-                <div class="wp6-plan">
+            <div class="x-grid x-grid--2">
+                <div class="x-local-plan">
                     <span class="x-tier x-tier--free">Free</span>
                     <h3>What ScorX does on game day</h3>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li>Up to 5 teams and 25 players in total, with squad import from a spreadsheet</li>
                         <li>Lineups and team sheet planning</li>
                         <li>Live scoring and stats, fully offline</li>
@@ -586,9 +552,9 @@ permalink: /coaches.html
                     </ul>
                     <p>All of it is free. There is no separate coach plan. See <a href="./afl-rotations-app.html">rotations and lineups on iPad</a>.</p>
                 </div>
-                <div class="wp6-plan">
+                <div class="x-local-plan">
                     <h3>What it doesn't do</h3>
-                    <ul class="feature-list">
+                    <ul class="x-ticks x-local-list">
                         <li>No automatic check against the AFL Junior Rules minimum game time. ScorX records time played, and you compare it with your league's rule yourself.</li>
                         <li>Rotations are on iPad only, not iPhone.</li>
                         <li>No club admin portal.</li>
@@ -599,111 +565,111 @@ permalink: /coaches.html
         </div>
     </section>
 
+    <div class="x-band"></div>
+
     <!-- FAQ SECTION -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section x-section--end">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Coaches FAQ</h2>
             </div>
-            <div style="max-width: 800px; margin: 0 auto;">
-                <details class="faq-item">
+            <div class="x-faq-list x-local-narrow">
+                <details class="x-faq">
                     <summary>Is ScorX free for coaches?</summary>
-                    <div class="faq-answer"><p>Yes. ScorX Free costs nothing and needs no credit card. It includes live scoring, match invitations, rotations and playing time on iPad, the post-game triage dashboard, plays, drills, Training Sessions, drill assignment and team results, and iPad Team Mode. Free covers up to 5 teams, 25 players in total and 20 saved games, and ScorX Premium removes those limits.</p></div>
+                    <div class="x-faq__a"><p>Yes. ScorX Free costs nothing and needs no credit card. It includes live scoring, match invitations, rotations and playing time on iPad, the post-game triage dashboard, plays, drills, Training Sessions, drill assignment and team results, and iPad Team Mode. Free covers up to 5 teams, 25 players in total and 20 saved games, and ScorX Premium removes those limits.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>What are Match Invitations and how do they work?</summary>
-                    <div class="faq-answer"><p>Match Invitations let coaches send a pre-game notification directly to each player's family before game day. Parents accept the invite, confirm attendance, and are set up to record their child's stats during the game. The coach sees the full team stat view in real time. It turns a single-person chore into a team effort.</p></div>
+                    <div class="x-faq__a"><p>Match Invitations let coaches send a pre-game notification directly to each player's family before game day. Parents accept the invite, confirm attendance, and are set up to record their child's stats during the game. The coach sees the full team stat view in real time. It turns a single-person chore into a team effort.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>How does distributed stat recording work?</summary>
-                    <div class="faq-answer"><p>When a coach sends match invitations, each parent records their own child's stats from within the app during the game. The coach sees an aggregated team view updated in real time. This removes the bottleneck of one person trying to track 15 players simultaneously.</p></div>
+                    <div class="x-faq__a"><p>When a coach sends match invitations, each parent records their own child's stats from within the app during the game. The coach sees an aggregated team view updated in real time. This removes the bottleneck of one person trying to track 15 players simultaneously.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>What is the Post-Game Triage Dashboard?</summary>
-                    <div class="faq-answer"><p>After each game, players submit a structured self-reflection covering what went well and what to improve. The Triage Dashboard aggregates these submissions across the whole roster and surfaces the most common struggle areas as a ranked list, ready for your next training session. It also shows how many players have submitted so you can prompt stragglers. The dashboard is free.</p></div>
+                    <div class="x-faq__a"><p>After each game, players submit a structured self-reflection covering what went well and what to improve. The Triage Dashboard aggregates these submissions across the whole roster and surfaces the most common struggle areas as a ranked list, ready for your next training session. It also shows how many players have submitted so you can prompt stragglers. The dashboard is free.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>What does Perception vs Reality analysis show me?</summary>
-                    <div class="faq-answer"><p>Perception vs Reality compares each player's self-assessed performance against their actual recorded statistics. It surfaces overconfidence (a player thinks they played well but the data disagrees), underconfidence (a player undervalues a genuine strength), and coaching blind spots. It makes development conversations evidence-based instead of opinion-based.</p></div>
+                    <div class="x-faq__a"><p>Perception vs Reality compares each player's self-assessed performance against their actual recorded statistics. It surfaces overconfidence (a player thinks they played well but the data disagrees), underconfidence (a player undervalues a genuine strength), and coaching blind spots. It makes development conversations evidence-based instead of opinion-based.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>How many teams and players can I manage?</summary>
-                    <div class="faq-answer"><p>ScorX Free covers up to 5 teams, 25 players in total and 20 saved games. The 20 games are a total, not a monthly allowance, so at the cap you can't save a new game until you delete one or upgrade to ScorX Premium. Premium has no limit on teams, players or saved games.</p></div>
+                    <div class="x-faq__a"><p>ScorX Free covers up to 5 teams, 25 players in total and 20 saved games. The 20 games are a total, not a monthly allowance, so at the cap you can't save a new game until you delete one or upgrade to ScorX Premium. Premium has no limit on teams, players or saved games.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>How do I plan training and test my squad?</summary>
-                    <div class="faq-answer"><p>In the Train tools you can build plays and drills, put them into Training Sessions and run a session with beep pacing. You can also assign a drill or fitness test to your squad and see the team results. All of this is free. The Beep Test, 800m time trial and 2km time trial are free run drills, and the full run drill library with sprint and interval drills is part of ScorX Premium.</p></div>
+                    <div class="x-faq__a"><p>In the Train tools you can build plays and drills, put them into Training Sessions and run a session with beep pacing. You can also assign a drill or fitness test to your squad and see the team results. All of this is free. The Beep Test, 800m time trial and 2km time trial are free run drills, and the full run drill library with sprint and interval drills is part of ScorX Premium.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Can I import my squad from a spreadsheet?</summary>
-                    <div class="faq-answer"><p>Yes. Team import accepts a spreadsheet in .xlsx or .csv format, such as a PlayHQ export, so you don't have to type each player in by hand. It is free.</p></div>
+                    <div class="x-faq__a"><p>Yes. Team import accepts a spreadsheet in .xlsx or .csv format, such as a PlayHQ export, so you don't have to type each player in by hand. It is free.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Can I record stats by voice?</summary>
-                    <div class="faq-answer"><p>Yes, with ScorX Premium. Voice stat recording works for team sports and needs iOS 26 or later.</p></div>
+                    <div class="x-faq__a"><p>Yes, with ScorX Premium. Voice stat recording works for team sports and needs iOS 26 or later.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Does ScorX work on iPad?</summary>
-                    <div class="faq-answer"><p>Yes. iPad Team Mode is free. It includes a magnet board and lineup planning, and Plan Mode takes you through planning your lineup and configuring the statistics you want to record.</p></div>
+                    <div class="x-faq__a"><p>Yes. iPad Team Mode is free. It includes a magnet board and lineup planning, and Plan Mode takes you through planning your lineup and configuring the statistics you want to record.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>What does ScorX Premium add for coaches?</summary>
-                    <div class="faq-answer"><p>ScorX Premium adds weekly AI training recommendations, generated from your team's match statistics and player self-assessments. It identifies the specific areas where your team struggled and suggests targeted training priorities, not generic drills. Premium also adds voice stat recording, the full run drill library, PDF and CSV export, iCloud sync, and removes the limits on teams, players and saved games. Everything else in Train, including benchmarking, is free. It costs A$4.99 a month or A$49.99 a year, with a 30-day free trial and no card required.</p></div>
+                    <div class="x-faq__a"><p>ScorX Premium adds weekly AI training recommendations, generated from your team's match statistics and player self-assessments. It identifies the specific areas where your team struggled and suggests targeted training priorities, not generic drills. Premium also adds voice stat recording, the full run drill library, PDF and CSV export, iCloud sync, and removes the limits on teams, players and saved games. Everything else in Train, including benchmarking, is free. It costs A$4.99 a month or A$49.99 a year, with a 30-day free trial and no card required.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Can parents enter stats for my team?</summary>
-                    <div class="faq-answer"><p>Yes. Send Match Invitations before game day, and parents who accept can tap in stats for their own child from the sideline. You see the combined team view as the game goes, so you can keep your eyes on the footy. It is free on ScorX Free.</p></div>
+                    <div class="x-faq__a"><p>Yes. Send Match Invitations before game day, and parents who accept can tap in stats for their own child from the sideline. You see the combined team view as the game goes, so you can keep your eyes on the footy. It is free on ScorX Free.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Do I need ScorX if my club uses Rookie Me?</summary>
-                    <div class="faq-answer"><p>Not necessarily, and the two do different jobs. Rookie Me Play is a club and coach game-day platform, built around rotations, game-time compliance and club administration. ScorX is a development record for each player: stats, progress, training and season history. ScorX does not check game time against the AFL Junior Rules minimum, so if your league needs that, keep using your club's tool for it. Plenty of families and coaches use both. See the <a href="./scorx-vs-rookie-me.html">ScorX vs Rookie Me comparison</a> for the detail.</p></div>
+                    <div class="x-faq__a"><p>Not necessarily, and the two do different jobs. Rookie Me Play is a club and coach game-day platform, built around rotations, game-time compliance and club administration. ScorX is a development record for each player: stats, progress, training and season history. ScorX does not check game time against the AFL Junior Rules minimum, so if your league needs that, keep using your club's tool for it. Plenty of families and coaches use both. See the <a href="./scorx-vs-rookie-me.html">ScorX vs Rookie Me comparison</a> for the detail.</p></div>
                 </details>
             </div>
         </div>
     </section>
 
+    <div class="x-band"></div>
+
     <!-- CTA SECTION -->
-    <section class="cta-section">
-        <div class="container">
-            <h2>Grow Your Game — Starting Today.</h2>
-            <p>Download free and run your first game in minutes. Ready to take your team's development further? Try Premium free for 30 days.</p>
-            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="./download.html" class="btn btn-primary"><span>Download Free</span></a>
-                <a href="./pricing.html" class="btn btn-outline"><span>Explore Premium</span></a>
+    <section class="x-section x-section--end">
+        <div class="x-container x-local-closer">
+            <h2 class="x-display x-display--md">Grow Your Game — Starting Today.</h2>
+            <p class="x-lede">Download free and run your first game in minutes. Ready to take your team's development further? Try Premium free for 30 days.</p>
+            <div class="x-btn-row x-local-btns">
+                <a href="./download.html" class="x-btn x-btn--primary">Download free</a>
+                <a href="./pricing.html" class="x-btn x-btn--secondary">Explore Premium</a>
             </div>
         </div>
     </section>
 
     <!-- LATEST FROM THE BLOG -->
-    <section style="padding: 80px 2rem;">
-        <div class="section-title">
-            <h2>Latest from the Blog</h2>
-            <p class="section-subtitle">Coaching insights and development guides for getting the most out of your junior squad.</p>
-        </div>
-
-        <div class="container">
-            <div class="blog-grid">
+        <!-- LATEST FROM THE BLOG -->
+    <section class="x-section x-section--end">
+        <div class="x-container">
+            <div class="x-section-head">
+                <h2>Latest from the Blog</h2>
+                <p class="x-lede">Coaching insights and development guides for getting the most out of your junior squad.</p>
+            </div>
+            <div class="x-grid x-grid--3">
                 {% for post in site.posts limit:3 %}
-                <article class="blog-card">
-                    <div class="blog-card-body">
-                        {% if post.category %}<div class="blog-card-category">{{ post.category }}</div>{% endif %}
-                        <h3 class="blog-card-title"><a href="{{ post.url }}">{{ post.title }}</a></h3>
-                        <p class="blog-card-excerpt">{{ post.excerpt | strip_html | truncatewords: 28 }}</p>
-                        <div class="blog-card-meta">
-                            <span class="blog-card-date">{{ post.date | date: "%-d %B %Y" }}</span>
-                            {% if post.read_time %}<span class="blog-card-read-time">{{ post.read_time }} min read</span>{% endif %}
-                        </div>
-                        <a href="{{ post.url }}" class="blog-card-read-more">Read more &rarr;</a>
-                    </div>
+                <article>
+                    {% if post.category %}<p class="x-eyebrow">{{ post.category }}</p>{% endif %}
+                    <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
+                    <p>{{ post.description | default: post.excerpt | strip_html | strip }}</p>
+                    <a href="{{ post.url }}" class="x-link">Read more</a>
+                    <p class="x-cap">{{ post.date | date: "%-d %B %Y" }}{% if post.read_time %} &middot; {{ post.read_time }} min read{% endif %}</p>
                 </article>
                 {% endfor %}
             </div>
-
-            <div style="text-align: center; margin-top: 2.5rem;">
-                <a href="/blog/" class="btn btn-secondary"><span>View all posts</span></a>
+            <div class="x-section-foot">
+                <a href="/blog/" class="x-btn x-btn--secondary">View all posts</a>
             </div>
         </div>
     </section>
+    </main>
+
 
     <!-- FOOTER -->
 {% include site-footer.html %}
