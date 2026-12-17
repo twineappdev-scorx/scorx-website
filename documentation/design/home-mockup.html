@@ -20,17 +20,43 @@
   --font: Inter, system-ui, -apple-system, sans-serif;
   color-scheme: dark;
 }
-/* Light sections: a fixed page-design choice, never a visitor or system setting.
-   Rule: dark = the product (hero, screens, calls to action). Light = the people
-   (stories, reassurance, pricing, FAQ). */
-.on-light {
+/* The page follows the visitor's system setting. */
+@media (prefers-color-scheme: light) {
+  :root {
   --bg:#F7F8FA; --bg-sunken:#ECEFF3; --surface:#FFFFFF; --surface-raised:#EEF1F5;
   --border:#D5DBE4; --divider:#E3E7ED;
   --text:#0B1220; --text-2:#5B6577; --text-3:#9AA3B2;
   --accent:#0FA593; --accent-pressed:#0B8C7D; --accent-text:#0B7F72; --on-accent:#0B1220;
-  background: var(--bg); color: var(--text); color-scheme: light;
+  color-scheme: light;
+  }
 }
-.on-light .device { border-color: transparent; }
+/* Showcase scopes: force one palette whatever the system setting.
+   Used only where the page deliberately shows both modes side by side. */
+.theme-dark {
+  --bg:#0B1220; --bg-sunken:#070C16; --surface:#141C2B; --surface-raised:#1A2335;
+  --border:#263043; --divider:#1E2738;
+  --text:#EEF2F6; --text-2:#8C97AB; --text-3:#5E6A80;
+  --accent:#2EE6D0; --accent-pressed:#22C7B4; --accent-text:#2EE6D0; --on-accent:#0B1220;
+  color-scheme: dark;
+  background: var(--bg); color: var(--text);
+}
+.theme-light {
+  --bg:#F7F8FA; --bg-sunken:#ECEFF3; --surface:#FFFFFF; --surface-raised:#EEF1F5;
+  --border:#D5DBE4; --divider:#E3E7ED;
+  --text:#0B1220; --text-2:#5B6577; --text-3:#9AA3B2;
+  --accent:#0FA593; --accent-pressed:#0B8C7D; --accent-text:#0B7F72; --on-accent:#0B1220;
+  color-scheme: light;
+  background: var(--bg); color: var(--text);
+}
+
+/* Both-modes showcase */
+.modes { display: grid; grid-template-columns: 1fr; border-top: 0.5px solid #D5DBE4; border-bottom: 0.5px solid #D5DBE4; }
+@media (min-width: 768px) { .modes { grid-template-columns: 1fr 1fr; } }
+.modes__half { padding: 40px 16px 48px; display: grid; justify-items: center; gap: 16px; text-align: center; }
+.modes__half .device { max-width: 240px; }
+.modes__half h3 { font-size: 17px; }
+.modes__half p { font-size: 15px; color: var(--text-2); max-width: 32ch; }
+.modes__head { text-align: center; justify-items: center; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { -webkit-text-size-adjust: 100%; }
@@ -253,7 +279,7 @@ h3 { font-size: 17px; line-height: 1.35; font-weight: 600; }
   </section>
 
   <!-- Saturday timeline -->
-  <section class="on-light sec">
+  <section class="sec">
     <div class="wrap">
       <div class="sec__head">
         <h2>It&rsquo;s Saturday, 8:40am. Game day.</h2>
@@ -292,8 +318,28 @@ h3 { font-size: 17px; line-height: 1.35; font-weight: 600; }
     </div>
   </section>
 
+  <!-- Both modes, side by side: always shown, whatever the system setting -->
+  <section class="sec" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="sec__head modes__head">
+        <h2>Dark for night games. Light for the sideline sun.</h2>
+        <p class="lede">ScorX follows your phone&rsquo;s setting, so it&rsquo;s easy to read under lights or in full sun.</p>
+      </div>
+    </div>
+    <div class="modes">
+      <div class="modes__half theme-dark">
+        <div class="device"><img src="../../images/newhomelandingdark.webp" width="800" height="1731" alt="ScorX home screen in dark mode"></div>
+        <h3>Dark</h3><p>Easy on the eyes at night training and under lights.</p>
+      </div>
+      <div class="modes__half theme-light">
+        <div class="device"><img src="../../images/newhomelandinglight.webp" width="800" height="1731" alt="ScorX home screen in light mode"></div>
+        <h3>Light</h3><p>High contrast for scoring in bright sun on the sideline.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- Season story + train -->
-  <section class="on-light sec">
+  <section class="sec">
     <div class="wrap">
       <div class="sec__head">
         <h2>One card is a moment. A season of them is proof.</h2>
@@ -328,7 +374,7 @@ h3 { font-size: 17px; line-height: 1.35; font-weight: 600; }
   </section>
 
   <!-- Pricing teaser -->
-  <section class="on-light sec">
+  <section class="sec">
     <div class="wrap price">
       <div style="display:grid;gap:12px">
         <h2>ScorX Free: $0 forever.</h2>
@@ -345,7 +391,7 @@ h3 { font-size: 17px; line-height: 1.35; font-weight: 600; }
   </section>
 
   <!-- Fair question -->
-  <section class="on-light sec">
+  <section class="sec">
     <div class="wrap">
       <div class="sec__head">
         <h2>&ldquo;Isn&rsquo;t this just more pressure?&rdquo;</h2>
@@ -360,7 +406,7 @@ h3 { font-size: 17px; line-height: 1.35; font-weight: 600; }
   </section>
 
   <!-- FAQ -->
-  <section class="on-light sec">
+  <section class="sec">
     <div class="wrap" style="max-width:820px">
       <div class="sec__head"><h2>Frequently asked questions</h2></div>
       <div class="faq">
