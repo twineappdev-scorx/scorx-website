@@ -16,6 +16,7 @@ permalink: /sports-graphic-generator.html
     <link rel="stylesheet" href="./css/tokens.css">
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/pages/blog.css">
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon32.png">
@@ -157,46 +158,45 @@ permalink: /sports-graphic-generator.html
 {% include site-header.html %}
 
     <!-- 1. HERO -->
-    <section class="hero">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
-        <div class="hero-content">
-            <p class="fade-in-up" style="color: var(--scorx-bright-turquoise); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">Sports graphic generator</p>
-            <h1 class="fade-in-up">Score it once. The graphics make themselves.</h1>
-            <p class="tagline fade-in-up">Score updates, final score cards, player stat cards and team stat charts — generated from the game you just scored, ready to post before you've left the car park.</p>
-            <p class="fade-in-up" style="margin-top: 0.75rem; color: var(--scorx-off-white); opacity: 0.85; font-size: 1rem;">ScorX is a free sports graphic generator for iOS that turns live-scored games into shareable score, player and team graphics across 16 sports — with no design software, no templates to fill in, and no typing the numbers in twice.</p>
+    <section class="x-section">
+        <div class="x-container">
+            <p class="x-eyebrow">Sports graphic generator</p>
+            <h1>Score it once. The graphics make themselves.</h1>
+            <p class="x-lede">Score updates, final score cards, player stat cards and team stat charts — generated from the game you just scored, ready to post before you've left the car park.</p>
+            <p class="x-sub">ScorX is a free sports graphic generator for iOS that turns live-scored games into shareable score, player and team graphics across 16 sports — with no design software, no templates to fill in, and no typing the numbers in twice.</p>
 
-            <div class="cta-buttons fade-in-up">
-                <a href="https://apps.apple.com/au/app/scorx/id6753859833" class="btn btn-primary" target="_blank" rel="noopener" style="font-size: 1.15rem; padding: 16px 36px;"><span>Make your first graphic — free</span></a>
+            <div class="x-btn-row">
+                <a href="https://apps.apple.com/au/app/scorx/id6753859833" class="x-btn x-btn--primary" target="_blank" rel="noopener">Make your first graphic — free</a>
             </div>
-            <p class="fade-in-up" style="margin-top: 1rem; color: var(--scorx-off-white); opacity: 0.8; font-size: 0.95rem;">Works offline at the ground. No limit on graphics per game.</p>
+            <p class="x-sub">Works offline at the ground. No limit on graphics per game.</p>
         </div>
     </section>
 
     <!-- 2. PROBLEM -->
-    <section>
-        <div class="section-inner" style="max-width: 760px; margin: 0 auto; text-align: center;">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container x-local-prose">
+            <div class="x-section-head">
                 <h2>The result gets posted as a text message. It deserves better.</h2>
             </div>
-            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">Every club has the same Sunday morning: someone types "27–20, great win girls" into the group chat, and that's the whole record of the game. The clubs that post something better are usually the ones with a volunteer who knows Canva and forty minutes to spare.</p>
-            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">The problem was never the design. It was the data entry — retyping the score, the round, the players and their stats into a template, hours after the siren, from a photo of a paper sheet.</p>
-            <p style="font-size: 1.2rem; line-height: 1.8; font-weight: 600; color: var(--scorx-deep-navy);">ScorX already has the numbers. The graphic is just one more tap.</p>
+            <p class="x-text">Every club has the same Sunday morning: someone types "27–20, great win girls" into the group chat, and that's the whole record of the game. The clubs that post something better are usually the ones with a volunteer who knows Canva and forty minutes to spare.</p>
+            <p class="x-text">The problem was never the design. It was the data entry — retyping the score, the round, the players and their stats into a template, hours after the siren, from a photo of a paper sheet.</p>
+            <p class="x-local-emph">ScorX already has the numbers. The graphic is just one more tap.</p>
         </div>
     </section>
 
     <!-- MAKING SOMETHING SPECIFIC -->
-    <section>
-        <div class="section-inner" style="max-width: 760px; margin: 0 auto; text-align: center;">
-            <h2 style="font-size: 1.5rem;">Making something specific?</h2>
-            <p style="margin: 0.75rem 0 1.25rem;">Two of the most common jobs have their own pages.</p>
-            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="./final-score-graphic.html" class="btn btn-outline"><span>Final score graphic maker</span></a>
-                <a href="./player-stat-graphic.html" class="btn btn-outline"><span>Player stat graphic maker</span></a>
+    <section class="x-section x-section--end">
+        <div class="x-container x-local-prose">
+            <h2>Making something specific?</h2>
+            <p class="x-text">Two of the most common jobs have their own pages.</p>
+            <div class="x-btn-row">
+                <a href="./final-score-graphic.html" class="x-btn x-btn--secondary" >Final score graphic maker</a>
+                <a href="./player-stat-graphic.html" class="x-btn x-btn--secondary" >Player stat graphic maker</a>
             </div>
         </div>
     </section>
+
+    <div class="x-band"></div>
 
     <!-- 3. THE LIBRARY -->
     <!--
@@ -206,51 +206,43 @@ permalink: /sports-graphic-generator.html
         entry to the detail sections below if it needs explaining, and mirror it in
         llms.txt (## Graphics) and the FAQ answer "What sports graphics can ScorX make?".
     -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>The format library</h2>
-                <p class="section-subtitle" style="color: var(--scorx-off-white);">Every format below is generated from a game you scored in ScorX. Pick one, save it or share it. The library keeps growing with each release.</p>
+                <p class="x-lede">Every format below is generated from a game you scored in ScorX. Pick one, save it or share it. The library keeps growing with each release.</p>
             </div>
 
-            <div class="features-grid">
-                <div class="feature-card">
-                    <span class="feature-icon">📣</span>
+            <div class="x-grid x-grid--4">
+                <div>
                     <h3>Score updates</h3>
                     <p>Mid-game score graphics for the people who couldn't make it. Post at quarter time, half time, or whenever the game turns.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🏆</span>
+                <div>
                     <h3>Final Score Cards</h3>
                     <p>The full-time result in two layouts — <strong>Broadcast</strong> and <strong>Split Rail</strong> — with both team logos, the round, and the sport's own score breakdown.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🪪</span>
+                <div>
                     <h3>Player stat cards</h3>
                     <p>Your numbers, your photo: one player's game as a card. Card types include Scouting Report, Full Time, Holographic and Player of the Match.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">📋</span>
+                <div>
                     <h3>Team stat tables</h3>
                     <p>The whole team's stat line as a clean, readable table — the graphic version of the sheet the coach used to hand around.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">📈</span>
+                <div>
                     <h3>Team stat charts</h3>
                     <p>"How the game was built" — your team's key stats plotted quarter by quarter, so the story of the match is visible, not just the result.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🎯</span>
+                <div>
                     <h3>Category breakdowns</h3>
                     <p>Attacking, midfield and defensive graphics, each as a table or a chart, so you can post the part of the game that actually won it.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">✨</span>
+                <div>
                     <h3>Sticker cards</h3>
                     <p>Cut-out player cards with transparent edges, made to drop on top of your own photos in Instagram Stories or Snapchat. ScorX Premium.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">➕</span>
+                <div>
                     <h3>More each release</h3>
                     <p>New card types and layouts ship with app updates and appear automatically in Share Cards. Nothing to install, nothing to re-buy.</p>
                 </div>
@@ -259,35 +251,33 @@ permalink: /sports-graphic-generator.html
     </section>
 
     <!-- 4. FORMAT DETAIL -->
-    <section>
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section x-section--end">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>What each one actually looks like</h2>
-                <p class="section-subtitle">Everything lives under <strong>Share Cards</strong>, one tap from the game you just finished.</p>
+                <p class="x-lede">Everything lives under <strong>Share Cards</strong>, one tap from the game you just finished.</p>
             </div>
 
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail">
+                <div class="x-stack">
                     <h2>One menu, every graphic</h2>
                     <p>Share Cards is the hub. Set your team logo once and add the opposition's per game, then choose what to make: the result, the team's numbers, or a single player's game.</p>
-                    <ul class="feature-list">
+                    <ul class="x-local-list">
                         <li><strong>Team Logos</strong> — your club crest, saved once in Team Management, on every graphic after that</li>
                         <li><strong>Game Results</strong> — Final Score Cards in Broadcast or Split Rail</li>
                         <li><strong>Stats Overview</strong> — Team, Attacking, Midfield and Defence, each as a table or a chart</li>
                         <li><strong>Players</strong> — a stat card for any player on the sheet</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <img src="./images/Game%20Card%20Creator.webp" width="800" height="1731" alt="ScorX Share Cards menu showing team logos, final score cards, stats overview and player card options" loading="lazy" />
-                </div>
+                <div class="x-device"><img src="./images/Game%20Card%20Creator.webp" width="800" height="1731" alt="ScorX Share Cards menu showing team logos, final score cards, stats overview and player card options" loading="lazy" /></div>
             </div>
 
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail">
+                <div class="x-stack">
                     <h2>Final score graphics</h2>
-                    <p class="tier-badge">ScorX Free</p>
+                    <p><span class="x-tier x-tier--free">ScorX Free</span></p>
                     <p>The result, in the format the sport actually uses. AFL shows 27 with the 4.3 underneath. Netball, rugby and soccer each show their own breakdown.</p>
-                    <ul class="feature-list">
+                    <ul class="x-local-list">
                         <li><strong>Broadcast</strong> — big centred scoreline with both crests, built for a feed post</li>
                         <li><strong>Split Rail</strong> — the alternative layout when you want the photo to carry the image</li>
                         <li><strong>Add Game Photo</strong> — drop a shot from the day in behind the score</li>
@@ -295,95 +285,84 @@ permalink: /sports-graphic-generator.html
                         <li>Competition and round labelled automatically from the game you set up</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <img src="./images/finalscorecardgenerator.webp" width="800" height="1731" alt="Final score graphic generator in ScorX showing a Broadcast layout AFL result, 27 to 20" loading="lazy" />
-                </div>
+                <div class="x-device"><img src="./images/finalscorecardgenerator.webp" width="800" height="1731" alt="Final score graphic generator in ScorX showing a Broadcast layout AFL result, 27 to 20" loading="lazy" /></div>
             </div>
 
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail">
+                <div class="x-stack">
                     <h2>Player stat graphics</h2>
                     <p>Choose the player, choose which stats go on the card, and ScorX builds it. Every number comes from what was recorded live — nothing is typed in twice.</p>
-                    <ul class="feature-list">
+                    <ul class="x-local-list">
                         <li>Pick the stats yourself, grouped by category, with slot ordering so the big number leads</li>
                         <li><strong>Card types</strong> — Scouting Report, Full Time, Holographic, Player of the Match and more</li>
                         <li><strong>Styles</strong> — Frosted, Dark or Light; Compact or Standard size</li>
                         <li><strong>ScorX or Team Colors</strong> — run the card in your own club's palette</li>
                         <li>Optional player photo, game photo, and physical measurements (age, height, weight, wingspan) in SI or Imperial</li>
                     </ul>
-                    <p class="feature-note">One standard card style is free for everyone. The full style library, sticker format and custom colour themes are ScorX Premium.</p>
+                    <p class="x-sub">One standard card style is free for everyone. The full style library, sticker format and custom colour themes are ScorX Premium.</p>
                 </div>
-                <div class="feature-detail-image">
-                    <img src="./images/newplayercard.webp" width="800" height="1731" alt="Player stat graphic generated by ScorX showing a Scouting Report card with clearances and goals" loading="lazy" />
-                </div>
+                <div class="x-device"><img src="./images/newplayercard.webp" width="800" height="1731" alt="Player stat graphic generated by ScorX showing a Scouting Report card with clearances and goals" loading="lazy" /></div>
             </div>
 
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail">
+                <div class="x-stack">
                     <h2>Team stat graphics</h2>
-                    <p class="tier-badge">ScorX Free</p>
+                    <p><span class="x-tier x-tier--free">ScorX Free</span></p>
                     <p>Two ways to post the team's game: the table for the people who want the numbers, the chart for the people who want the story.</p>
-                    <ul class="feature-list">
+                    <ul class="x-local-list">
                         <li><strong>Stats Table</strong> — every tracked stat for the team, laid out and legible on a phone screen</li>
                         <li><strong>Stats Chart</strong> — "How the game was built", plotted period by period with a colour-coded legend</li>
                         <li>Both available for team totals and for the Attacking, Midfield and Defence categories</li>
                         <li>Result, round and season stamped across the header</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <img src="./images/teamstatschartcard.webp" width="800" height="1731" alt="Team stats chart graphic showing how the game was built across four quarters" loading="lazy" />
-                </div>
+                <div class="x-device"><img src="./images/teamstatschartcard.webp" width="800" height="1731" alt="Team stats chart graphic showing how the game was built across four quarters" loading="lazy" /></div>
             </div>
 
-            <div class="feature-detail">
-                <div class="feature-detail-content">
+            <div class="x-split x-local-detail">
+                <div class="x-stack">
                     <h2>Pick the stats that tell the story</h2>
                     <p>A card with twelve numbers on it says nothing. ScorX lets you choose the four or five that actually made the game, per player, per card.</p>
-                    <ul class="feature-list">
+                    <ul class="x-local-list">
                         <li>Stats grouped the way the sport groups them — scoring, midfield, defensive</li>
                         <li>Slot ordering decides what leads the card</li>
                         <li>Player name, number, position and team pulled from the roster</li>
                         <li>Toggle a game photo behind the card in one tap</li>
                     </ul>
                 </div>
-                <div class="feature-detail-image">
-                    <img src="./images/playerstatscardsetup.webp" width="800" height="1731" alt="Selecting which statistics appear on a ScorX player stat graphic" loading="lazy" />
-                </div>
+                <div class="x-device"><img src="./images/playerstatscardsetup.webp" width="800" height="1731" alt="Selecting which statistics appear on a ScorX player stat graphic" loading="lazy" /></div>
             </div>
         </div>
     </section>
 
+    <div class="x-band"></div>
+
     <!-- 5. WHY IT'S DIFFERENT -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Not a template. A generator.</h2>
-                <p class="section-subtitle" style="color: var(--scorx-off-white);">The difference between ScorX and a design app is where the numbers come from.</p>
+                <p class="x-lede">The difference between ScorX and a design app is where the numbers come from.</p>
             </div>
 
-            <div class="features-grid">
-                <div class="feature-card">
-                    <span class="feature-icon">⚡</span>
+            <div class="x-grid x-grid--4">
+                <div>
                     <h3>Zero data entry</h3>
                     <p>You scored the game. The score, the round, the player stats and the quarter-by-quarter splits are already there. A design template asks you to type all of it again.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🏉</span>
+                <div>
                     <h3>Sport-aware</h3>
                     <p>AFL composite scores, netball shooting splits, rugby tries and conversions. The graphic follows the sport's own rules across all <a href="./sports.html">16 sports</a>, instead of forcing every game into a soccer scoreline.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">📴</span>
+                <div>
                     <h3>Works with no reception</h3>
                     <p>Rendered on the device. Generate and save a final score card standing on a ground with one bar, and share it when you're back in range.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">⏱️</span>
+                <div>
                     <h3>Ready at the siren</h3>
                     <p>No export, no upload, no waiting for a volunteer with the club laptop. The result is postable while people are still packing up the bags.</p>
                 </div>
-                <div class="feature-card">
-                    <span class="feature-icon">🎨</span>
+                <div>
                     <h3>Your club, not ours</h3>
                     <p>Team logos, opposition logos and team colour themes. The graphic looks like it came from your club, because it did.</p>
                 </div>
@@ -392,59 +371,57 @@ permalink: /sports-graphic-generator.html
     </section>
 
     <!-- 6. HOW IT WORKS -->
-    <section>
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section x-section--end">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>From first whistle to posted, in three steps</h2>
             </div>
 
-            <div class="steps-grid" style="max-width: 1000px; margin: 0 auto;">
-                <div class="step-card">
-                    <div class="step-number">1</div>
+            <div class="x-grid x-grid--3">
+                <div>
+                    <span class="x-step">1</span>
                     <h3>Score the game</h3>
                     <p>Tap stats in yourself after the game, or have a parent or coach do it live from the sideline. Setup takes under two minutes and it all works offline.</p>
                 </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
+                <div>
+                    <span class="x-step">2</span>
                     <h3>Open Share Cards</h3>
                     <p>Pick the format — final score, team stats, or a player's card — and adjust what goes on it.</p>
                 </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
+                <div>
+                    <span class="x-step">3</span>
                     <h3>Save or share</h3>
                     <p>Straight to the camera roll, or out through the share sheet to Instagram, Facebook, WhatsApp or the team chat.</p>
                 </div>
             </div>
 
-            <p style="text-align: center; margin-top: 2.5rem;"><a href="./how-it-works.html" class="btn btn-outline"><span>See the full workflow</span></a></p>
+            <div class="x-section-foot"><a href="./how-it-works.html" class="x-btn x-btn--secondary" >See the full workflow</a></div>
         </div>
     </section>
 
+    <div class="x-band"></div>
+
     <!-- 7. WHO IT'S FOR -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Who ends up making the most of them</h2>
             </div>
 
-            <div class="sports-grid">
-                <div class="sport-card">
-                    <span class="sport-icon">📣</span>
+            <div class="x-grid x-grid--4">
+                <div>
                     <h3>Team managers</h3>
                     <p>A result graphic for the club page every week, without chasing anyone for the score.</p>
                 </div>
-                <div class="sport-card">
-                    <span class="sport-icon">📋</span>
+                <div>
                     <h3>Coaches</h3>
                     <p>Stat charts that make the Tuesday night review concrete instead of remembered. Free for up to 5 teams and 25 players in total — see <a href="./coaches.html">what coaches get</a>.</p>
                 </div>
-                <div class="sport-card">
-                    <span class="sport-icon">👨‍👩‍👧</span>
+                <div>
                     <h3>Parents</h3>
                     <p>Tap in the stats from the sideline, then send your athlete's player card to the family group chat before the oranges are finished.</p>
                 </div>
-                <div class="sport-card">
-                    <span class="sport-icon">🏃</span>
+                <div>
                     <h3>Athletes</h3>
                     <p>Your own game, your own numbers, posted your own way. More for <a href="./athletes.html">athletes here</a>.</p>
                 </div>
@@ -453,17 +430,17 @@ permalink: /sports-graphic-generator.html
     </section>
 
     <!-- 8. PRICING -->
-    <section>
-        <div class="section-inner" style="max-width: 900px; margin: 0 auto;">
-            <div class="section-title">
+    <section class="x-section x-section--end">
+        <div class="x-container x-local-prose">
+            <div class="x-section-head">
                 <h2>What the graphics cost</h2>
             </div>
 
-            <div class="pricing-grid-simple">
-                <div class="pricing-card">
+            <div class="x-grid x-grid--2">
+                <div>
                     <h3>ScorX Free</h3>
-                    <div class="price"><span class="price-currency">$</span>0</div>
-                    <ul class="pricing-features-simple">
+                    <p class="x-local-price">$0</p>
+                    <ul class="x-local-list">
                         <li>Final Score Cards — Broadcast and Split Rail</li>
                         <li>Score update graphics</li>
                         <li>Team and category stat tables</li>
@@ -473,83 +450,85 @@ permalink: /sports-graphic-generator.html
                         <li>No limit on graphics per game, from up to 20 saved games</li>
                     </ul>
                 </div>
-                <div class="pricing-card">
+                <div>
                     <h3>ScorX Premium</h3>
-                    <div class="price"><span class="price-currency">$</span>4.99<span class="price-period">/month</span></div>
-                    <ul class="pricing-features-simple">
+                    <p class="x-local-price">$4.99<span class="x-local-price__per">/month</span></p>
+                    <ul class="x-local-list">
                         <li>Everything in ScorX Free</li>
                         <li>Full Player Card style library</li>
                         <li>Sticker format Player Cards</li>
                         <li>Custom colour themes and card configurator</li>
                         <li>Plus unlimited saved games, AI training recommendations, Season Narratives and export</li>
                     </ul>
-                    <p class="feature-note">A$49.99/year works out at A$4.16/month. 30-day free trial, no credit card required.</p>
+                    <p class="x-sub">A$49.99/year works out at A$4.16/month. 30-day free trial, no credit card required.</p>
                 </div>
             </div>
 
-            <p style="text-align: center; margin-top: 2.5rem;"><a href="./pricing.html" class="btn btn-outline"><span>Full pricing detail</span></a></p>
+            <div class="x-section-foot"><a href="./pricing.html" class="x-btn x-btn--secondary" >Full pricing detail</a></div>
         </div>
     </section>
 
+    <div class="x-band"></div>
+
     <!-- 9. FAQ -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Sports graphic generator FAQ</h2>
             </div>
-            <div style="max-width: 800px; margin: 0 auto;">
-                <details class="faq-item">
+            <div class="x-faq-list">
+                <details class="x-faq">
                     <summary>What is a sports graphic generator?</summary>
-                    <div class="faq-answer"><p>A sports graphic generator turns match data into a finished, shareable image — a score update, a final score card, or a player's stat line — without design software. ScorX generates these automatically from the game you scored in the app, so the numbers on the graphic are the numbers you recorded.</p></div>
+                    <div class="x-faq__a"><p>A sports graphic generator turns match data into a finished, shareable image — a score update, a final score card, or a player's stat line — without design software. ScorX generates these automatically from the game you scored in the app, so the numbers on the graphic are the numbers you recorded.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Do I have to type the scores in to make a graphic?</summary>
-                    <div class="faq-answer"><p>No. ScorX graphics are built from the game you scored live in the app. Score the match on your phone, or have a parent or coach do it from the sideline, and every graphic — final score, player stats, team stat charts — is already populated. There is no separate data entry step and no template to fill in.</p></div>
+                    <div class="x-faq__a"><p>No. ScorX graphics are built from the game you scored live in the app. Score the match on your phone, or have a parent or coach do it from the sideline, and every graphic — final score, player stats, team stat charts — is already populated. There is no separate data entry step and no template to fill in.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>What sports graphics can ScorX make?</summary>
-                    <div class="faq-answer"><p>Final Score Cards in Broadcast and Split Rail layouts, live score update graphics during a match, player stat cards in several card types including Scouting Report, Full Time, Holographic and Player of the Match, and team stat graphics as either a Stats Table or a Stats Chart — available for team totals and for attacking, midfield and defensive categories. The library grows with each app update.</p></div>
+                    <div class="x-faq__a"><p>Final Score Cards in Broadcast and Split Rail layouts, live score update graphics during a match, player stat cards in several card types including Scouting Report, Full Time, Holographic and Player of the Match, and team stat graphics as either a Stats Table or a Stats Chart — available for team totals and for attacking, midfield and defensive categories. The library grows with each app update.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Are ScorX sports graphics free?</summary>
-                    <div class="faq-answer"><p>Yes. Score graphics, team stat graphics and one standard Player Card style are included in ScorX Free, with no limit on how many you make from each game. Free keeps up to 20 saved games, and Premium removes that limit. ScorX Premium (A$4.99/month or A$49.99/year) unlocks the full Player Card style library, sticker format cards, and custom colour themes with the full card configurator.</p></div>
+                    <div class="x-faq__a"><p>Yes. Score graphics, team stat graphics and one standard Player Card style are included in ScorX Free, with no limit on how many you make from each game. Free keeps up to 20 saved games, and Premium removes that limit. ScorX Premium (A$4.99/month or A$49.99/year) unlocks the full Player Card style library, sticker format cards, and custom colour themes with the full card configurator.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Can I add my club's logo and colours to the graphics?</summary>
-                    <div class="faq-answer"><p>Yes. Your team logo is set once in Team Management and appears on every graphic after that. You can add an opposition logo per game, switch player cards between ScorX branding and your own team colours, and drop a photo from the game in behind the score.</p></div>
+                    <div class="x-faq__a"><p>Yes. Your team logo is set once in Team Management and appears on every graphic after that. You can add an opposition logo per game, switch player cards between ScorX branding and your own team colours, and drop a photo from the game in behind the score.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Do the graphics have a ScorX watermark?</summary>
-                    <div class="faq-answer"><p>Every card carries a small ScorX mark discreetly in the corner. It is the same mark on ScorX Free and on ScorX Premium — subscribing does not remove it, and there is no paid “remove branding” option. Aside from that mark the graphic is entirely yours: your team logo, your colours, your photo, and no ads or promotional text.</p></div>
+                    <div class="x-faq__a"><p>Every card carries a small ScorX mark discreetly in the corner. It is the same mark on ScorX Free and on ScorX Premium — subscribing does not remove it, and there is no paid “remove branding” option. Aside from that mark the graphic is entirely yours: your team logo, your colours, your photo, and no ads or promotional text.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Where can I post the graphics?</summary>
-                    <div class="faq-answer"><p>Anywhere. Each graphic can be saved to your camera roll or shared straight from ScorX via the iOS share sheet — Instagram Stories, Facebook, WhatsApp, the team group chat, or a club newsletter. The images are sized for social posts and stories.</p></div>
+                    <div class="x-faq__a"><p>Anywhere. Each graphic can be saved to your camera roll or shared straight from ScorX via the iOS share sheet — Instagram Stories, Facebook, WhatsApp, the team group chat, or a club newsletter. The images are sized for social posts and stories.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Does the graphic generator work offline?</summary>
-                    <div class="faq-answer"><p>Yes. Graphics are rendered on your device, so you can score a game, generate a final score card and save it with no reception at the ground. Sharing happens whenever you next have a connection.</p></div>
+                    <div class="x-faq__a"><p>Yes. Graphics are rendered on your device, so you can score a game, generate a final score card and save it with no reception at the ground. Sharing happens whenever you next have a connection.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Which sports are supported?</summary>
-                    <div class="faq-answer"><p>All 16 sports ScorX supports. Graphics use each sport's own scoring format and stat categories — AFL cards show goals, behinds and the composite score, netball shows the shooting split, rugby shows tries and conversions, and so on. See the <a href="./sports.html">full sports list</a>.</p></div>
+                    <div class="x-faq__a"><p>All 16 sports ScorX supports. Graphics use each sport's own scoring format and stat categories — AFL cards show goals, behinds and the composite score, netball shows the shooting split, rugby shows tries and conversions, and so on. See the <a href="./sports.html">full sports list</a>.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Will new graphic formats be added?</summary>
-                    <div class="faq-answer"><p>Yes — the format library is growing. New card types and layouts ship with app updates and show up automatically under Share Cards, at no extra cost on whichever plan you're on. If there's a format your club needs, email <a href="mailto:scorxapp@gmail.com?subject=Graphic%20format%20request">scorxapp@gmail.com</a> and tell us what it should show.</p></div>
+                    <div class="x-faq__a"><p>Yes — the format library is growing. New card types and layouts ship with app updates and show up automatically under Share Cards, at no extra cost on whichever plan you're on. If there's a format your club needs, email <a href="mailto:scorxapp@gmail.com?subject=Graphic%20format%20request">scorxapp@gmail.com</a> and tell us what it should show.</p></div>
                 </details>
             </div>
         </div>
     </section>
 
     <!-- 10. CTA -->
-    <section class="cta-section">
-        <div class="container">
+    <section class="x-section x-section--end">
+        <div class="x-container">
             <h2>Post the game, not just the score.</h2>
             <p>Free on the App Store. Your first graphic takes about as long as the walk to the car.</p>
-            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="https://apps.apple.com/au/app/scorx/id6753859833" class="btn btn-primary" target="_blank" rel="noopener"><span>Download ScorX — free</span></a>
-                <a href="./features.html" class="btn btn-secondary"><span>See all features</span></a>
+            <div class="x-btn-row">
+                <a href="https://apps.apple.com/au/app/scorx/id6753859833" class="x-btn x-btn--primary" target="_blank" rel="noopener">Download ScorX — free</a>
+                <a href="./features.html" class="x-btn x-btn--secondary" >See all features</a>
             </div>
         </div>
     </section>
