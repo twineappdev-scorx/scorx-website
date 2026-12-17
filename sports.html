@@ -15,6 +15,7 @@ permalink: /sports.html
     <link rel="stylesheet" href="./css/tokens.css">
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/pages/content.css">
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon32.png">
@@ -82,106 +83,93 @@ permalink: /sports.html
 <body>
 {% include site-header.html active="sports" %}
 
-    <section class="hero hero-compact">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
-        <div class="hero-content">
-            <h1>Your Stats, Tracked Across 16 Sports</h1>
-            <p class="tagline">From AFL disposals to basketball skills, ScorX adapts to your sport with its own scoring rules, your player statistics and insights that show your development in every discipline.</p>
+    <section class="x-section">
+        <div class="x-container x-local-intro x-local-intro--wide">
+            <h1 class="x-display">Your Stats, Tracked Across 16 Sports</h1>
+            <p class="x-lede">From AFL disposals to basketball skills, ScorX adapts to your sport with its own scoring rules, your player statistics and insights that show your development in every discipline.</p>
         </div>
     </section>
 
     <!-- TEAM SPORTS SECTION -->
-    <section id="team">
-        <div class="section-inner">
-            <div class="section-title">
+    <section id="team" class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Team Sports</h2>
-                <p class="section-subtitle">Team sport stats tracking with sport-specific scoring and full activity logging, so you can see your own part in every game.</p>
+                <p class="x-lede">Team sport stats tracking with sport-specific scoring and full activity logging, so you can see your own part in every game.</p>
             </div>
 
-            <div class="sports-grid">
-                <div class="sport-card">
-                    <span class="sport-icon">🏈</span>
+            <div class="x-grid x-grid--3">
+                <div class="x-local-sport">
                     <h3>AFL (Australian Football)</h3>
                     <p><strong>Scoring:</strong> Goals (6 pts), Behinds (1 pt)</p>
                     <p><strong>Activities:</strong> Disposals, Marks, Tackles, Kicks, Handballs, Possessions</p>
                     <p><strong>Timer:</strong> 4 quarters (20 minutes each)</p>
-                    <a href="./sports/afl/" class="sport-card-link">AFL stat tracking →</a>
+                    <a href="./sports/afl/" class="x-link">AFL stat tracking →</a>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏀</span>
+                <div class="x-local-sport">
                     <h3>Basketball</h3>
                     <p><strong>Scoring:</strong> Field Goals (2 pts), 3-Pointers (3 pts), Free Throws (1 pt)</p>
                     <p><strong>Activities:</strong> Rebounds, Assists, Steals, Blocks, Turnovers</p>
                     <p><strong>Timer:</strong> 4 quarters (configurable)</p>
-                    <a href="./sports/basketball/" class="sport-card-link">Basketball stat tracking →</a>
+                    <a href="./sports/basketball/" class="x-link">Basketball stat tracking →</a>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏐</span>
+                <div class="x-local-sport">
                     <h3>Netball</h3>
                     <p><strong>Scoring:</strong> Goals (1 pt each)</p>
                     <p><strong>Activities:</strong> Goals, Centers, Turnovers, Intercepts, Penalties</p>
                     <p><strong>Timer:</strong> 4 quarters (15 minutes each)</p>
-                    <a href="./sports/netball/" class="sport-card-link">Netball stat tracking →</a>
+                    <a href="./sports/netball/" class="x-link">Netball stat tracking →</a>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏉</span>
+                <div class="x-local-sport">
                     <h3>Rugby Union</h3>
                     <p><strong>Scoring:</strong> Tries (5 pts), Conversions (2 pts), Penalties (3 pts), Drop Goals (2 pts)</p>
                     <p><strong>Activities:</strong> Tackles, Meters Gained, Lineouts, Scrums, Rucks</p>
                     <p><strong>Timer:</strong> 2 halves (40 minutes each)</p>
-                    <a href="./sports/rugby-union/" class="sport-card-link">Rugby Union stat tracking →</a>
+                    <a href="./sports/rugby-union/" class="x-link">Rugby Union stat tracking →</a>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏉</span>
+                <div class="x-local-sport">
                     <h3>Rugby League</h3>
                     <p><strong>Scoring:</strong> Tries (4 pts), Conversions (2 pts), Penalties (2 pts)</p>
                     <p><strong>Activities:</strong> Tackles, Meters Gained, Tackle Breaks, Offloads</p>
                     <p><strong>Timer:</strong> 2 halves (40 minutes each)</p>
-                    <a href="./sports/rugby-league/" class="sport-card-link">Rugby League stat tracking →</a>
+                    <a href="./sports/rugby-league/" class="x-link">Rugby League stat tracking →</a>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">👐</span>
+                <div class="x-local-sport">
                     <h3>Touch Rugby</h3>
                     <p><strong>Scoring:</strong> Tries (1 pt each)</p>
                     <p><strong>Activities:</strong> Tries, Touches, Rollballs, Dummy Half Plays</p>
                     <p><strong>Timer:</strong> 2 halves (20 minutes each)</p>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">⚽</span>
+                <div class="x-local-sport">
                     <h3>Soccer (Football)</h3>
                     <p><strong>Scoring:</strong> Goals (1 pt each)</p>
                     <p><strong>Activities:</strong> Goals, Assists, Shots, Saves, Corners, Fouls, Cards</p>
                     <p><strong>Timer:</strong> 2 halves (45 minutes each)</p>
-                    <a href="./sports/soccer/" class="sport-card-link">Soccer stat tracking →</a>
+                    <a href="./sports/soccer/" class="x-link">Soccer stat tracking →</a>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏑</span>
+                <div class="x-local-sport">
                     <h3>Field Hockey</h3>
                     <p><strong>Scoring:</strong> Goals (1 pt each)</p>
                     <p><strong>Activities:</strong> Goals, Assists, Penalty Corners, Saves, Cards</p>
                     <p><strong>Timer:</strong> 4 quarters (15 minutes each)</p>
-                    <a href="./sports/field-hockey/" class="sport-card-link">Field Hockey stat tracking →</a>
+                    <a href="./sports/field-hockey/" class="x-link">Field Hockey stat tracking →</a>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏐</span>
+                <div class="x-local-sport">
                     <h3>Volleyball</h3>
                     <p><strong>Scoring:</strong> Rally scoring to 25 points, win by 2</p>
                     <p><strong>Activities:</strong> Serves, Spikes, Blocks, Digs, Assists, Aces, Faults</p>
                     <p><strong>Sets:</strong> Best of 3 or Best of 5 (configurable)</p>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🤽</span>
+                <div class="x-local-sport">
                     <h3>Water Polo</h3>
                     <p><strong>Scoring:</strong> Goals (1 pt each)</p>
                     <p><strong>Activities:</strong> Goals, Assists, Steals, Blocks, Exclusions</p>
@@ -192,51 +180,45 @@ permalink: /sports.html
     </section>
 
     <!-- RACQUET SPORTS SECTION -->
-    <section id="racquet" class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section id="racquet" class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Racquet Sports</h2>
-                <p class="section-subtitle">Simplified game tracking for your racquet games: score points, games and sets with each sport's own rules. Alongside the score you can log aces and let/stroke calls, but racquet sports don't record full player stats.</p>
+                <p class="x-lede">Simplified game tracking for your racquet games: score points, games and sets with each sport's own rules. Alongside the score you can log aces and let/stroke calls, but racquet sports don't record full player stats.</p>
             </div>
 
-            <div class="sports-grid">
-                <div class="sport-card">
-                    <span class="sport-icon">🎾</span>
+            <div class="x-grid x-grid--3">
+                <div class="x-local-sport">
                     <h3>Tennis</h3>
                     <p><strong>Scoring:</strong> Points → Games → Sets (Best of 3 or 5)</p>
                     <p><strong>Tracking:</strong> Simplified game tracking, plus aces and let/stroke calls</p>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏸</span>
+                <div class="x-local-sport">
                     <h3>Badminton</h3>
                     <p><strong>Scoring:</strong> Rally scoring to 21 points (Best of 3 sets)</p>
                     <p><strong>Tracking:</strong> Simplified game tracking, plus aces and let/stroke calls</p>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🎾</span>
+                <div class="x-local-sport">
                     <h3>Squash</h3>
                     <p><strong>Scoring:</strong> Rally scoring to 11 points (Best of 5 sets)</p>
                     <p><strong>Tracking:</strong> Simplified game tracking, plus aces and let/stroke calls</p>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🎾</span>
+                <div class="x-local-sport">
                     <h3>Racquetball</h3>
                     <p><strong>Scoring:</strong> Rally scoring to 15 points (Best of 3 sets)</p>
                     <p><strong>Tracking:</strong> Simplified game tracking, plus aces and let/stroke calls</p>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏓</span>
+                <div class="x-local-sport">
                     <h3>Pickleball</h3>
                     <p><strong>Scoring:</strong> Rally scoring to 11 points, win by 2 (Best of 3 sets)</p>
                     <p><strong>Tracking:</strong> Simplified game tracking, plus aces and let/stroke calls</p>
                 </div>
 
-                <div class="sport-card">
-                    <span class="sport-icon">🏓</span>
+                <div class="x-local-sport">
                     <h3>Table Tennis (Ping Pong)</h3>
                     <p><strong>Scoring:</strong> Rally scoring to 11 points, win by 2 (Best of 5 or 7 sets)</p>
                     <p><strong>Tracking:</strong> Simplified game tracking, plus aces and let/stroke calls</p>
@@ -246,44 +228,48 @@ permalink: /sports.html
     </section>
 
     <!-- FAQ SECTION -->
-    <section class="section-dark">
-        <div class="section-inner">
-            <div class="section-title">
+    <section class="x-section">
+        <div class="x-container">
+            <div class="x-section-head">
                 <h2>Sports FAQ</h2>
             </div>
-            <div style="max-width: 800px; margin: 0 auto;">
-                <details class="faq-item">
+            <div class="x-faq-list x-local-faq">
+                <details class="x-faq">
                     <summary>How many sports does ScorX support?</summary>
-                    <div class="faq-answer"><p>ScorX currently supports 16 sports: 10 team sports (AFL, Basketball, Netball, Rugby Union, Rugby League, Touch Rugby, Soccer, Field Hockey, Volleyball, Water Polo) and 6 racquet sports (Tennis, Badminton, Squash, Racquetball, Pickleball, Table Tennis).</p></div>
+                    <div class="x-faq__a"><p>ScorX currently supports 16 sports: 10 team sports (AFL, Basketball, Netball, Rugby Union, Rugby League, Touch Rugby, Soccer, Field Hockey, Volleyball, Water Polo) and 6 racquet sports (Tennis, Badminton, Squash, Racquetball, Pickleball, Table Tennis).</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Are sport-specific scoring rules built in?</summary>
-                    <div class="faq-answer"><p>Yes. Each sport uses its correct scoring system—AFL goals and behinds, basketball two and three-pointers, tennis sets and games with advantage/deuce, volleyball rally scoring, and more. No manual configuration is required to start scoring.</p></div>
+                    <div class="x-faq__a"><p>Yes. Each sport uses its correct scoring system—AFL goals and behinds, basketball two and three-pointers, tennis sets and games with advantage/deuce, volleyball rally scoring, and more. No manual configuration is required to start scoring.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Can I track individual player statistics in team sports?</summary>
-                    <div class="faq-answer"><p>Yes. During live scoring each action (goal, assist, tackle, rebound, etc.) is attributed to a specific player, tapped in by you after the game or by a parent or coach from the sideline. Afterwards, full player-by-player breakdowns are available for all team sports.</p></div>
+                    <div class="x-faq__a"><p>Yes. During live scoring each action (goal, assist, tackle, rebound, etc.) is attributed to a specific player, tapped in by you after the game or by a parent or coach from the sideline. Afterwards, full player-by-player breakdowns are available for all team sports.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>What happens if my sport is not listed?</summary>
-                    <div class="faq-answer"><p>Email scorxapp@gmail.com to request a sport. We review all requests and add new sports in future updates. Sports that generate the most interest are prioritised for development.</p></div>
+                    <div class="x-faq__a"><p>Email scorxapp@gmail.com to request a sport. We review all requests and add new sports in future updates. Sports that generate the most interest are prioritised for development.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Can timer settings be adjusted for my competition?</summary>
-                    <div class="faq-answer"><p>Yes. Period durations, number of periods, and timer display can all be configured to match your competition's specific rules—useful for modified junior formats that differ from standard rules.</p></div>
+                    <div class="x-faq__a"><p>Yes. Period durations, number of periods, and timer display can all be configured to match your competition's specific rules—useful for modified junior formats that differ from standard rules.</p></div>
                 </details>
-                <details class="faq-item">
+                <details class="x-faq">
                     <summary>Do racquet sports handle tiebreaks and advantage/deuce?</summary>
-                    <div class="faq-answer"><p>Yes. Racquet sports use simplified game tracking, plus aces and let/stroke calls, not full stat recording. Tennis scoring handles advantage/deuce and tiebreaks, and Badminton, Squash, Racquetball, Pickleball and Table Tennis use their own rally scoring rules, including win-by-two where it applies.</p></div>
+                    <div class="x-faq__a"><p>Yes. Racquet sports use simplified game tracking, plus aces and let/stroke calls, not full stat recording. Tennis scoring handles advantage/deuce and tiebreaks, and Badminton, Squash, Racquetball, Pickleball and Table Tennis use their own rally scoring rules, including win-by-two where it applies.</p></div>
                 </details>
             </div>
         </div>
     </section>
 
     <!-- MORE SPORTS COMING -->
-    <section class="request-section">
+    <section class="x-section x-section--end">
+        <div class="x-container">
+        <div class="x-local-request">
         <h2>Don't see your sport? We're always expanding.</h2>
         <p>Request a new sport at <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a> and we'll consider it for future updates.</p>
+        </div>
+        </div>
     </section>
 
 {% include site-footer.html %}
