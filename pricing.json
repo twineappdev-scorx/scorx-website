@@ -95,11 +95,9 @@
           ]
         },
         {
-          "bucket": "AI analytics",
+          "bucket": "Coaching",
           "features": [
-            "AI Training Recommendations (personalised, regenerates every 30 days or after 5 games)",
-            "AI athleticism insight",
-            "AI Season Narratives"
+            "Team training ideas worked out from players' game reviews"
           ]
         },
         {
@@ -107,7 +105,6 @@
           "features": [
             "Full run drill library (sprint and interval drills)",
             "Custom run drills",
-            "ScorX programs (templates) and AI plans, for athletes 18 and over",
             "PB improvement, finish-screen celebration and history, PB cards, and PB entry on a logged session",
             "Saving a field session to reuse"
           ]
@@ -130,7 +127,7 @@
           ]
         }
       ],
-      "notes": "Removes the Free limits and adds AI training intelligence, voice recording, the full run drill library and the full card library. Includes everything in ScorX Free."
+      "notes": "Removes the Free limits and adds voice recording, the full run drill library and the full card library. Includes everything in ScorX Free."
     }
   ],
   "actions": {
