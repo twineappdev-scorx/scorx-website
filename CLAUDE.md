@@ -252,6 +252,8 @@ the tier model changed in April 2026, on 2026-11-19 and on 2026-12-10, and older
    Narratives; PDF/CSV export and iCloud sync. 30-day free trial of full Premium, no card
    required. Family Sharing for up to 5 members.
 
+**Not currently offered (2026-12-26), so keep out of site copy:** AI training recommendations and AI athleticism insight, AI plans, ScorX-written programs (templates are unreleased until reviewed), and AI Season Narratives (not in the app). This overrides the lines above that mention them.
+
 The old **Family**, **Coach** and **Club** tiers no longer exist. Premium replaced Family
 and Coach; all coaching tools are now free with no exceptions. Never reintroduce these tier
 names into site copy.

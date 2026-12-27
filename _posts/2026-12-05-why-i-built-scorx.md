@@ -37,7 +37,7 @@ That's the gap ScorX is built for. It doesn't promise anyone a pathway. It just 
 I built it the way I'd build any process: capture what's happening, give it a plan, then show the result.
 
 1. **Capture the games.** A parent records their child's stats from the sideline on their phone, live, during the game. Every game builds on the last, so over a season you get a real record instead of a vague memory.
-2. **Give training a plan.** Workout templates, plus training recommendations based on their own games, so a kid knows what to work on and when. If they already train in another program, they can log that session in a few taps.
+2. **Give training a plan.** A program they build themselves or copy from their coach, so a kid knows what to work on and when. If they already train in another program, they can log that session in a few taps.
 3. **Show the improvement.** Personal bests are picked up automatically and celebrated. Game stats build into a season view. Kids can see the work and the games side by side.
 4. **Celebrate it.** Player cards and PB cards turn a good game or a new personal best into something they're proud to share. PB cards show how much they improved, never the raw number, so they're about getting better than last time, not comparing with the kid next door.
 
@@ -48,7 +48,7 @@ Fair is fair, so here are the limits.
 - **It doesn't replace a coach.** It gives structure around coaching. It doesn't stand in for someone who can watch technique.
 - **It doesn't rank kids.** There are no leaderboards and no comparing players. Every comparison is a kid against their own past.
 - **It's not a selection tool.** Nobody gets picked because of their ScorX stats, and it was never meant to work that way.
-- **Not everything is free.** Game recording, team tools and a standard player card are free. Training plans, workout tracking, AI recommendations and the full card range are in ScorX Premium (A$4.99 a month or A$49.99 a year).
+- **Not everything is free.** Game recording, team tools and a standard player card are free. The full run drill library, PB detail and cards, and the full card range are in ScorX Premium (A$4.99 a month or A$49.99 a year).
 - **It's iPhone only** for now.
 
 ## Why does this matter beyond sport?
@@ -65,7 +65,7 @@ My kids will tell you I'm cringe about all this. I talk biomechanics; they want 
 
 ### What is ScorX?
 
-ScorX is an iPhone app for junior and youth sport that gives young athletes structure for their training and a clear record of their improvement. Parents record their child's stats live from the sideline during games, building a season-long history instead of a vague memory. Athletes can follow workout templates or get training recommendations based on their own games, log sessions done in other programs, and have personal bests picked up automatically. Player cards and PB cards turn good games and new personal bests into something to share, showing improvement rather than raw numbers so the focus stays on getting better than last time. ScorX supports AFL, netball, basketball, rugby league, rugby union, soccer, hockey and more. Game recording and team tools are free. Training plans, workout tracking, AI recommendations and the full card range are part of ScorX Premium. It was built by Tim Stoddard, an engineer and sports parent in Brisbane.
+ScorX is an iPhone app for junior and youth sport that gives young athletes structure for their training and a clear record of their improvement. Parents record their child's stats live from the sideline during games, building a season-long history instead of a vague memory. Athletes can build a training program or add their coach's, log sessions done in other programs, and have personal bests picked up automatically. Player cards and PB cards turn good games and new personal bests into something to share, showing improvement rather than raw numbers so the focus stays on getting better than last time. ScorX supports AFL, netball, basketball, rugby league, rugby union, soccer, hockey and more. Game recording and team tools are free. Training programs and workout tracking are free too. The full run drill library, PB detail and cards, and the full card range are part of ScorX Premium. It was built by Tim Stoddard, an engineer and sports parent in Brisbane.
 
 ### Who built ScorX?
 
