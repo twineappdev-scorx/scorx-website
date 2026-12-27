@@ -34,10 +34,10 @@ permalink: /privacy.html
     <div class="x-local-legal">
 
         <h1>ScorX Privacy Policy</h1>
-        <p class="last-updated"><strong>Last Updated:</strong> 28 November 2026 | <strong>Effective Date:</strong> 28 November 2026</p>
+        <p class="last-updated"><strong>Last Updated:</strong> 27 December 2026 | <strong>Effective Date:</strong> 27 December 2026</p>
 
         <div class="highlight-box">
-            <p><strong>Quick Summary:</strong> No ads. We never sell your data. Data collection is opt-in and only used to improve the app. If you opt in to app analytics, we use a product analytics service (PostHog) to understand how the app is used. We don't use that data for advertising. Your game data is stored on your device and optionally synced via Apple iCloud (ScorX Premium). If you ask for an AI training recommendation, the information needed for it is sent to Anthropic. Apple Health is optional (ScorX Premium, athletes aged 15 and over), stays on your iPhone, and is never shared with coaches, parents, clubs or teams. See <a href="#apple-health">Apple Health</a>.</p>
+            <p><strong>Quick Summary:</strong> No ads. We never sell your data. Data collection is opt-in and only used to improve the app. If you opt in to app analytics, we use a product analytics service (PostHog) to understand how the app is used. We don't use that data for advertising. Your game data is stored on your device and optionally synced via Apple iCloud (ScorX Premium). If you use a coach or player sharing feature, such as a player code or a match invitation, the shared details are stored in iCloud's public database. See <a href="#sharing">Sharing with coaches and players</a>. If you ask for an AI training recommendation, the information needed for it is sent to Anthropic. Apple Health is optional (ScorX Premium, athletes aged 15 and over), stays on your iPhone, and is never shared with coaches, parents, clubs or teams. See <a href="#apple-health">Apple Health</a>.</p>
         </div>
 
         <h2>Introduction</h2>
@@ -152,13 +152,32 @@ permalink: /privacy.html
             <li><strong>Provider:</strong> Apple iCloud (CloudKit)</li>
             <li><strong>Container:</strong> iCloud.com.scorx.app</li>
             <li><strong>Sync:</strong> Your data syncs through your own iCloud account</li>
-            <li><strong>Access:</strong> Only you can access your private CloudKit data</li>
+            <li><strong>Access:</strong> Only you can access your private CloudKit data. The sharing features described below are different</li>
             <li><strong>Retention:</strong> Data remains in CloudKit until you delete it or cancel subscription</li>
         </ul>
 
+        <h3 id="sharing">Sharing with Coaches and Players (iCloud Public Database)</h3>
+        <p>Some features let you share information with another ScorX user: player codes, coach codes and profiles, match invitations, responses to invitations, and sending a game to a coach. These are not stored in your private iCloud storage. They are stored in the ScorX app's <strong>public database</strong> in Apple's CloudKit, so that the other person's device can receive them. <strong>Do not assume these records can be seen only by the person or team you are sharing with.</strong></p>
+
+        <p><strong>When it happens:</strong> only when you use one of these features, for example by creating or entering a player code or coach code, sending or answering an invitation, or sending a game to a coach.</p>
+
+        <p><strong>What can be stored, depending on the feature:</strong></p>
+        <ul>
+            <li>Player, coach and sender names, and jersey numbers and positions</li>
+            <li>Team names, sport, opposition, grade, match date and time, and match location</li>
+            <li>Player codes, coach codes and invitation codes</li>
+            <li>Identifiers that link these records to an iCloud account, device, player, team or match</li>
+            <li>Attendance replies, scores and player statistics, including the timeline of a game</li>
+            <li>How a player felt about a game, self-assessments, review tags and written notes</li>
+        </ul>
+
+        <p>Some of this can be about children. Only share what you are happy to have stored this way, and avoid putting sensitive details in notes, names or locations.</p>
+
+        <p><strong>Removing shared information:</strong> deleting a player, team, game or invitation in the app, ending a coach connection, cancelling your subscription or uninstalling the app does not necessarily remove these records. A player code stops working after 7 days, and the app tries to delete expired codes. To ask us to delete shared records, email <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a> with the names, codes, teams and match dates involved.</p>
+
         <h3>Data Security Measures</h3>
         <ul>
-            <li>Your data stays on your device unless you turn on iCloud sync</li>
+            <li>Your game data stays on your device unless you turn on iCloud sync or use a feature that sends it, such as <a href="#sharing">sharing with coaches and players</a></li>
             <li>iOS Keychain for sensitive credentials</li>
             <li>Secure API communication (HTTPS)</li>
             <li>Apple's CloudKit infrastructure for iCloud sync</li>
@@ -187,7 +206,7 @@ permalink: /privacy.html
 
         <p>We use the following external services:</p>
         <ul>
-            <li><strong>Apple CloudKit</strong> for cloud synchronisation (ScorX Premium). This is a first-party Apple service governed by Apple's privacy policy.</li>
+            <li><strong>Apple CloudKit</strong> for cloud synchronisation (ScorX Premium). This is a first-party Apple service governed by Apple's privacy policy. CloudKit also holds the information you share with coaches and players (see <a href="#sharing">Sharing with coaches and players</a>).</li>
             <li><strong>PostHog Inc.</strong> for product analytics in the app, as described in "Product Analytics (PostHog)" above. PostHog processes analytics data on our behalf and only for the purposes described in this policy. PostHog is the only third-party SDK in the app. The app also uses Apple frameworks such as StoreKit, CloudKit and HealthKit.</li>
             <li><strong>Anthropic (USA)</strong> to produce AI training recommendations when you ask for them (ScorX Premium). We send the training information needed for the recommendation and, only if you agree, the weekly Apple Health summary described in "Apple Health". See "AI Training Recommendations (Anthropic)" above.</li>
         </ul>
@@ -215,6 +234,7 @@ permalink: /privacy.html
             <li>Delete teams and players from management screens</li>
             <li>Disconnect Apple Health in Edit Player or Settings to delete stored health data</li>
             <li>Uninstall the app to remove all local data</li>
+            <li>Information you shared with coaches or players is not necessarily removed by any of the above; see <a href="#sharing">Sharing with coaches and players</a></li>
             <li>Contact <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a> to request CloudKit data deletion</li>
         </ul>
 
@@ -233,10 +253,10 @@ permalink: /privacy.html
 
         <p><strong>Player profiles</strong> may include information about minors (team rosters), but this data:</p>
         <ul>
-            <li>Is controlled by the team manager/coach (adult user)</li>
-            <li>Is not shared with third parties</li>
-            <li>Remains private to the team</li>
-            <li>Can be deleted at any time</li>
+            <li>Is entered and managed by the people who use the app, such as a parent, coach or team manager</li>
+            <li>Is not sold or used for advertising</li>
+            <li>Can leave your device if you use iCloud sync or a sharing feature. Information shared with coaches or players is stored in iCloud's public database and may not be limited to the team (see <a href="#sharing">Sharing with coaches and players</a>)</li>
+            <li>Can be deleted in the app. To delete shared records, contact us</li>
         </ul>
 
         <p>Parents/guardians can request deletion of minor player data by contacting <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a>.</p>
@@ -264,7 +284,7 @@ permalink: /privacy.html
         <ul>
             <li><strong>Purpose:</strong> Sync your game data across devices</li>
             <li><strong>Control:</strong> Managed in iOS Settings → Apple ID → iCloud</li>
-            <li><strong>Usage:</strong> Private CloudKit database only</li>
+            <li><strong>Usage:</strong> Your private CloudKit database for sync. The public CloudKit database for <a href="#sharing">sharing with coaches and players</a></li>
         </ul>
 
         <h3>Apple Health (Optional, ScorX Premium)</h3>
@@ -318,6 +338,7 @@ permalink: /privacy.html
         <ul>
             <li>Material changes will be announced in app update notes</li>
             <li>Updated "Last Updated" date at top of policy</li>
+            <li>27 December 2026: described what is stored in iCloud's public database when you share with coaches or players, and corrected statements that player data stays private to the team</li>
             <li>28 November 2026: added the Apple Health section, and added Anthropic (AI training recommendations) to the service providers we use</li>
             <li>Continued use of the app constitutes acceptance of changes</li>
         </ul>
@@ -418,8 +439,8 @@ permalink: /privacy.html
         <div class="x-local-legal-foot">
             <p><strong>ScorX</strong><br>
             Version: 1.0<br>
-            Privacy Policy Version: 2.1<br>
-            Last Reviewed: 28 November 2026</p>
+            Privacy Policy Version: 2.2<br>
+            Last Reviewed: 27 December 2026</p>
         </div>
     </div>
         </div>
