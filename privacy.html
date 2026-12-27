@@ -34,7 +34,7 @@ permalink: /privacy.html
     <div class="x-local-legal">
 
         <h1>ScorX Privacy Policy</h1>
-        <p class="last-updated"><strong>Last Updated:</strong> 27 December 2026 | <strong>Effective Date:</strong> 27 December 2026</p>
+        <p class="last-updated"><strong>Last Updated:</strong> 28 December 2026 | <strong>Effective Date:</strong> 28 December 2026</p>
 
         <div class="highlight-box">
             <p><strong>Quick Summary:</strong> No ads. We never sell your data. Data collection is opt-in and only used to improve the app. If you opt in to app analytics, we use a product analytics service (PostHog) to understand how the app is used. We don't use that data for advertising. Your game data is stored on your device and optionally synced via Apple iCloud (ScorX Premium). If you use a coach or player sharing feature, such as a player code or a match invitation, the shared details are stored in iCloud's public database. See <a href="#sharing">Sharing with coaches and players</a>. If you ask for an AI training recommendation, the information needed for it is sent to Anthropic. Apple Health is optional (ScorX Premium, athletes aged 15 and over), stays on your iPhone, and is never shared with coaches, parents, clubs or teams. See <a href="#apple-health">Apple Health</a>.</p>
@@ -150,10 +150,10 @@ permalink: /privacy.html
         <h3>Cloud Storage (ScorX Premium)</h3>
         <ul>
             <li><strong>Provider:</strong> Apple iCloud (CloudKit)</li>
-            <li><strong>Container:</strong> iCloud.com.scorx.app</li>
+            <li><strong>Container:</strong> iCloud.twineappdev.scorx</li>
             <li><strong>Sync:</strong> Your data syncs through your own iCloud account</li>
             <li><strong>Access:</strong> Only you can access your private CloudKit data. The sharing features described below are different</li>
-            <li><strong>Retention:</strong> Data remains in CloudKit until you delete it or cancel subscription</li>
+            <li><strong>Retention:</strong> Data remains in your iCloud until you delete it, including after you cancel your subscription</li>
         </ul>
 
         <h3 id="sharing">Sharing with Coaches and Players (iCloud Public Database)</h3>
@@ -235,15 +235,16 @@ permalink: /privacy.html
             <li>Disconnect Apple Health in Edit Player or Settings to delete stored health data</li>
             <li>Uninstall the app to remove all local data</li>
             <li>Information you shared with coaches or players is not necessarily removed by any of the above; see <a href="#sharing">Sharing with coaches and players</a></li>
-            <li>Contact <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a> to request CloudKit data deletion</li>
+            <li>Delete the data ScorX synced to your iCloud in your iPhone's iCloud storage settings</li>
+            <li>Contact <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a> to ask us to delete information you shared with coaches or players</li>
         </ul>
 
         <h3>Subscription Cancellation</h3>
         <ul>
             <li>Cancel subscriptions through App Store Subscriptions settings</li>
             <li>Data remains accessible until subscription expires</li>
-            <li>CloudKit data persists for 30 days after cancellation</li>
-            <li>Contact <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a> for immediate deletion requests</li>
+            <li>Nothing is deleted automatically when you cancel, after 30 days or any other time. Data synced to your iCloud stays there until it is deleted manually. ScorX does not delete it for you, and we can't access your private iCloud data. You can delete it in your iPhone's iCloud storage settings</li>
+            <li>Contact <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a> to ask us to delete information you shared with coaches or players</li>
         </ul>
 
         <h2>Children's Privacy</h2>
@@ -268,16 +269,29 @@ permalink: /privacy.html
 
         <h3>Notifications (Optional)</h3>
         <ul>
-            <li><strong>Purpose:</strong> Remind you about trial expiration and subscription renewals</li>
+            <li><strong>Purpose:</strong> Reminders, such as trial and subscription dates, game preparation, rest timers and training check-ins, and alerts about match invitations and replies</li>
             <li><strong>Control:</strong> Can be disabled in iOS Settings → ScorX → Notifications</li>
-            <li><strong>Usage:</strong> We send local notifications only; no push notification server</li>
+            <li><strong>Usage:</strong> Reminders are scheduled on your device. Alerts about invitations and replies, and updates for iCloud sync, are sent through Apple's push notification service using CloudKit. An alert can include team and opposition names. We don't run our own push notification server</li>
+        </ul>
+
+        <h3>Camera (Optional)</h3>
+        <ul>
+            <li><strong>Purpose:</strong> Take photos and videos of game moments, and scan QR codes to import activity settings</li>
+            <li><strong>Control:</strong> iOS asks before the first use. You can change it in iOS Settings → ScorX</li>
+        </ul>
+
+        <h3>Microphone and Speech Recognition (Optional)</h3>
+        <ul>
+            <li><strong>Purpose:</strong> Record sound with game videos, and record stats by voice during a game</li>
+            <li><strong>Control:</strong> iOS asks before the first use. You can change it in iOS Settings → ScorX</li>
+            <li><strong>Usage:</strong> Speech for voice stats is recognised on your device. It is not sent anywhere and the voice audio is not kept. Sound recorded with a video is saved as part of that video</li>
         </ul>
 
         <h3>Photo Library (Optional)</h3>
         <ul>
-            <li><strong>Purpose:</strong> Save game statistics and player cards to your photos</li>
-            <li><strong>Control:</strong> Prompted when you use "Save Image" features</li>
-            <li><strong>Usage:</strong> Write-only access to save generated graphics</li>
+            <li><strong>Purpose:</strong> Save game statistics, player cards, photos and videos to your photos, and add photos you choose to players and teams</li>
+            <li><strong>Control:</strong> iOS asks before ScorX first saves to your library</li>
+            <li><strong>Usage:</strong> Saving uses add-only access. When you choose a photo, ScorX receives only the ones you pick</li>
         </ul>
 
         <h3>iCloud (ScorX Premium)</h3>
@@ -338,6 +352,7 @@ permalink: /privacy.html
         <ul>
             <li>Material changes will be announced in app update notes</li>
             <li>Updated "Last Updated" date at top of policy</li>
+            <li>28 December 2026: corrected the iCloud container name, how notifications are sent, the permissions ScorX asks for, and what happens to iCloud data after cancellation</li>
             <li>27 December 2026: described what is stored in iCloud's public database when you share with coaches or players, and corrected statements that player data stays private to the team</li>
             <li>28 November 2026: added the Apple Health section, and added Anthropic (AI training recommendations) to the service providers we use</li>
             <li>Continued use of the app constitutes acceptance of changes</li>
@@ -363,14 +378,14 @@ permalink: /privacy.html
         <p><strong>After Cancellation:</strong></p>
         <ul>
             <li>Local data remains on device until app deletion</li>
-            <li>CloudKit data retained for 30 days, then deleted</li>
+            <li>Nothing is deleted automatically after cancellation. Data synced to your iCloud stays there until you delete it manually. ScorX does not delete it for you, and we can't access your private iCloud data. You can delete it in your iPhone's iCloud storage settings</li>
             <li>Subscription records retained by Apple per App Store policies</li>
         </ul>
 
         <p><strong>Account Deletion:</strong></p>
         <ul>
-            <li>Contact <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a> to request immediate data deletion</li>
-            <li>We will delete all CloudKit data within 7 business days</li>
+            <li>ScorX has no account of its own. To remove data from your device and your iCloud, delete the app and delete ScorX data in your iPhone's iCloud storage settings</li>
+            <li>For information you shared with coaches or players, email <a href="mailto:scorxapp@gmail.com">scorxapp@gmail.com</a>. We will delete the shared records within 7 business days</li>
             <li>Confirmation email sent upon completion</li>
         </ul>
 
@@ -439,8 +454,8 @@ permalink: /privacy.html
         <div class="x-local-legal-foot">
             <p><strong>ScorX</strong><br>
             Version: 1.0<br>
-            Privacy Policy Version: 2.2<br>
-            Last Reviewed: 27 December 2026</p>
+            Privacy Policy Version: 2.3<br>
+            Last Reviewed: 28 December 2026</p>
         </div>
     </div>
         </div>
