@@ -31,13 +31,13 @@
       "id": "parent",
       "label": "Parent",
       "core_message": "You've watched every game. Now you can prove every improvement.",
-      "key_features": ["Individual stat recording from the sideline", "Shareable Player Cards", "Career Timeline", "Athleticism benchmarking (Free)", "Can help an under-18 build their own Training Program (Free)"]
+      "key_features": ["Individual stat recording from the sideline", "Shareable Player Cards", "Career History", "Athleticism benchmarking (Free)", "Can help an under-18 build their own Training Program (Free)"]
     },
     {
       "id": "player",
       "label": "Player / Athlete",
       "core_message": "Your stats don't lie. Find out what's actually getting better.",
-      "key_features": ["Game performance tracking", "Athleticism metric recording (14 baseline metrics plus custom)", "Development Plan and drills", "Training Program: build your own or add your coach's, and log workouts (Free)", "Personal best (PB) tag (Free); PB improvement and PB cards (Premium)", "Player Card", "Career Timeline"]
+      "key_features": ["Game performance tracking", "Athleticism metric recording (14 baseline metrics plus custom)", "Development Plan and drills", "Training Program: build your own or add your coach's, and log workouts (Free)", "Personal best (PB) tag (Free); PB improvement and PB cards (Premium)", "Player Card", "Career History"]
     }
   ],
   "sports": {
@@ -128,7 +128,7 @@
     "No ads. We never sell your data. Data collection is opt-in and only used to improve the app.",
     "iCloud sync across devices through your own iCloud account (Premium)",
     "Family Sharing for up to 5 members (Premium)",
-    "Career Timeline is free",
+    "Career History is free (ScorX Free keeps up to 20 saved games)",
     "Free limits: 5 teams, 25 players in total, 20 saved games in total",
     "Age and sex-specific benchmarking is free",
     "Training Program (an athlete's own multi-week program) and the workout logger are free",

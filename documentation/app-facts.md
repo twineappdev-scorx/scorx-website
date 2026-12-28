@@ -61,7 +61,7 @@ Tier: **F** = ScorX Free, **P** = ScorX Premium.
 | Feature | Tier | Notes |
 |---|---|---|
 | Game history and per-game activity timeline | F | Free keeps up to 20 saved games; Premium unlimited |
-| Season and career stats, Career Timeline | F | |
+| Career History and career stats | F | "Career History" is the site name for Game history (all sports and teams) plus Career stats (per sport). Never say "Career Timeline" |
 | Post-Game Triage Dashboard | F | |
 | Perception vs Reality | F | |
 | Player sentiment and reflections | F | |
