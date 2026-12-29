@@ -7,6 +7,7 @@ author: "Tim Stoddard"
 read_time: 8
 keywords: "AFL junior rules by age group, junior AFL development, under 8 AFL rules, under 13 AFL development, junior AFL field size"
 cluster: "afl"
+last_modified_at: 2026-12-29
 ---
 
 Every junior AFL age group has different rules, different field sizes, and different things your child should be working on. Here's what those are, and why they're designed that way.
@@ -42,9 +43,11 @@ The coach is actually on the field with the kids. Not on the sideline — on the
 
 The very basics. Catching, handballing (pushing the ball off a fist — not throwing), and starting to kick with both feet. Nothing more complicated than that.
 
-The question to ask on the way home isn't "did you win?" It's "did you get lots of kicks?" If yes, it was a great game. That's genuinely the whole measure at this age.
+On the way home you don't need to ask anything. "I love watching you play" is enough, and it's fine if the car goes quiet. If they want to talk, follow their lead. When they're ready, try "What was the most fun bit?"
 
-Don't correct their positioning. Don't ask whether they stayed in their third. Just celebrate every time they touched the ball.
+Skip "did you win?" and "how many kicks did you get?" Don't correct their positioning. If you want to praise something, praise having a go.
+
+For more, read [our guide to the drive home after a loss](https://www.scorx.com.au/blog/what-to-say-after-losing-a-final/) and Goodsporte's [What to Say to Your Child After a Basketball Game](https://goodsporte.com/blogs/news/what-to-say-to-your-child-after-a-basketball-game). It's written for basketball, but the advice holds for footy.
 
 ---
 
@@ -65,7 +68,7 @@ The coach is still on the ground with the players.
 
 Awareness. Looking up before the ball arrives. The kids who develop this early start to look genuinely different from their teammates within a season or two — they always seem to know where to go, because they were already looking.
 
-After the game, instead of talking about what they did with the ball, ask what they *noticed*. Where were their teammates? Who was free? It plants the right question in their head for next week.
+Later in the week, if they want to talk footy, ask what they *noticed*. Where were their teammates? Who was free? It plants the right question in their head for next week.
 
 And celebrate the mark. A clean chest mark at this age is a real skill. Make a big deal of it.
 
