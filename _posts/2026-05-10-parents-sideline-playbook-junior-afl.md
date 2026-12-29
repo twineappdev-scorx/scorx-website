@@ -7,6 +7,7 @@ author: "Tim Stoddard"
 read_time: 6
 keywords: "how to watch junior AFL player development parent, junior AFL parent tips, junior player development AFL, AFL sideline guide, AFL stats for kids"
 cluster: "afl"
+last_modified_at: 2026-12-29
 ---
 
 Development coaches at junior AFL games barely notice the goals. Goals are fine. But goals aren't where the game actually happens for a nine-year-old.
@@ -35,7 +36,7 @@ There's the obvious stuff — running hard, going in for a tackle. And then ther
 
 **Body language between plays.** Watch your kid's face and posture after something goes wrong. Do they put their head down? Do they look at the bench? Or do they reset and get into position? Resilience is a skill, and it shows up in body language well before it shows up in results. If your kid resets quickly after a mistake, that's worth acknowledging.
 
-These are the things worth talking about on the drive home. Not the shot that hit the post.
+These are the things worth talking about later in the week, if your kid wants to. Not the shot that hit the post.
 
 ## Decision-Making Is a Skill You Can Actually Watch For
 
@@ -45,7 +46,7 @@ Watch that moment. Did they look up before they got the ball, or were they watch
 
 Decision quality and outcome are different things. A well-weighted kick to a leading teammate who drops it was still a good decision. A goal off a wild kick in the wrong direction was a poor decision that happened to work. Development coaches track the decision, not the result.
 
-Try this one question on the drive home: "What were you thinking when you got the ball in the third quarter?" Not "why didn't you kick it to so-and-so." What were you thinking. It shifts the conversation from blame to reflection, and it's a habit that takes about two games to start feeling natural.
+Try this one question later in the week: "What were you thinking when you got the ball in the third quarter?" Not "why didn't you kick it to so-and-so." What were you thinking. It shifts the conversation from blame to reflection, and it's a habit that takes about two games to start feeling natural.
 
 ## The Stats That Actually Tell a Development Story
 
@@ -55,7 +56,7 @@ Goals are easy to count. But the numbers that track development are disposals �
 
 A lot of parents find that even tracking two or three of these numbers changes what they see. Their kid might not kick goals but consistently tackle more than anyone else. Or they might start the game well and fade in the last quarter — a pattern that was always there but never visible when you were just watching the score.
 
-[ScorX for AFL](/sports/afl/) is built for exactly this. Parents record stats from the sideline during the game — disposals, tackles, contested ball. Not as a job, but as a way of watching with purpose. By the end of the game you have something real to talk about. Not "you played well" or "tough day." Something like: you had nine disposals in the first half and four in the second. What changed?
+[ScorX for AFL](/sports/afl/) is built for exactly this. Parents record stats from the sideline during the game — disposals, tackles, contested ball. Not as a job, but as a way of watching with purpose. By the end of the game you have something real to come back to in a few days. Not "you played well" or "tough day." Something like: you had nine disposals in the first half and four in the second. What changed?
 
 That kind of conversation is where development actually happens. Most kids finish a season with a vague feeling they got better. Seeing it in their own numbers — watching those numbers move across a season — is something else entirely.
 

@@ -7,6 +7,7 @@ author: "Tim Stoddard"
 read_time: 7
 keywords: "junior AFL carnival player development, AFL carnival Queensland, track kids AFL stats, junior player development, AFL carnival tips for parents"
 cluster: "afl"
+last_modified_at: 2026-12-29
 ---
 
 A carnival weekend tells you more about your kid's development than ten regular-season games. Three or four games in two days, against different clubs, different styles, different pressures — it's the closest thing junior footy has to a genuine stress test.
@@ -53,7 +54,7 @@ You'll be driving a lot this carnival season. At least one trip per game, probab
 
 The car ride after a game is its own skill set. Too much analysis and they shut down. Too little and they think you weren't watching.
 
-One question that works across carnival weekends, after almost any result: *"What felt different by the last quarter compared to the first?"*
+In the car, "I love watching you play" is enough. Save the questions for when the carnival is over and they want to talk. One that works after almost any result: *"What felt different by the last quarter compared to the first?"*
 
 It's open enough that they can answer honestly, specific enough that it's not just "how do you feel." And it gets them thinking about the game as something that changed and developed — which is the whole point.
 
@@ -123,7 +124,7 @@ Yes — briefly, and with specifics. Wait until after the event, frame it as an 
 
 ### How do I help my kid recover between games at a carnival?
 
-Water, food, and quiet. Most kids need to decompress between games, not analyse. Save the conversation for the drive home. Light movement — a short walk, a stretch — helps more than sitting still. And sleep matters more than most parents expect for a two-day carnival: the difference between a kid who is sharp on day two and one who isn't is usually the night before.
+Water, food, and quiet. Most kids need to decompress between games, not analyse. Save the conversation for after the carnival. Light movement — a short walk, a stretch — helps more than sitting still. And sleep matters more than most parents expect for a two-day carnival: the difference between a kid who is sharp on day two and one who isn't is usually the night before.
 
 ### Are carnivals a good chance for kids to make friends from other clubs?
 
