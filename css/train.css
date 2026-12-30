@@ -35,3 +35,36 @@
 .tp-table th { color: var(--text); font-weight: 600; }
 .tp-table td { color: var(--text-2); line-height: 1.45; }
 .tp-table td:last-child, .tp-table th:last-child { width: 1%; white-space: nowrap; }
+
+/* Running interval timer (train.html, js/interval-timer.js) */
+.it { scroll-margin-top: 8px; } /* html already pads 80px for the sticky header */
+.it { max-width: 480px; margin: 0 auto; display: grid; gap: 12px; }
+.it [hidden], .it[hidden] { display: none; }
+.it-track { position: relative; height: clamp(300px, 50vh, 440px); display: grid; place-items: center; }
+.it-track svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.it-infield { fill: var(--surface); }
+.it-lanes { fill: none; stroke: var(--border); stroke-width: 1.5; }
+.it-prog { fill: none; stroke: var(--accent); stroke-width: 10; }
+.it.is-rest .it-prog { stroke: var(--text-2); }
+.it-line { stroke: var(--text); stroke-width: 4; }
+.it-mid { position: relative; width: 200px; text-align: center; color: var(--text); }
+.it-phase { font-size: 22px; font-weight: 700; line-height: 1.2; }
+.it-clock { font-size: 68px; font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.it-sub { font-size: 15px; min-height: 22px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.it-pos { font-size: 15px; font-weight: 600; }
+.it-setup { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.it-step { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; text-align: center; background: var(--surface); border: var(--row-line) solid var(--border); border-radius: var(--radius-field); padding: 8px 4px 4px; color: var(--text); }
+.it-step:first-child { grid-column: 1 / -1; }
+.it-step span { grid-column: 1 / -1; font-size: 13px; color: var(--text-2); }
+.it-step b { font-size: 22px; font-variant-numeric: tabular-nums; }
+.it-step button { width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--accent-text); font: 600 26px/1 var(--font); cursor: pointer; touch-action: manipulation; }
+.it-step button:disabled { color: var(--text-3); cursor: default; }
+.it-splits { display: grid; gap: 4px; }
+.it-row { display: grid; grid-template-columns: 52px repeat(auto-fill, minmax(48px, 1fr)); gap: 4px; align-items: center; font-size: 15px; font-variant-numeric: tabular-nums; color: var(--text); }
+.it-row span:first-child { grid-row: span 3; align-self: start; padding-top: 4px; color: var(--text-2); }
+.it-row i { font-style: normal; text-align: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-tile); padding: 3px 0; }
+.it-row i.is-now { border-color: var(--accent); }
+.it-big { min-height: 64px; font-size: 22px; }
+.it-ctl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.it-ctl .x-btn { padding-left: 4px; padding-right: 4px; }
+.it-note { margin: 0; min-height: 1.5em; font-size: 15px; text-align: center; color: var(--text-2); }

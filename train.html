@@ -175,10 +175,51 @@ permalink: /train.html
             <p class="x-lede">Whatever sport you play, log your beep test and other fitness tests, set goals you control and run drills and sessions. Footy players get AFL drills as well. Most of it is free.</p>
             <div class="x-btn-row x-local-btns">
                 <a href="https://apps.apple.com/au/app/scorx/id6753859833?ct=train-hero&amp;mt=8" class="x-btn x-btn--primary" target="_blank" rel="noopener">Download free on the App Store</a>
+                <a href="#interval-timer" class="x-btn x-btn--secondary">Try the free interval timer</a>
             </div>
             <p class="tr-legend"><span class="x-tier x-tier--free">Free</span> included with ScorX Free <span class="x-tier x-tier--premium">Premium</span> part of ScorX Premium, with a 30-day free trial</p>
         </div>
     </section>
+
+    <!-- INTERVAL TIMER (free web tool: js/interval-timer.js) -->
+    <section class="x-section x-section--end" id="interval-timer">
+        <div class="x-container">
+            <div class="x-section-head x-section-head--center">
+                <p class="x-eyebrow">Free tool</p>
+                <h2 class="x-display x-display--md">Running interval timer</h2>
+                <p class="x-lede">Set the distance, how often each rep starts, your reps and sets, and the rest between sets. It beeps you in, and you tap when you finish a rep to record your split. No app or account needed.</p>
+            </div>
+            <noscript><p class="x-lede">The interval timer needs JavaScript. Turn it on and reload the page.</p></noscript>
+            <div class="it" id="it" hidden>
+                <div class="it-track">
+                    <svg viewBox="0 0 320 420" aria-hidden="true">
+                        <rect class="it-infield" x="34" y="34" width="252" height="352" rx="126"/>
+                        <g class="it-lanes"><rect x="4" y="4" width="312" height="412" rx="156"/><rect x="14" y="14" width="292" height="392" rx="146"/><rect x="24" y="24" width="272" height="372" rx="136"/><rect x="34" y="34" width="252" height="352" rx="126"/></g>
+                        <path class="it-prog" id="it-prog" d="M311 210V160A151 151 0 0 0 9 160V260A151 151 0 0 0 311 260Z" pathLength="100" stroke-dasharray="0 200"/>
+                        <path class="it-line" d="M286 210H316"/>
+                    </svg>
+                    <div class="it-mid">
+                        <div class="it-phase" id="it-phase" role="status">Ready</div>
+                        <div class="it-clock" id="it-clock">2:00</div>
+                        <div class="it-sub" id="it-sub"></div>
+                        <div class="it-pos" id="it-pos"></div>
+                    </div>
+                </div>
+                <div class="it-setup" id="it-setup"></div>
+                <button type="button" class="x-btn x-btn--primary x-btn--block it-big" id="it-big">Start</button>
+                <div class="it-ctl" id="it-ctl" hidden>
+                    <button type="button" class="x-btn x-btn--secondary" id="it-pause">Pause</button>
+                    <button type="button" class="x-btn x-btn--secondary" id="it-skip">Skip ahead</button>
+                    <button type="button" class="x-btn x-btn--secondary" id="it-end">End</button>
+                </div>
+                <div class="it-splits" id="it-splits" hidden></div>
+                <button type="button" class="x-btn x-btn--secondary x-btn--block" id="it-snd">Test sound</button>
+                <p class="it-note" id="it-note" role="status"></p>
+            </div>
+        </div>
+    </section>
+
+    <div class="x-band"></div>
 
     <!-- MEASURE -->
     <section class="x-section x-section--end" id="measure">
@@ -456,5 +497,6 @@ permalink: /train.html
 
 {% include site-footer.html %}
 
+<script src="/js/interval-timer.js" defer></script>
 </body>
 </html>
