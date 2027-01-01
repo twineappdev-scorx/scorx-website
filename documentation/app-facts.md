@@ -105,6 +105,13 @@ Owner decisions, 2026-12-10:
 
 Name guide: **Training Program** is an athlete's own multi-week program. **Training Sessions** (with Run Session) are the team feature on the Team tab. **Development Plan** is the goal and skills card. Don't use one for another.
 
+**App 2.16 changes (2027-01-01, read from the app code; not checked on a device).** These replace the builder, entry point, coach's program, phase length and run or schedule lines below once 2.16 is live:
+- A new program starts on Train with **Set my goal**: Big dream, Nail first (one main measure; 6, 8 or 12 weeks or a date), Where you're at, Your week (drafted around team training and games), My program. The Basics, Your week, Review builder and the "Who wrote it" field are gone.
+- A gym day has sections (Warm-up, Power, Main lift, Secondary, Accessory, Injury prevention) with starting sets, reps and rest by age and New to lifting / Experienced (13+). Still no weight is ever set.
+- Skills days take drills. Phases can ramp sets, reps or seconds. Up to 16 weeks. Own rest per exercise, equipment filter, hold timer in the logger.
+- Start a session → Gym offers a Guided or Empty workout. A coach's program is typed in, or started from a shared program file.
+- `training-program-app.html` follows this. Other pages still describe the three-step builder.
+
 **How it works (for copy)**
 - **Where:** Train → Plan → **Training Program** card, for every tier and age. It opens one screen with each way to get a program: build your own, add your coach's, and, for 18+ profiles, a ScorX program (template) or an AI plan.
 - **Builder, three steps:** **Basics** (name, number of weeks and training days, who wrote it: Me or My coach, who it was set by, notes), **Your week** (a card for each training day: pick exercises, add sets, set the reps for each set, group exercises into supersets, reorder, replace or remove), **Review** (check the week-by-week totals, then save). A program can be split into phases that build up and ease off (optional; up to 12 weeks).
