@@ -267,8 +267,8 @@ When updating content, maintain these established claims:
 - "16 sports supported"
 - "14 athleticism metrics" (plus custom metrics: 1 on Free, unlimited on Premium)
 
-Training Program: the Plan-tab card is "Training Program" and the builder's steps are
-Basics, Your week, Review. Never say "S&C plan" or "Plan card". ScorX never suggests a
+Training Program (app 2.16): it starts on Train with "Set my goal", and the steps are
+Big dream, Nail first, Where you're at, Your week, My program. Never say "S&C plan" or "Plan card". ScorX never suggests a
 weight. Say "ScorX-written programs are for adults (18+)" and make no safety or medical
 claims. Full detail: `documentation/app-facts.md`.
 

@@ -110,7 +110,7 @@ Name guide: **Training Program** is an athlete's own multi-week program. **Train
 - A gym day has sections (Warm-up, Power, Main lift, Secondary, Accessory, Injury prevention) with starting sets, reps and rest by age and New to lifting / Experienced (13+). Still no weight is ever set.
 - Skills days take drills. Phases can ramp sets, reps or seconds. Up to 16 weeks. Own rest per exercise, equipment filter, hold timer in the logger.
 - Start a session → Gym offers a Guided or Empty workout. A coach's program is typed in, or started from a shared program file.
-- `training-program-app.html` follows this. Other pages still describe the three-step builder.
+- The site pages and llms.txt follow this.
 
 **How it works (for copy)**
 - **Where:** Train → Plan → **Training Program** card, for every tier and age. It opens one screen with each way to get a program: build your own, add your coach's, and, for 18+ profiles, a ScorX program (template) or an AI plan.
