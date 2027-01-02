@@ -524,6 +524,23 @@ body > footer, .site-footer {
 .footer-contact a {
   min-height: 44px;
 }
+.footer-sports {
+  max-width: var(--container-max-width);
+  margin: 0 auto 24px;
+  padding: 0 var(--horizontal-inset);
+}
+.footer-sports h4 { color: var(--text); font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.footer-sports ul { display: flex; flex-wrap: wrap; column-gap: 20px; list-style: none; }
+.footer-sports a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text-2);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.footer-sports a:hover { color: var(--text); text-decoration: none; }
 .footer-bottom {
   max-width: var(--container-max-width);
   margin: 0 auto;
